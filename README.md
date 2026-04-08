@@ -1,25 +1,42 @@
-# Law Guide India
+﻿# Law Guide India
 
-Law Guide India is a web-based project designed to spread legal awareness and provide simplified information about Indian laws. The platform helps users understand their rights, duties, and basic legal procedures in an easy-to-understand format.
+Law Guide India is a polished static website project focused on simplifying legal awareness for Indian citizens. The site now presents a clear, professional landing page with responsive design, stronger information hierarchy, and law-specific content instead of a generic template.
 
-## Features
-- Simple and user-friendly interface
-- Information about Indian laws and rights
-- Easy navigation and clean layout
-- Responsive design for mobile and desktop
+## Highlights
 
-## Technologies Used
+- Professional single-page website experience
+- Responsive layout for desktop, tablet, and mobile
+- Legal-awareness focused sections for rights, processes, and common issue areas
+- Clean navigation and FAQ interactions using lightweight vanilla JavaScript
+- Ready for portfolio, hackathon, and academic presentation use
+
+## Tech Stack
+
 - HTML5
 - CSS3
 - JavaScript
 
-## How to Run the Project
-1. Download or clone the repository
-2. Extract the project files (if downloaded as ZIP)
-3. Open `index.html` in any web browser
+## Run Locally
+
+Because this is a static site, you can open `index.html` directly in a browser.
+
+For a local server experience, you can also run:
+
+```bash
+npx serve .
+```
+
+Then open the local URL shown in the terminal.
 
 ## Project Goal
-The goal of this project is to improve legal awareness among citizens and help them understand basic legal concepts without complexity.
 
-## GitHub Repository
-https://github.com/abhishekPatel9305/Law-Guide-India
+The goal of this project is to make legal information easier to understand for students, families, and first-time users by presenting common legal themes in a simple and trustworthy format.
+
+## Important Note
+
+This website is for legal awareness and educational use. It should not replace advice from a qualified legal professional.
+
+## Repository
+
+[Law Guide India](https://github.com/AbhishekPatel9305/Law-Guide-India)
+
