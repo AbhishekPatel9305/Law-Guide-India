@@ -1,14 +1,18 @@
-﻿# Law Guide India
+# Law Guide India
 
-Law Guide India is a polished static website project focused on simplifying legal awareness for Indian citizens. The site now presents a clear, professional landing page with responsive design, stronger information hierarchy, and law-specific content instead of a generic template.
+Law Guide India is a polished static website project focused on simplifying legal awareness for Indian citizens. The site presents a clear, professional landing page with responsive design, stronger information hierarchy, and law-specific content instead of a generic template.
+
+## About
+
+This project is designed to make legal information easier to understand for students, families, and first-time users. It focuses on clarity, accessibility, and trust rather than technical legal language.
 
 ## Highlights
 
-- Professional single-page website experience
-- Responsive layout for desktop, tablet, and mobile
-- Legal-awareness focused sections for rights, processes, and common issue areas
-- Clean navigation and FAQ interactions using lightweight vanilla JavaScript
-- Ready for portfolio, hackathon, and academic presentation use
+- professional single-page website experience
+- responsive layout for desktop, tablet, and mobile
+- legal-awareness focused sections for rights, processes, and common issue areas
+- clean navigation and FAQ interactions using lightweight vanilla JavaScript
+- suitable for portfolio, hackathon, and academic presentation use
 
 ## Tech Stack
 
@@ -28,10 +32,6 @@ npx serve .
 
 Then open the local URL shown in the terminal.
 
-## Project Goal
-
-The goal of this project is to make legal information easier to understand for students, families, and first-time users by presenting common legal themes in a simple and trustworthy format.
-
 ## Important Note
 
 This website is for legal awareness and educational use. It should not replace advice from a qualified legal professional.
@@ -39,4 +39,3 @@ This website is for legal awareness and educational use. It should not replace a
 ## Repository
 
 [Law Guide India](https://github.com/AbhishekPatel9305/Law-Guide-India)
-
