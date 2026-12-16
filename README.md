@@ -1,41 +1,53 @@
 # Law Guide India
 
-Law Guide India is a polished static website project focused on simplifying legal awareness for Indian citizens. The site presents a clear, professional landing page with responsive design, stronger information hierarchy, and law-specific content instead of a generic template.
+**Know your rights. Understand your laws.**
 
-## About
+Law Guide India is an independent, responsive legal-awareness and learning website designed to help citizens, students and families explore Indian law in simpler language and find authoritative public resources.
 
-This project is designed to make legal information easier to understand for students, families, and first-time users. It focuses on clarity, accessibility, and trust rather than technical legal language.
+## What the website includes
 
-## Highlights
+- A searchable library of 16 introductory legal subject areas.
+- Constitutional rights and civic-awareness section.
+- Plain-language starter guides for common legal questions.
+- Starting points for major legislation, with links to the official India Code repository.
+- Language selector listing all 22 languages in the Eighth Schedule. An optional Google Translate layer is provided for languages supported by that service; it is machine translation and must not be treated as an authoritative legal translation.
+- Links to public institutions and official services, including India Code, NALSA, eCourts, Supreme Court of India, National Cyber Crime Portal, National Consumer Helpline and RTI Online.
+- Responsive navigation, search filtering and accessible page structure.
 
-- professional single-page website experience
-- responsive layout for desktop, tablet, and mobile
-- legal-awareness focused sections for rights, processes, and common issue areas
-- clean navigation and FAQ interactions using lightweight vanilla JavaScript
-- suitable for portfolio, hackathon, and academic presentation use
+## Language access
 
-## Tech Stack
+The language selector lists all 22 Eighth Schedule languages. Browser-side machine translation is available only for languages supported by the translation provider and may not be available for every listed language. For authoritative legal material and official multilingual access, users should consult [India Code](https://www.indiacode.nic.in/) and the relevant government portal. A translated summary is not a substitute for the enacted text.
+
+## Technology
 
 - HTML5
 - CSS3
-- JavaScript
+- Vanilla JavaScript
+- Google Translate website widget (optional third-party service)
 
-## Run Locally
+## Run locally
 
-Because this is a static site, you can open `index.html` directly in a browser.
-
-For a local server experience, you can also run:
+Open `index.html` in a browser, or run a local static server:
 
 ```bash
 npx serve .
 ```
 
-Then open the local URL shown in the terminal.
+## Important legal disclaimer
 
-## Important Note
+This project is an independent educational resource. It is not a government website, law firm, legal aid authority or legal advice service. Legal information can change and applicability depends on facts, jurisdiction, state rules, amendments and commencement notifications. Verify current law through official sources and consult a qualified advocate or appropriate legal services authority for advice on a specific matter.
 
-This website is for legal awareness and educational use. It should not replace advice from a qualified legal professional.
+## Official starting points
+
+- [India Code](https://www.indiacode.nic.in/)
+- [Legislative Department](https://legislative.gov.in/)
+- [NALSA](https://nalsa.gov.in/)
+- [eCourts Services](https://ecourts.gov.in/)
+- [Supreme Court of India](https://www.sci.gov.in/)
+- [National Cyber Crime Portal](https://cybercrime.gov.in/)
+- [National Consumer Helpline](https://consumerhelpline.gov.in/)
+- [RTI Online](https://rtionline.gov.in/)
 
 ## Repository
 
-[Law Guide India](https://github.com/AbhishekPatel9305/Law-Guide-India)
+[AbhishekPatel9305/Law-Guide-India](https://github.com/AbhishekPatel9305/Law-Guide-India)
