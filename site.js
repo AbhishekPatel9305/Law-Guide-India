@@ -38,14 +38,16 @@ if(languageSelect){
   }
  });
 }
-const translateScript=document.createElement("script");
-translateScript.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
-translateScript.async=true;document.head.appendChild(translateScript);
+if(languageSelect){
+ const translateScript=document.createElement("script");
+ translateScript.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+ translateScript.async=true;document.head.appendChild(translateScript);
+}
 
 (function(){
  const key="lgi-reading-list-v1";
  const readList=()=>{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch(e){return []}};
- const writeList=(items)=>localStorage.setItem(key,JSON.stringify(items));
+ const writeList=(items)=>{try{localStorage.setItem(key,JSON.stringify(items))}catch(e){}};
  const panel=document.createElement("aside");
  panel.className="reading-widget";
  panel.innerHTML='<button class="reading-toggle" type="button" aria-expanded="false">♡ <span>My reading list</span> <b class="reading-count">0</b></button><div class="reading-panel" hidden><div class="reading-panel-head"><strong>Saved for later</strong><button type="button" class="reading-close" aria-label="Close reading list">×</button></div><div class="reading-items"></div><p class="reading-empty">Save a guide or glossary term and it will appear here on this device.</p><p class="reading-private">Saved only in this browser · Clear site data to remove</p></div>';
