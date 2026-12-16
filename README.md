@@ -75,20 +75,30 @@ The site lists the 22 languages in the Eighth Schedule and provides a browser tr
 
 ## Secure AI assistant backend (Vercel)
 
-The api/ask.js serverless function connects the Legal Assistant page to the OpenAI Responses API. The API key is read only from a server-side environment variable and is never sent to browser JavaScript.
+The `api/ask.js` Vercel serverless function connects the Legal Assistant page to the OpenAI Responses API. The API key remains server-side and is never included in browser JavaScript.
 
-### Required deployment configuration
+### Deployment configuration
 
-1. Deploy this repository through Vercel (the static GitHub Pages workflow cannot execute the /api/ask serverless function).
-2. In Vercel → Project Settings → Environment Variables, add OPENAI_API_KEY with an API key from your OpenAI Platform project.
-3. Optionally add OPENAI_MODEL if you want to select a different model enabled for that API project. The current default is gpt-6.3-astra.
-4. Redeploy after adding or changing environment variables.
-5. Open /ai-assistant.html on the Vercel deployment and test a general question.
+1. Deploy this repository with Vercel. A static GitHub Pages deployment cannot run the `/api/ask` serverless function.
+2. In Vercel → Project Settings → Environment Variables, add `OPENAI_API_KEY` using an API key from your OpenAI Platform project.
+3. The default model is `gpt-6.3-astra`. You may set `OPENAI_MODEL` to another model available to your API project.
+4. For shared, persistent rate limiting across serverless instances, create an Upstash Redis database and add `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` as Vercel environment variables.
+5. Redeploy after changing environment variables, then test `/ai-assistant.html`.
 
-The OpenAI API is usage-billed separately from a ChatGPT subscription. Set project usage limits and monitor API usage before sharing the assistant publicly.
+The API applies a limit of 12 questions per IP hash per minute. When Upstash is configured, the limit is shared across instances. Without Upstash, an in-memory fallback is only best-effort and is not suitable as production abuse protection. Configure API spending limits and monitor usage; ChatGPT subscriptions do not include OpenAI API usage.
 
-### Legal-source limitations
+### Live official-source lookup
 
-The assistant provides links to official public sources, including https://www.indiacode.gov.in/ and https://nalsa.gov.in/. India Code's official portal is the place to verify enacted Central legislation and related documents. This initial backend does not crawl or retrieve the full text of India Code, State Acts, rules, Gazette notifications or judgments at answer time. It must not be described as a fully grounded legal RAG/search system. Do not rely on an AI-generated answer without checking the current official source.
+The assistant can use the Responses API `web_search` tool and restrict searches to an allowlist of government, court and official legal-services domains. It returns links actually surfaced by the search response, rather than presenting a fixed list as if those pages were checked.
 
-The API endpoint does not intentionally store question text. Hosting providers and the AI API provider may process request metadata under their respective policies. Avoid submitting personal or sensitive information. Production deployment still needs persistent rate limiting, abuse monitoring, security review, privacy notice/consent, source ingestion with version tracking, evaluation and legal expert review.
+This is an official-source-assisted starting point, **not a complete legal research database or guaranteed legal RAG system**. Search coverage can be incomplete; a source may be outdated, unavailable or silent on a specific question. The assistant does not ingest and version every Central Act, State Act, rule, Gazette notification or judgment. Users must open and verify the current primary text, amendments, commencement and jurisdiction. Never market generated answers as definitive legal advice.
+
+### Security and privacy boundaries
+
+- The API rejects non-POST requests, validates question length, checks a supplied request origin, sets defensive response headers and does not intentionally persist question text.
+- IP addresses are hashed before being used as rate-limit keys. If Upstash is enabled, a short-lived hash key and request counter are stored there.
+- Vercel, Upstash (if configured) and the AI API provider may process request metadata under their own policies. Publish a clear privacy notice before inviting public use.
+- Do not submit Aadhaar, PAN, bank details, passwords, OTPs, medical records or other sensitive personal information.
+- Production launch still requires a privacy/legal review, abuse monitoring, automated tests, accessibility checks, source-quality evaluation and review by qualified Indian legal professionals.
+- The document generator creates editable local drafts only. It does not submit forms, contact authorities or file cases.
+

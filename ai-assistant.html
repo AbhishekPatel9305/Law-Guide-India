@@ -20,10 +20,11 @@ document.getElementById("assistant-form").addEventListener("submit",async event=
   panel.replaceChildren();
   add("div","AI LEGAL INFORMATION · GENERAL EDUCATION");
   const answer=add("p",data.answer||"No answer was returned.");answer.style.whiteSpace="pre-wrap";
-  add("strong","Official sources to verify");
+  add("strong","Official sources retrieved for this answer");
   const list=document.createElement("ul");
   (data.sources||[]).forEach(source=>{const li=document.createElement("li");const a=document.createElement("a");a.href=source.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=source.title+" ↗";li.appendChild(a);list.appendChild(li);});
-  panel.appendChild(list);
+  if((data.sources||[]).length) panel.appendChild(list);
+  add("p",data.sourceNote||"Always verify legal information with the relevant official authority.");
   add("p",data.disclaimer||"General information only — not legal advice.");
  }catch(error){
   panel.replaceChildren();add("strong","Assistant unavailable");add("p",error.message);add("p","You can still use the curated Smart Legal Search and official legal-help directory.");
