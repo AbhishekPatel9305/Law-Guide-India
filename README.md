@@ -51,3 +51,20 @@ This project is an independent educational resource. It is not a government webs
 ## Repository
 
 [AbhishekPatel9305/Law-Guide-India](https://github.com/AbhishekPatel9305/Law-Guide-India)
+
+## Additional learning tools
+
+- `acts.html`: searchable starter directory of major Central Acts with links to the official India Code portal.
+- `state-laws.html`: navigation guide for all 28 States and 8 Union Territories, with entries linking to official legislation resources.
+- `glossary.html`: searchable plain-language glossary of common legal terms.
+- `legal-help.html`: signposting to NALSA, eCourts, cybercrime reporting, consumer support, RTI and emergency services.
+- Browser-local reading list: users can save guide cards and glossary entries on their own device.
+- Read-aloud controls: uses the browser's built-in speech synthesis for selected guide and glossary cards.
+
+## Scope and accuracy
+
+The Acts and glossary pages are curated starter material, not an exhaustive database. Each Act card links to the official India Code portal rather than reproducing statutory text. State law availability and formats vary; readers should verify the relevant Gazette, amendments, rules, notifications and commencement. The site does not provide personalised legal advice.
+
+## Language access
+
+The site lists the 22 languages in the Eighth Schedule and provides a browser translation convenience layer where supported. On 13 August 2026, the Government of India announced the revamped India Code portal with AI-assisted multilingual access across the 22 scheduled languages. Users should use the official portal for legislative search and verify the authoritative text; machine-translated summaries are not legal authority.
