@@ -41,3 +41,37 @@ if(languageSelect){
 const translateScript=document.createElement("script");
 translateScript.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
 translateScript.async=true;document.head.appendChild(translateScript);
+
+(function(){
+ const key="lgi-reading-list-v1";
+ const readList=()=>{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch(e){return []}};
+ const writeList=(items)=>localStorage.setItem(key,JSON.stringify(items));
+ const panel=document.createElement("aside");
+ panel.className="reading-widget";
+ panel.innerHTML='<button class="reading-toggle" type="button" aria-expanded="false">♡ <span>My reading list</span> <b class="reading-count">0</b></button><div class="reading-panel" hidden><div class="reading-panel-head"><strong>Saved for later</strong><button type="button" class="reading-close" aria-label="Close reading list">×</button></div><div class="reading-items"></div><p class="reading-empty">Save a guide or glossary term and it will appear here on this device.</p><p class="reading-private">Saved only in this browser · Clear site data to remove</p></div>';
+ document.body.appendChild(panel);
+ const toggle=panel.querySelector(".reading-toggle"),box=panel.querySelector(".reading-panel"),itemsBox=panel.querySelector(".reading-items");
+ function render(){
+  const items=readList();panel.querySelector(".reading-count").textContent=items.length;itemsBox.innerHTML="";
+  items.forEach((item,index)=>{const row=document.createElement("div");row.className="reading-row";const link=document.createElement("a");link.href=item.href;link.textContent=item.title;const remove=document.createElement("button");remove.type="button";remove.textContent="×";remove.setAttribute("aria-label","Remove "+item.title);remove.addEventListener("click",()=>{const next=readList();next.splice(index,1);writeList(next);render()});row.append(link,remove);itemsBox.append(row)});
+  panel.querySelector(".reading-empty").hidden=items.length>0;
+ }
+ toggle.addEventListener("click",()=>{const open=box.hidden;box.hidden=!open;toggle.setAttribute("aria-expanded",String(open))});
+ panel.querySelector(".reading-close").addEventListener("click",()=>{box.hidden=true;toggle.setAttribute("aria-expanded","false")});
+ document.querySelectorAll(".guide-card,.directory-card,.glossary-card").forEach(card=>{
+  const title=card.querySelector("h3")?.textContent?.trim();if(!title)return;
+  const save=document.createElement("button");save.type="button";save.className="save-reading";save.textContent="♡ Save";
+  save.addEventListener("click",()=>{const items=readList();const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-");const href=location.pathname+"#"+slug;if(items.some(x=>x.title===title&&x.href===href)){save.textContent="✓ Saved";return}items.push({title,href});writeList(items);save.textContent="✓ Saved";render()});
+  card.append(save);
+ });
+ render();
+})();
+(function(){
+ if(!("speechSynthesis" in window))return;
+ document.querySelectorAll(".guide-card,.glossary-card").forEach(card=>{
+  const title=card.querySelector("h3")?.textContent?.trim(),body=card.querySelector("p")?.textContent?.trim();if(!title||!body)return;
+  const button=document.createElement("button");button.type="button";button.className="read-aloud";button.textContent="▶ Listen";
+  button.addEventListener("click",()=>{window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(title+". "+body);utterance.lang=document.documentElement.lang||"en-IN";window.speechSynthesis.speak(utterance)});
+  card.append(button);
+ });
+})();
