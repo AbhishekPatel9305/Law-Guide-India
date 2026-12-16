@@ -1,38 +1,79 @@
-﻿const navToggle = document.querySelector(".nav-toggle");
-const siteNav = document.querySelector(".site-nav");
-const navLinks = document.querySelectorAll(".site-nav a");
-const faqButtons = document.querySelectorAll(".faq-question");
-const yearTarget = document.querySelector("#year");
+const navToggle=document.querySelector(".nav-toggle");
+const siteNav=document.querySelector(".site-nav");
+if(navToggle&&siteNav){
+ navToggle.addEventListener("click",()=>{const open=siteNav.classList.toggle("open");navToggle.setAttribute("aria-expanded",String(open));});
+ siteNav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{siteNav.classList.remove("open");navToggle.setAttribute("aria-expanded","false");}));
+}
+const searchInput=document.getElementById("law-search");
+const clearSearch=document.getElementById("clear-search");
+const cards=[...document.querySelectorAll(".category-card")];
+const noResults=document.getElementById("no-results");
+function filterTopics(value){
+ const query=value.trim().toLowerCase();let visible=0;
+ cards.forEach(card=>{const match=!query||((card.textContent+" "+(card.dataset.keywords||"")).toLowerCase().includes(query));card.hidden=!match;if(match)visible++;});
+ if(noResults)noResults.hidden=visible!==0;
+}
+if(searchInput){searchInput.addEventListener("input",()=>filterTopics(searchInput.value));}
+if(clearSearch){clearSearch.addEventListener("click",()=>{searchInput.value="";filterTopics("");searchInput.focus();});}
+document.querySelectorAll(".search-chip").forEach(button=>button.addEventListener("click",()=>{searchInput.value=button.dataset.search||"";filterTopics(searchInput.value);document.getElementById("explore").scrollIntoView({behavior:"smooth"});}));
+document.getElementById("year").textContent=new Date().getFullYear();
 
-if (yearTarget) {
-    yearTarget.textContent = new Date().getFullYear();
+// Google Translate is an optional convenience layer, not an authoritative legal translation.
+const languageSelect=document.getElementById("language-select");
+const languageFeedback=document.getElementById("language-feedback");
+const translateCodes=new Set(["as","bn","gu","hi","kn","ks","ml","mr","ne","or","pa","sa","sd","ta","te","ur"]);
+window.googleTranslateElementInit=function(){
+ new google.translate.TranslateElement({pageLanguage:"en",includedLanguages:[...translateCodes].join(","),autoDisplay:false}, "google_translate_element");
+};
+if(languageSelect){
+ languageSelect.addEventListener("change",()=>{
+  const code=languageSelect.value;if(!code)return;
+  const combo=document.querySelector(".goog-te-combo");
+  if(combo&&[...combo.options].some(option=>option.value===code)){
+   combo.value=code;combo.dispatchEvent(new Event("change"));
+   languageFeedback.textContent="Translation selected. Automated translations can contain errors; verify legal wording with official sources.";
+  }else{
+   languageFeedback.textContent="An automatic translation is not currently available for this language in this browser. Please use the official India Code portal for legal texts and available language support.";
+   window.open("https://www.indiacode.nic.in/","_blank","noopener");
+  }
+ });
+}
+if(languageSelect){
+ const translateScript=document.createElement("script");
+ translateScript.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+ translateScript.async=true;document.head.appendChild(translateScript);
 }
 
-if (navToggle && siteNav) {
-    navToggle.addEventListener("click", () => {
-        const isOpen = siteNav.classList.toggle("open");
-        navToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    navLinks.forEach((link) => {
-        link.addEventListener("click", () => {
-            siteNav.classList.remove("open");
-            navToggle.setAttribute("aria-expanded", "false");
-        });
-    });
-}
-
-faqButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-        const item = button.closest(".faq-item");
-        const answer = item?.querySelector(".faq-answer");
-        const isOpen = item?.classList.toggle("open");
-
-        button.setAttribute("aria-expanded", String(Boolean(isOpen)));
-
-        if (answer) {
-            answer.style.maxHeight = isOpen ? `${answer.scrollHeight}px` : "0px";
-        }
-    });
-});
-
+(function(){
+ const key="lgi-reading-list-v1";
+ const readList=()=>{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch(e){return []}};
+ const writeList=(items)=>{try{localStorage.setItem(key,JSON.stringify(items))}catch(e){}};
+ const panel=document.createElement("aside");
+ panel.className="reading-widget";
+ panel.innerHTML='<button class="reading-toggle" type="button" aria-expanded="false">♡ <span>My reading list</span> <b class="reading-count">0</b></button><div class="reading-panel" hidden><div class="reading-panel-head"><strong>Saved for later</strong><button type="button" class="reading-close" aria-label="Close reading list">×</button></div><div class="reading-items"></div><p class="reading-empty">Save a guide or glossary term and it will appear here on this device.</p><p class="reading-private">Saved only in this browser · Clear site data to remove</p></div>';
+ document.body.appendChild(panel);
+ const toggle=panel.querySelector(".reading-toggle"),box=panel.querySelector(".reading-panel"),itemsBox=panel.querySelector(".reading-items");
+ function render(){
+  const items=readList();panel.querySelector(".reading-count").textContent=items.length;itemsBox.innerHTML="";
+  items.forEach((item,index)=>{const row=document.createElement("div");row.className="reading-row";const link=document.createElement("a");link.href=item.href;link.textContent=item.title;const remove=document.createElement("button");remove.type="button";remove.textContent="×";remove.setAttribute("aria-label","Remove "+item.title);remove.addEventListener("click",()=>{const next=readList();next.splice(index,1);writeList(next);render()});row.append(link,remove);itemsBox.append(row)});
+  panel.querySelector(".reading-empty").hidden=items.length>0;
+ }
+ toggle.addEventListener("click",()=>{const open=box.hidden;box.hidden=!open;toggle.setAttribute("aria-expanded",String(open))});
+ panel.querySelector(".reading-close").addEventListener("click",()=>{box.hidden=true;toggle.setAttribute("aria-expanded","false")});
+ document.querySelectorAll(".guide-card,.directory-card,.glossary-card").forEach(card=>{
+  const title=card.querySelector("h3")?.textContent?.trim();if(!title)return;
+  const save=document.createElement("button");save.type="button";save.className="save-reading";save.textContent="♡ Save";
+  save.addEventListener("click",()=>{const items=readList();const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-");card.id=slug;const href=location.pathname+"#"+slug;if(items.some(x=>x.title===title&&x.href===href)){save.textContent="✓ Saved";return}items.push({title,href});writeList(items);save.textContent="✓ Saved";render()});
+  card.append(save);
+ });
+ render();
+})();
+(function(){
+ if(!("speechSynthesis" in window))return;
+ document.querySelectorAll(".guide-card,.glossary-card").forEach(card=>{
+  const title=card.querySelector("h3")?.textContent?.trim(),body=card.querySelector("p")?.textContent?.trim();if(!title||!body)return;
+  const button=document.createElement("button");button.type="button";button.className="read-aloud";button.textContent="▶ Listen";
+  button.addEventListener("click",()=>{window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(title+". "+body);utterance.lang=document.documentElement.lang||"en-IN";window.speechSynthesis.speak(utterance)});
+  card.append(button);
+ });
+})();
