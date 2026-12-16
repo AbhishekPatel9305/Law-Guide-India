@@ -61,7 +61,7 @@ translateScript.async=true;document.head.appendChild(translateScript);
  document.querySelectorAll(".guide-card,.directory-card,.glossary-card").forEach(card=>{
   const title=card.querySelector("h3")?.textContent?.trim();if(!title)return;
   const save=document.createElement("button");save.type="button";save.className="save-reading";save.textContent="♡ Save";
-  save.addEventListener("click",()=>{const items=readList();const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-");const href=location.pathname+"#"+slug;if(items.some(x=>x.title===title&&x.href===href)){save.textContent="✓ Saved";return}items.push({title,href});writeList(items);save.textContent="✓ Saved";render()});
+  save.addEventListener("click",()=>{const items=readList();const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-");card.id=slug;const href=location.pathname+"#"+slug;if(items.some(x=>x.title===title&&x.href===href)){save.textContent="✓ Saved";return}items.push({title,href});writeList(items);save.textContent="✓ Saved";render()});
   card.append(save);
  });
  render();
