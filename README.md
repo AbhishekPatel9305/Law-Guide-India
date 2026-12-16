@@ -68,3 +68,6 @@ The Acts and glossary pages are curated starter material, not an exhaustive data
 ## Language access
 
 The site lists the 22 languages in the Eighth Schedule and provides a browser translation convenience layer where supported. On 13 August 2026, the Government of India announced the revamped India Code portal with AI-assisted multilingual access across the 22 scheduled languages. Users should use the official portal for legislative search and verify the authoritative text; machine-translated summaries are not legal authority.
+
+- `legal-navigator.html`: interactive topic selector that routes visitors to official information and support channels without offering legal advice.
+- `case-law.html`: directory of official Supreme Court, High Court, eCourts and legislation research sources.
