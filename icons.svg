@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-criminal" viewBox="0 0 32 32">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <path d="M16 4v21M10 27h12M11 8l-5 9h10L11 8Zm10 0-5 9h10L21 8Z"/>
+      <path d="M16 4h5"/>
+    </g>
+  </symbol>
+  <symbol id="icon-cyber" viewBox="0 0 32 32">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <path d="M16 3 27 7v8c0 7-4.6 11.5-11 14-6.4-2.5-11-7-11-14V7l11-4Z"/>
+      <rect x="11" y="11" width="10" height="8" rx="1.5"/><path d="M14 22h4M16 19v3M8 13h3M21 13h3M8 17h3M21 17h3"/>
+    </g>
+  </symbol>
+  <symbol id="icon-family" viewBox="0 0 32 32">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <circle cx="12" cy="10" r="4"/><circle cx="23" cy="12" r="3"/><path d="M4 27c0-5 3-8 8-8s8 3 8 8M20 20c4-.5 7 2 8 6"/>
+    </g>
+  </symbol>
+  <symbol id="icon-property" viewBox="0 0 32 32">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <path d="m3 15 13-11 13 11M7 13v15h18V13M13 28V18h6v10"/>
+    </g>
+  </symbol>
+  <symbol id="icon-consumer" viewBox="0 0 32 32">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <path d="M5 12h22l-2 15H7L5 12Zm5 0 6-8 6 8M11 17v5M16 17v5M21 17v5"/>
+    </g>
+  </symbol>
+  <symbol id="icon-work" viewBox="0 0 32 32">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+      <rect x="4" y="10" width="24" height="17" rx="2"/><path d="M11 10V6h10v4M4 17h24M13 17v3h6v-3"/>
+    </g>
+  </symbol>
+</svg>

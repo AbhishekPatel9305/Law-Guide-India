@@ -3,6 +3,7 @@ const siteNav=document.querySelector(".site-nav");
 if(navToggle&&siteNav){
  navToggle.addEventListener("click",()=>{const open=siteNav.classList.toggle("open");navToggle.setAttribute("aria-expanded",String(open));});
  siteNav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{siteNav.classList.remove("open");navToggle.setAttribute("aria-expanded","false");}));
+ document.addEventListener("keydown",event=>{if(event.key==="Escape"&&siteNav.classList.contains("open")){siteNav.classList.remove("open");navToggle.setAttribute("aria-expanded","false");navToggle.focus();}});
 }
 const searchInput=document.getElementById("law-search");
 const clearSearch=document.getElementById("clear-search");
@@ -25,10 +26,11 @@ function filterTopics(value){
  if(!matches.length){const note=document.createElement("p");note.textContent="No exact match in the curated library. Try a broader term or search the complete official India Code portal.";const link=document.createElement("a");link.href="search.html?q="+encodeURIComponent(query);link.textContent="Open detailed search ↗";box.append(note,link);}
  const more=document.createElement("p"),moreLink=document.createElement("a");moreLink.href="search.html?q="+encodeURIComponent(query);moreLink.textContent="View all search results ↗";more.appendChild(moreLink);box.appendChild(more);
 }
-if(searchInput){searchInput.addEventListener("input",()=>filterTopics(searchInput.value));}
-if(clearSearch){clearSearch.addEventListener("click",()=>{searchInput.value="";filterTopics("");searchInput.focus();});}
-document.querySelectorAll(".search-chip").forEach(button=>button.addEventListener("click",()=>{searchInput.value=button.dataset.search||"";filterTopics(searchInput.value);document.getElementById("explore").scrollIntoView({behavior:"smooth"});}));
-document.getElementById("year").textContent=new Date().getFullYear();
+function syncClearButton(){if(clearSearch&&searchInput)clearSearch.hidden=!searchInput.value;}
+if(searchInput){searchInput.addEventListener("input",()=>{filterTopics(searchInput.value);syncClearButton();});syncClearButton();}
+if(clearSearch&&searchInput){clearSearch.addEventListener("click",()=>{searchInput.value="";filterTopics("");syncClearButton();searchInput.focus();});}
+document.querySelectorAll(".search-chip").forEach(button=>button.addEventListener("click",()=>{if(!searchInput)return;searchInput.value=button.dataset.search||"";filterTopics(searchInput.value);syncClearButton();document.getElementById("explore")?.scrollIntoView({behavior:"smooth"});}));
+const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 
 // Google Translate is an optional convenience layer, not an authoritative legal translation.
 const languageSelect=document.getElementById("language-select");
@@ -59,33 +61,36 @@ if(languageSelect){
 (function(){
  const key="lgi-reading-list-v1";
  const readList=()=>{try{return JSON.parse(localStorage.getItem(key)||"[]")}catch(e){return []}};
- const writeList=(items)=>{try{localStorage.setItem(key,JSON.stringify(items))}catch(e){}};
+ const writeList=items=>{try{localStorage.setItem(key,JSON.stringify(items))}catch(e){}};
  const panel=document.createElement("aside");
- panel.className="reading-widget";
+ panel.className="reading-widget";panel.setAttribute("aria-label","My reading list");
  panel.innerHTML='<button class="reading-toggle" type="button" aria-expanded="false">♡ <span>My reading list</span> <b class="reading-count">0</b></button><div class="reading-panel" hidden><div class="reading-panel-head"><strong>Saved for later</strong><button type="button" class="reading-close" aria-label="Close reading list">×</button></div><div class="reading-items"></div><p class="reading-empty">Save a guide or glossary term and it will appear here on this device.</p><p class="reading-private">Saved only in this browser · Clear site data to remove</p></div>';
- document.body.appendChild(panel);
+ const footer=document.querySelector(".site-footer");if(footer)footer.before(panel);else document.body.appendChild(panel);
  const toggle=panel.querySelector(".reading-toggle"),box=panel.querySelector(".reading-panel"),itemsBox=panel.querySelector(".reading-items");
  function render(){
-  const items=readList();panel.querySelector(".reading-count").textContent=items.length;itemsBox.innerHTML="";
+  const items=readList();panel.querySelector(".reading-count").textContent=items.length;itemsBox.replaceChildren();
   items.forEach((item,index)=>{const row=document.createElement("div");row.className="reading-row";const link=document.createElement("a");link.href=item.href;link.textContent=item.title;const remove=document.createElement("button");remove.type="button";remove.textContent="×";remove.setAttribute("aria-label","Remove "+item.title);remove.addEventListener("click",()=>{const next=readList();next.splice(index,1);writeList(next);render()});row.append(link,remove);itemsBox.append(row)});
   panel.querySelector(".reading-empty").hidden=items.length>0;
  }
  toggle.addEventListener("click",()=>{const open=box.hidden;box.hidden=!open;toggle.setAttribute("aria-expanded",String(open))});
  panel.querySelector(".reading-close").addEventListener("click",()=>{box.hidden=true;toggle.setAttribute("aria-expanded","false")});
- document.querySelectorAll(".guide-card,.directory-card,.glossary-card").forEach(card=>{
+ function attachCard(card){
+  if(card.dataset.actionsReady)return;
   const title=card.querySelector("h3")?.textContent?.trim();if(!title)return;
+  const isSpeakable=card.matches(".guide-card,.glossary-card"),body=card.querySelector("p")?.textContent?.trim();
+  const actions=document.createElement("div");actions.className="card-actions";
   const save=document.createElement("button");save.type="button";save.className="save-reading";save.textContent="♡ Save";
-  save.addEventListener("click",()=>{const items=readList();const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-");card.id=slug;const href=location.pathname+"#"+slug;if(items.some(x=>x.title===title&&x.href===href)){save.textContent="✓ Saved";return}items.push({title,href});writeList(items);save.textContent="✓ Saved";render()});
-  card.append(save);
- });
+  save.addEventListener("click",()=>{const items=readList();const slug=title.toLowerCase().replace(/[^a-z0-9]+/g,"-");card.id=card.id||slug;const href=location.pathname+"#"+card.id;if(items.some(x=>x.title===title&&x.href===href)){save.textContent="✓ Saved";return}items.push({title,href});writeList(items);save.textContent="✓ Saved";render()});
+  actions.append(save);
+  if(isSpeakable&&body&&("speechSynthesis" in window)){
+   const listen=document.createElement("button");listen.type="button";listen.className="read-aloud";listen.textContent="▶ Listen";
+   listen.addEventListener("click",()=>{window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(title+". "+body);utterance.lang=document.documentElement.lang||"en-IN";window.speechSynthesis.speak(utterance)});
+   actions.append(listen);
+  }
+  card.dataset.actionsReady="true";card.append(actions);
+ }
+ function scan(node){if(!(node instanceof Element))return;if(node.matches(".guide-card,.directory-card,.glossary-card"))attachCard(node);node.querySelectorAll?.(".guide-card,.directory-card,.glossary-card").forEach(attachCard)}
+ document.querySelectorAll(".guide-card,.directory-card,.glossary-card").forEach(attachCard);
+ new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(scan))).observe(document.body,{childList:true,subtree:true});
  render();
-})();
-(function(){
- if(!("speechSynthesis" in window))return;
- document.querySelectorAll(".guide-card,.glossary-card").forEach(card=>{
-  const title=card.querySelector("h3")?.textContent?.trim(),body=card.querySelector("p")?.textContent?.trim();if(!title||!body)return;
-  const button=document.createElement("button");button.type="button";button.className="read-aloud";button.textContent="▶ Listen";
-  button.addEventListener("click",()=>{window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(title+". "+body);utterance.lang=document.documentElement.lang||"en-IN";window.speechSynthesis.speak(utterance)});
-  card.append(button);
- });
 })();
