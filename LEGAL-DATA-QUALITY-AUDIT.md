@@ -95,3 +95,16 @@ Sources:
 
 Official source: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
 India Code Act record: https://www.indiacode.nic.in/indiacode/handle/123456789/13730?view_type=browse
+
+
+## Update — 17 December 2026 (Assam Panchayat Act section index)
+
+- Added 76 selected section-heading/navigation records for the Assam Panchayat Act, 1994, covering Gaon Panchayat, Anchalik Panchayat, Zilla Parishad, elections, finance, oversight and rule-making.
+- Headings were transcribed from the Act contents page in the PRS-hosted copy and cross-checked against the Government of Assam Legislative Department's principal-Act listing. The State-hosted official scan remains the controlling source.
+- The PRS copy notes appended amendment Acts 3 of 2018, 51 of 2023 and 27 of 2025. The index is not a consolidated current text; each section's current wording must be checked against these and any later Gazette amendments.
+- This is selected navigation metadata, not full statutory text. No Vercel deployment or hosting configuration was changed.
+
+Sources:
+- Government of Assam Legislative Department: https://legislative.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-assam-act-noxviii-of-1994
+- Government of Assam Panchayat & Rural Development Department (Act with Rules, 2008): https://pnrd.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-with-rules-2008
+- PRS-hosted Act contents and appended amendments: https://prsindia.org/files/bills_acts/acts_states/assam/1994/1994Assam17.pdf
