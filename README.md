@@ -158,3 +158,12 @@ Last reviewed for this implementation: 17 December 2026. Official portals and le
 - The linked Government of Punjab bare-act PDF is marked amended up to **15 September 2025**. The section headings and plain-language notes in the site are navigational summaries, not a substitute for the complete enacted text.
 - Official source: https://indiacode.gov.in/server/api/core/bitstreams/3f0b031d-c9db-40a6-bb5a-3413252cc498/content
 - This adds one Punjab Act to the curated starter index; it does not mean Punjab legislation is exhaustively indexed. Verify later amendments, rules, notifications, commencement and territorial applicability against the official Gazette and government sources.
+
+
+### Combined State-law expansion — Haryana and Uttar Pradesh
+
+- **Haryana Urban (Control of Rent and Eviction) Act, 1973:** expanded the curated guide to 26 selected section entries, adding recovery of rent, local-authority rate increases, residential-use conversion, special procedures, finality, witnesses, costs, execution, applications, transfer of proceedings, particulars and penalties.
+- **Uttar Pradesh Revenue Code, 2006:** expanded the curated guide to 44 selected section entries, covering land records, mutation, tenure classes, bhumidhar rights, land-use declarations, transfer restrictions, partition, ejectment, declaratory suits, revenue-court jurisdiction, appeals and copies.
+- Haryana official government-hosted bare-act PDF: https://www.indiacode.nic.in/bitstream/123456789/18272/1/the_haryana_urban_%28control_of_rent_and_eviction%29_act%2C_1973_%2811_of_1973%29_-_revenue%5B1%5D.pdf
+- Uttar Pradesh official India Code PDF: https://www.indiacode.nic.in/bitstream/123456789/17001/1/revcodeenglish.pdf
+- **Source limitations:** The Haryana PDF reflects the Act and amendments listed in that publication; the UP PDF identifies amendments through U.P. Act No. 10 of 2026. The website's entries are selected educational summaries, not complete reproductions. Verify the latest Gazette, amendments, rules, notifications and applicability before relying on any provision.
