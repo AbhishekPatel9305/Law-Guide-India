@@ -313,3 +313,8 @@ Chhattisgarh and Tripura still need primary-source section verification; Goa now
 ### Goa Panchayat Raj Act section index
 
 Added 296 section-heading navigation entries for the Goa Panchayat Raj Act, 1994, from the Government of Goa's Manual of Goa Laws, Vol. III. Its listed amendment history runs through 2007, so later amendments and current operative wording must be checked against the latest Goa Gazette. This is a navigation index, not a consolidated bare Act. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and limitations.
+
+
+### Tripura and Lakshadweep section indexes
+
+Added 64 selected section-heading navigation entries for the Tripura Panchayats Act, 1993, and 32 for the Lakshadweep Panchayat Regulation, 2022. Tripura headings come from the State Election Commission-hosted Act contents; Lakshadweep headings come from the 2022 Gazette of India Regulation. These are navigation aids, not consolidated current legal text. Chhattisgarh remains pending because the discovered scan was an amending Act, not a reliable contents source for the principal Act. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and amendment caveats.
