@@ -215,3 +215,19 @@ Five additional State Act records have been added:
 - Uttarakhand — The Uttarakhand Panchayati Raj Act, 2016
 
 Official Ministry of Panchayati Raj listings and the official Jharkhand State Election Commission/India Code-hosted texts are linked. Selected Jharkhand and Uttarakhand section headings are included where checked against available text. Assam, Chhattisgarh and Himachal Pradesh remain catalogue-only pending direct verification of section text against the official scans. The linked Uttarakhand text identifies amendments through 2021; check later State Gazette amendments, rules, notifications and commencement. These are curated catalogue records, not complete consolidated bare Acts.
+
+
+### Remaining State local-governance coverage — consolidated batch
+
+Seven additional State-level local-governance instruments have been added:
+- Goa — The Goa Panchayat Raj Act, 1994
+- Manipur — The Manipur Panchayati Raj Act, 1994
+- Sikkim — The Sikkim Panchayat Act, 1993
+- Tripura — The Tripura Panchayat Act, 1993
+- Arunachal Pradesh — The Arunachal Pradesh Panchayat Raj Act, 1997
+- Nagaland — The Nagaland Village and Area Councils Act, 1978 (traditional local bodies; not a Part IX Panchayati Raj Act)
+- Mizoram — The Mizoram (Village Councils) Act, 2025 (traditional village councils; applies in non-Sixth Schedule areas)
+
+**Meghalaya coverage note:** Meghalaya does not have a general Part IX Panchayati Raj Act. Rural/local self-government is structured through the three Sixth Schedule Autonomous District Councils (Khasi, Jaintia and Garo Hills) and their laws/rules. This batch does not invent a single statewide Panchayat Act or mislabel District Council rules as an Act. See the Meghalaya District Council Affairs Department for the official framework.
+
+This completes a State-level local-governance starter entry for all 28 States across the catalogue batches, while respecting distinct Sixth Schedule/traditional systems. It does not mean every State Act, amendment, rule or local body instrument has been exhaustively indexed. Some entries are catalogue-only pending direct section-text verification. Verify current Gazette amendments, commencement, rules and notifications before legal reliance.
