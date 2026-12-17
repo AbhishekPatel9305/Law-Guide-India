@@ -266,7 +266,7 @@ Section headings are navigation metadata, not full statutory text. The source PD
 
 ### Odisha and West Bengal section-index expansion — 17 December 2026
 
-- Added 24 selected section-heading/navigation records for the Orissa Grama Panchayats Act, 1964, from the official India Code-hosted Act/manual PDF.
+- Added 10 verified initial section-heading/navigation records for the Orissa Grama Panchayats Act, 1964, from the official India Code-hosted Act/manual PDF.
 - Added 30 selected section-heading/navigation records for the Orissa Panchayat Samiti Act, 1959. The Odisha department PDF states it is modified up to 28 February 2005; later amendments must be checked separately.
 - Added 49 selected section-heading/navigation records for the West Bengal Panchayat Act, 1973. The State department separately lists amendments since 2010, so the base Act PDF must not be treated as a fully consolidated current text.
 - The Orissa Zilla Parishad Act, 1991 remains catalogue-only pending manual verification of the official scanned PDF; no section headings were guessed from third-party OCR.
