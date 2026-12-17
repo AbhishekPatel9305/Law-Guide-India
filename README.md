@@ -301,3 +301,10 @@ Official sources:
 - Assam Legislative Department: https://legislative.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-assam-act-noxviii-of-1994
 - Assam Panchayat & Rural Development Department: https://pnrd.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-with-rules-2008
 - Act contents / amendment compilation: https://prsindia.org/files/bills_acts/acts_states/assam/1994/1994Assam17.pdf
+
+
+### Nationwide Panchayat section-index batch — 17 December 2026
+
+Expanded ten state Acts in one consolidated source-verification batch: Himachal Pradesh (18 headings), Punjab (42), Bihar (10), Madhya Pradesh (10), Telangana (20), Uttarakhand (32), Kerala (23), Tamil Nadu (32), Rajasthan (3) and Sikkim (48). These are selected section-heading navigation entries, not full or consolidated legal texts. Check the relevant State Gazette, amendments, rules and notifications for current law.
+
+Chhattisgarh, Goa and Tripura still need primary-source section verification; other states' existing indexes also remain partial. See `LEGAL-DATA-QUALITY-AUDIT.md` for the sources and scope limitations. No Vercel deployment or hosting configuration was changed.
