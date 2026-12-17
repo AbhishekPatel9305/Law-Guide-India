@@ -73,27 +73,49 @@ The site lists the 22 languages in the Eighth Schedule and provides a browser tr
 - `case-law.html`: directory of official Supreme Court, High Court, eCourts and legislation research sources.
 
 
-## Law Guide India 2.0 — browser tools
+## Law Guide India 2.0 — free browser tools
 
-- `legal-pathway.html`: browser-only topic matching with curated checklists and official public links. No generative AI, API key, account or backend request is used.
-- `search.html`: client-side search over a curated starter index of Acts and official services. It is not exhaustive.
-- `documents.html`: local draft generator for RTI requests, consumer grievances and general police complaints. Drafts are editable starter text, not prescribed forms or automatic filings.
+- `legal-pathway.html`: expanded offline legal pathway finder with curated guides for cybercrime, consumer complaints, police/FIR, RTI, employment, women's safety, harassment/stalking/blackmail, legal aid, property, family, banking/UPI, insurance, education, road accidents, medical grievances, child rights, disability, senior citizens, traffic challans and public-service/corruption grievances.
+- Keyword matching includes English, Hindi and Hinglish phrases. If no topic is confidently identified, the tool still displays general safety steps, topic shortcuts and official starting points.
+- An optional State/Union Territory selector reminds visitors that territorial laws, authorities and procedures can differ. It does not automatically determine state-specific law.
+- A verified public-resource directory links to India Code, e-Gazette, eCourts, Supreme Court of India, NALSA, emergency 112, cybercrime reporting, National Consumer Helpline, e-Jagriti, RBI CMS, RTI Online and Labour SAMADHAN.
+- All issue matching and guide display happen in the visitor's browser. The text entered into the Legal Pathway Finder is not sent to an AI service or application backend.
+- `search.html`: client-side search over a curated starter index of Acts and official services; it is not exhaustive.
+- `documents.html`: local draft generator for RTI requests, consumer grievances and general police complaints. Drafts are editable starting points, not prescribed forms or automatic filings.
 - `languages.html`: selector listing all 22 Eighth Schedule languages, with browser translation where supported. Machine translation is not authoritative.
-- `platform.css`: shared responsive styles for the browser tools.
+- `acts.html`, `state-laws.html`, `case-law.html`, `legal-help.html`, `legal-navigator.html` and `glossary.html` provide additional introductory guides and official-resource directories.
 
-### Important implementation boundaries
+## Official research sources used by the Legal Pathway Finder
 
-The website is a static educational project. The Legal Pathway Finder uses transparent keyword matching against a limited local topic set; it is not an AI chatbot and does not assess legal facts or provide legal advice. No API key is required for the pathway finder. Full-text search across all current Central and State laws would require a maintained statutory data pipeline or authorised source ingestion. The document generator creates local editable drafts only; it does not file applications or complaints.
+The resource directory prioritises primary government and court portals:
+- India Code — Central and State legislation, subordinate legislation and notifications: https://www.indiacode.nic.in/
+- e-Gazette — official Gazette publications: https://egazette.gov.in/
+- eCourts — court services, case status, cause lists, orders and judgments: https://ecourts.gov.in/
+- NALSA — free legal services, eligibility and application routes; legal aid helpline 15100: https://nalsa.gov.in/legal-aid/
+- National Cyber Crime Reporting Portal; cyber financial fraud helpline 1930: https://cybercrime.gov.in/
+- National Consumer Helpline 1915: https://consumerhelpline.gov.in/
+- e-Jagriti — consumer commission filing information: https://e-jagriti.gov.in/
+- RBI Complaint Management System: https://cms.rbi.org.in/
+- RTI Online — Central public authorities only; State public authorities require the relevant State route: https://rtionline.gov.in/
+- Ministry of Labour & Employment SAMADHAN: https://samadhan.labour.gov.in/
+- Emergency Response Support System 112: https://112.gov.in/
 
-## Free offline legal pathway finder
+## Accuracy, safety and legal limitations
 
-- `legal-pathway.html`: a browser-only guided tool that matches common issue descriptions to curated Indian-law topic guides, practical checklists and official public links.
-- It uses transparent keyword rules, not generative AI. It does not call an API, require an API key, or send the visitor's description to a server.
-- Matching is limited to the topics included in its local guide set. If no confident match is found, it asks the visitor to choose a topic or use Smart Legal Search.
-- The tool is educational signposting only. It does not assess facts, determine legal rights, predict outcomes or replace an advocate.
-- `documents.html` continues to generate editable starter drafts locally in the browser.
+This is an independent educational signposting project, not a government website, law firm or legal advice service. The Legal Pathway Finder is a deterministic keyword matcher over a curated set of topics; it is not generative AI, legal reasoning, a lawyer-client service or a complete legal database. A keyword match is not a finding that an offence occurred or that a particular remedy is available.
 
-## API and billing
+The guides intentionally avoid promising outcomes or asserting a legal section where applicability depends on facts. Before acting, users should:
+1. Verify the current text, amendments, commencement, rules, notifications and territorial applicability on the relevant official portal.
+2. Check the correct State/UT authority, court, tribunal and limitation period for their facts.
+3. Preserve original evidence and complaint acknowledgements safely.
+4. Contact emergency services if there is immediate danger and seek a qualified advocate or Legal Services Authority for case-specific advice.
 
-The OpenAI-powered assistant and its Vercel serverless endpoint have been removed. This static website no longer needs `OPENAI_API_KEY`, `OPENAI_MODEL` or an AI API billing setup. You may remove the old `OPENAI_API_KEY` environment variable from Vercel after the new deployment is live. Do not publish or commit API keys.
+The State/UT selector is a reminder to verify local law, not a state-law determination engine. The official-resource links are external portals and their availability, eligibility rules, fees and procedures can change. This project does not file complaints, contact authorities, check case status automatically or guarantee a response.
 
+## Privacy and billing
+
+The OpenAI-powered assistant and its Vercel serverless endpoint have been removed. The static site does not require `OPENAI_API_KEY`, `OPENAI_MODEL` or paid AI API usage. Once the replacement deployment is live, the old OpenAI environment variable can be removed from Vercel and the old key revoked in the OpenAI Platform. Never publish API keys.
+
+The Legal Pathway Finder does not transmit the typed description to the application backend. Users should still avoid entering sensitive identifiers or private documents into any public website.
+
+Last reviewed for this implementation: 17 December 2026. Official portals and legal rules can change; verify at the source before relying on them.
