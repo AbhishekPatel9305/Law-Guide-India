@@ -179,3 +179,15 @@ Five additional State Act records have been added to the searchable local catalo
 - Uttar Pradesh — The Uttar Pradesh Regulation of Urban Premises Tenancy Act, 2021
 
 Each record links to an official India Code source or jurisdiction catalogue. Section headings and plain-language notes are included only where they were checked against the official Act record/text. The Haryana entry is catalogue-only and intentionally has no locally indexed sections yet. These additions are a first curated batch, not a complete State law inventory; amendments, rules, commencement and Gazette notifications must still be checked.
+
+
+### State Act catalogue expansion — batch 2
+
+Five additional State Acts have been added to the searchable local catalogue:
+- Gujarat — The Gujarat Panchayats Act, 1993
+- Karnataka — The Karnataka Municipalities Act, 1964
+- Kerala — The Kerala Panchayat Raj Act, 1994
+- Tamil Nadu — The Tamil Nadu Panchayats Act, 1994
+- Rajasthan — The Rajasthan Panchayati Raj Act, 1994
+
+Each entry links to an official India Code-hosted Act document. Selected section headings and navigation summaries are included where visible in the linked official text; these are not a complete transcription or a guarantee that all later amendments are consolidated. Check State Gazette publications, current rules, commencement notifications and amendments. This is another curated batch, not a complete catalogue for these States.
