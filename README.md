@@ -307,7 +307,7 @@ Official sources:
 
 Expanded ten state Acts in one consolidated source-verification batch: Himachal Pradesh (18 headings), Punjab (42), Bihar (10), Madhya Pradesh (10), Telangana (20), Uttarakhand (32), Kerala (23), Tamil Nadu (32), Rajasthan (3) and Sikkim (48). These are selected section-heading navigation entries, not full or consolidated legal texts. Check the relevant State Gazette, amendments, rules and notifications for current law.
 
-Chhattisgarh, Goa and Tripura still need primary-source section verification; other states' existing indexes also remain partial. See `LEGAL-DATA-QUALITY-AUDIT.md` for the sources and scope limitations. No Vercel deployment or hosting configuration was changed.
+Chhattisgarh and Tripura still need primary-source section verification; Goa now has a selected section-heading index, subject to the amendment-cutoff caveat in the audit. Other states' existing indexes also remain partial. See `LEGAL-DATA-QUALITY-AUDIT.md` for the sources and scope limitations. No Vercel deployment or hosting configuration was changed.
 
 
 ### Goa Panchayat Raj Act section index
