@@ -247,3 +247,18 @@ Seven Union Territory-specific catalogue records have been added:
 **Delhi note:** The Government of India UT governance report states that NCT Delhi does not have Panchayats. Delhi is therefore not assigned a fictional Panchayat Act entry; urban local government is governed through separate municipal legislation.
 
 Official sources include the Ministry of Panchayati Raj's State/UT Act listing, India Code, the DNH & DD Official Gazette, and the Ministry of Home Affairs extension notification for Chandigarh. Selected Puducherry and DNH & DD section headings are included where verified; other new entries remain catalogue-only or applicability pointers pending direct text verification. These are not complete consolidated legal texts. Check current adaptations, amendments, rules, commencement and Gazette notifications before legal reliance.
+
+
+### Source-code data correction and section indexing — 17 December 2026
+
+- Added 25 section-heading/navigation records for the Haryana Panchayati Raj Act, 1994, checked against the Haryana Development and Panchayats Department's official Act PDF.
+- Added 20 section-heading/navigation records for the Andaman and Nicobar Islands (Panchayats) Regulation, 1994, checked against the Andaman and Nicobar Gazette PDF.
+- Corrected Lakshadweep's legal status: the UT Directorate of Panchayats expressly states that the 1994 Regulation was repealed and replaced by the Lakshadweep Panchayat Regulation, 2022. The 1994 record is now marked `Replaced`; a separate 2022 current-law record has been added. Its link currently points to the official UT Directorate page because a direct Regulation PDF URL was not verified.
+- No Vercel deployment or hosting configuration was changed.
+
+Sources:
+- Haryana Department PDF: https://www.haryanadp.gov.in/wp-content/uploads/2024/12/Haryana-Panchayati-Raj-Act-1994-English-1.pdf
+- Andaman and Nicobar Gazette PDF: https://rdpri.andamannicobar.gov.in/docs/Panchayat_Regulation.pdf
+- Lakshadweep Directorate of Panchayats (repeal/replacement confirmation): https://lakshadweep.gov.in/departments-new/directorate-of-panchayats/
+
+Section headings are navigation metadata, not full statutory text. The source PDFs and subsequent Gazette amendments remain controlling.
