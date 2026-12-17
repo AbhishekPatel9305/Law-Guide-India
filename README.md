@@ -318,3 +318,8 @@ Added 296 section-heading navigation entries for the Goa Panchayat Raj Act, 1994
 ### Tripura and Lakshadweep section indexes
 
 Added 64 selected section-heading navigation entries for the Tripura Panchayats Act, 1993, and 32 for the Lakshadweep Panchayat Regulation, 2022. Tripura headings come from the State Election Commission-hosted Act contents; Lakshadweep headings come from the 2022 Gazette of India Regulation. These are navigation aids, not consolidated current legal text. Chhattisgarh remains pending because the discovered scan was an amending Act, not a reliable contents source for the principal Act. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and amendment caveats.
+
+
+### Chhattisgarh source verification note
+
+The Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 remains catalogue-only. A source audit found that the previously linked India Code bitstream and related OCR landing page did not provide a verifiable contents page for the principal Act; the visible scan/OCR included amendment material and mismatched references. The record now points to the Ministry of Panchayati Raj's official State Acts listing instead. No section headings have been inferred. See `LEGAL-DATA-QUALITY-AUDIT.md`.
