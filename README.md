@@ -231,3 +231,19 @@ Seven additional State-level local-governance instruments have been added:
 **Meghalaya coverage note:** Meghalaya does not have a general Part IX Panchayati Raj Act. Rural/local self-government is structured through the three Sixth Schedule Autonomous District Councils (Khasi, Jaintia and Garo Hills) and their laws/rules. This batch does not invent a single statewide Panchayat Act or mislabel District Council rules as an Act. See the Meghalaya District Council Affairs Department for the official framework.
 
 This completes a State-level local-governance starter entry for all 28 States across the catalogue batches, while respecting distinct Sixth Schedule/traditional systems. It does not mean every State Act, amendment, rule or local body instrument has been exhaustively indexed. Some entries are catalogue-only pending direct section-text verification. Verify current Gazette amendments, commencement, rules and notifications before legal reliance.
+
+
+### Union Territory local-governance coverage
+
+Seven Union Territory-specific catalogue records have been added:
+- Andaman and Nicobar Islands — Andaman and Nicobar Islands (Panchayats) Regulation, 1994
+- Lakshadweep — Lakshadweep Panchayats Regulation, 1994
+- Puducherry — Puducherry Village and Commune Panchayats Act, 1973
+- Dadra and Nagar Haveli and Daman and Diu — combined Panchayat Regulation, 2012 (adapted in 2020)
+- Jammu and Kashmir — Jammu and Kashmir Panchayati Raj Act, 1989
+- Ladakh — jurisdiction-specific pointer to the same 1989 Act framework; not a separate enactment
+- Chandigarh — Punjab Panchayati Raj Act, 1994 as extended by MHA notification G.S.R. 398(E), dated 23 April 1994
+
+**Delhi note:** The Government of India UT governance report states that NCT Delhi does not have Panchayats. Delhi is therefore not assigned a fictional Panchayat Act entry; urban local government is governed through separate municipal legislation.
+
+Official sources include the Ministry of Panchayati Raj's State/UT Act listing, India Code, the DNH & DD Official Gazette, and the Ministry of Home Affairs extension notification for Chandigarh. Selected Puducherry and DNH & DD section headings are included where verified; other new entries remain catalogue-only or applicability pointers pending direct text verification. These are not complete consolidated legal texts. Check current adaptations, amendments, rules, commencement and Gazette notifications before legal reliance.
