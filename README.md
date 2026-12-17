@@ -109,6 +109,14 @@ The resource directory prioritises primary government and court portals:
 - Homepage topic cards link directly to the corresponding filtered Acts Library. Homepage Smart Legal Search shows live Act/section suggestions.
 - Document drafts add indicative statutory references: RTI Act sections 6–7, Consumer Protection Act sections 35/38/39, or BNSS section 173 for a general police-information request. These are prompts to verify, not conclusions that the provision applies.
 
+### Live government structured-source integration
+
+The Acts Library now includes a separate live catalogue loader for NeGD's Nyaykosh (Law as Code) read-only API, and Smart Legal Search can query that catalogue independently of the local curated index. The Act Reader can check whether a matching Act is available and fetch a provision on demand. API base: `https://lawascode.negd.in/laac-api/v1`; developer documentation: https://lawascode.negd.in/api-docs. The documented read endpoints include `GET /laws`, `GET /laws/{slug}`, `GET /laws/{slug}/provisions`, and `GET /laws/{slug}/provisions/{provision}`, plus PDF and XML endpoints.
+
+This integration is read-only and does not require a secret key according to the published API documentation. It depends on the upstream service being online and permitting browser cross-origin requests; when unavailable, the site falls back to its curated local index and official India Code links. The current Nyaykosh catalogue is not a complete all-India corpus, so a missing law is not evidence that the law does not exist. Its API response is structured government-hosted material, but the Official Gazette remains the authoritative legal publication. The UI keeps that distinction visible.
+
+NeGD describes Nyaykosh as publishing Acts and Rules in citizen-readable form, official PDF, LegalDocML/Akoma Ntoso XML and versioned REST APIs. See [NeGD project description](https://negd.gov.in/our_projects/nyaykosh-law-as-code/), [Nyaykosh portal](https://lawascode.negd.in/) and [API documentation](https://lawascode.negd.in/api-docs).
+
 ### Dataset coverage and source integrity
 
 The current dataset is a curated educational starter library, not an exhaustive statutory database. It includes the Constitution, BNS, BNSS, BSA, key civil/family/property/consumer/cyber/labour/business/tax/environment/RTI/education/traffic laws and selected Punjab State legislation. The State/UT filter lists all jurisdictions, but detailed State Act coverage is currently only seeded for Punjab; other states must be populated from their official consolidated Acts, rules and Gazettes before they can be represented as indexed coverage.
