@@ -333,3 +333,10 @@ The Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 remains catalogu
 - No Vercel configuration or deployment was changed.
 
 Sources: https://panchayat.gov.in/state-panchayati-raj-acts-rules-regulations/ ; https://chandigarh.gov.in/state-election-commission ; https://chandigarh.gov.in/sites/default/files/documents/Punjab-Panchayati-Act-1994.pdf
+
+
+### Himachal Pradesh Panchayati Raj Act index expansion — 17 December 2026
+
+Expanded the selected section-heading navigation index using the Himachal Pradesh Government-hosted consolidated English text. The amendment history lists H.P. Act No. 14 of 2025 and H.P. Act No. 1 of 2026. The index is partial; check later Gazette amendments, commencement notifications and rules. Chhattisgarh remains catalogue-only because the candidate India Code bitstream is actually the Madhya Pradesh Act and the available OCR is not reliable for the Chhattisgarh principal Act.
+
+Source: https://dms.hp.gov.in/ViewPDF.aspx?fn=b1yWycx67rktY%2FfkeUsCAO9zB8NGJ%2B%2BWZ0m1onV5u9yHZslStvYYQyz7trYJDID7&ot=2LiD6ggCMIp9mzvYCQJmrg%3D%3D
