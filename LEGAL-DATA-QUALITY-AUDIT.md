@@ -40,7 +40,7 @@ For each Act selected for expansion:
 ## Priority queue
 
 First priority — empty section indexes where official sources can be checked:
-- Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993
+- Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 — primary Act scan/contents verification remains pending; do not use the mismatched India Code bitstream/OCR copy as a heading source.
 - Tripura Panchayat Act, 1993
 - Lakshadweep Panchayat Regulation, 2022 (current Regulation; direct bare-text URL still to be verified)
 
@@ -162,3 +162,16 @@ Official source: https://goaprintingpress.gov.in/gpp/acts/Panchayat_Raj_Act.pdf
 Official sources:
 - Tripura Panchayats Act, 1993 (Tripura State Election Commission): https://sec.tripura.gov.in/sites/default/files/2022-05/The%20Tripura%20Panchayats%20Act%2C%201993.pdf
 - Lakshadweep Panchayat Regulation, 2022 (Gazette of India Extraordinary, 19 September 2022): https://cdnbbsr.s3waas.gov.in/s32b8eba3cb0d0f1d761cb74d94a5ace36/uploads/2024/08/202408271408443684.pdf
+
+
+## Update — 17 December 2026 (Chhattisgarh source-pointer correction)
+
+- Rechecked the Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 source before indexing. The India Code bitstream previously linked in the catalogue did not open as a verifiable principal-Act contents source; its related OCR landing page exposes text for the Chhattisgarh Panchayat Raj (Sanshodhan) Adhiniyam, 2003 and shows corrupted/mixed preamble text. A separate India Code-hosted scan returned Madhya Pradesh Panchayat Raj Avam Gram Swaraj Act contents, not Chhattisgarh. These are not safe sources for transcribing Chhattisgarh principal-Act headings.
+- Replaced the misleading direct bitstream URL in the catalogue with the Ministry of Panchayati Raj's official State Panchayati Raj Acts listing, which identifies the Chhattisgarh principal Act and notes the 2008 amendment.
+- No Chhattisgarh section headings were added. The index remains pending until a legible official Chhattisgarh Gazette/department principal-Act scan and relevant amendments can be checked. This is an intentional quality hold, not a missing-work claim.
+- No Vercel configuration or deployment was changed.
+
+Sources:
+- Ministry of Panchayati Raj State Acts listing: https://panchayat.gov.in/state-panchayati-raj-acts-rules-regulations/
+- eCourtsIndia OCR landing page (discovery/cross-check only; not used for headings): https://indiacode.ecourtsindia.com/chhattisgarh-panchayat-raj-avam-gram-swaraj-adhiniyam-1993/
+- Mismatched India Code bitstream (not used): https://www.indiacode.nic.in/server/api/core/bitstreams/a706d837-29dc-4b34-962f-37f72093ae70/content
