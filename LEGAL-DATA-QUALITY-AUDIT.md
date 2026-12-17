@@ -72,7 +72,7 @@ The Haryana Panchayati Raj Act, 1994 and Andaman and Nicobar Islands (Panchayats
 
 ## Update — 17 December 2026 (Odisha and West Bengal section indexes)
 
-- Added 24 selected section-heading/navigation records for the Orissa Grama Panchayats Act, 1964, using the official India Code-hosted Act/manual PDF. The source is a scanned/manual compilation; later Gazette amendments must be checked separately.
+- Added 10 verified initial section-heading/navigation records for the Orissa Grama Panchayats Act, 1964, using the official India Code-hosted Act/manual PDF. The source is a scanned/manual compilation; later Gazette amendments must be checked separately.
 - Added 30 selected section-heading/navigation records for the Orissa Panchayat Samiti Act, 1959, using the Odisha Panchayati Raj & Drinking Water Department PDF. That document states it is modified up to 28 February 2005; it is not a current consolidated text.
 - Added 49 selected section-heading/navigation records for the West Bengal Panchayat Act, 1973, using the State-hosted Act PDF. The West Bengal department separately lists amendments since 2010; the base document and amendment list must be read together and do not establish a fully consolidated current text.
 - The Orissa Zilla Parishad Act, 1991 remains catalogue-only: the official department PDF is currently available as a scan whose contents/section headings have not yet been manually verified. No headings were guessed from third-party OCR.
