@@ -12,7 +12,7 @@ The official Government of India repository is [India Code](https://www.indiacod
 
 - The catalogue has 75 Act/instrument records after the Lakshadweep 2022 Regulation was added and the repealed 1994 Regulation retained as historical.
 - State and Union Territory entries are intended as starter coverage. A jurisdiction having one local-governance entry does not mean all its legislation is covered.
-- Several records still have an empty local `sections` array. Priority candidates include Assam Panchayat Act, Chhattisgarh Panchayat Raj Adhiniyam, Himachal Pradesh Panchayati Raj Act, Goa Panchayat Raj Act, Sikkim Panchayat Act, Tripura Panchayat Act, current Lakshadweep Panchayat Regulation, 2022, and the Ladakh and Chandigarh applicability pointers. Haryana and Andaman and Nicobar Islands now have selected section-heading indexes.
+- Several records still have an empty local `sections` array. Priority candidates include Chhattisgarh Panchayat Raj Adhiniyam, Himachal Pradesh Panchayati Raj Act, and the Ladakh and Chandigarh applicability pointers. Tripura and Lakshadweep now have selected section-heading indexes; Assam, Goa, Sikkim, Haryana and Andaman and Nicobar Islands also have selected indexes, all partial.
 - An empty local section array means the project has not indexed section headings locally. It does not mean the source Act has no sections.
 - Several records are applicability pointers to a law enacted elsewhere, rather than separate enactments (for example Ladakh and Chandigarh). Keep these distinctions explicit.
 
@@ -41,8 +41,6 @@ For each Act selected for expansion:
 
 First priority — empty section indexes where official sources can be checked:
 - Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 — primary Act scan/contents verification remains pending; do not use the mismatched India Code bitstream/OCR copy as a heading source.
-- Tripura Panchayat Act, 1993
-- Lakshadweep Panchayat Regulation, 2022 (current Regulation; direct bare-text URL still to be verified)
 
 Second priority — verify applicability and current adaptations:
 - Jammu and Kashmir Panchayati Raj Act, 1989 as applied/adapted for Ladakh
