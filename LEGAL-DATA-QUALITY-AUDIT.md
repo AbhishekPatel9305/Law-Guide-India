@@ -12,7 +12,7 @@ The official Government of India repository is [India Code](https://www.indiacod
 
 - The catalogue has 75 Act/instrument records after the Lakshadweep 2022 Regulation was added and the repealed 1994 Regulation retained as historical.
 - State and Union Territory entries are intended as starter coverage. A jurisdiction having one local-governance entry does not mean all its legislation is covered.
-- Several records still have an empty local `sections` array. Priority candidates include the Odisha Zilla Parishad Act, 1991 (official PDF is a scan and section headings have not yet been manually verified), Assam Panchayat Act, Chhattisgarh Panchayat Raj Adhiniyam, Himachal Pradesh Panchayati Raj Act, Goa Panchayat Raj Act, Sikkim Panchayat Act, Tripura Panchayat Act, current Lakshadweep Panchayat Regulation, 2022, and the Ladakh and Chandigarh applicability pointers. Haryana and Andaman and Nicobar Islands now have selected section-heading indexes.
+- Several records still have an empty local `sections` array. Priority candidates include Assam Panchayat Act, Chhattisgarh Panchayat Raj Adhiniyam, Himachal Pradesh Panchayati Raj Act, Goa Panchayat Raj Act, Sikkim Panchayat Act, Tripura Panchayat Act, current Lakshadweep Panchayat Regulation, 2022, and the Ladakh and Chandigarh applicability pointers. Haryana and Andaman and Nicobar Islands now have selected section-heading indexes.
 - An empty local section array means the project has not indexed section headings locally. It does not mean the source Act has no sections.
 - Several records are applicability pointers to a law enacted elsewhere, rather than separate enactments (for example Ladakh and Chandigarh). Keep these distinctions explicit.
 
@@ -40,7 +40,6 @@ For each Act selected for expansion:
 ## Priority queue
 
 First priority — empty section indexes where official sources can be checked:
-- Orissa Zilla Parishad Act, 1991 (official department PDF currently available as a scan; manual page-by-page heading verification is pending)
 - Assam Panchayat Act, 1994
 - Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993
 - Himachal Pradesh Panchayati Raj Act, 1994
@@ -84,3 +83,15 @@ Sources:
 - Odisha Zilla Parishad Act scan: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
 - West Bengal Panchayat Act: https://www.indiacode.nic.in/bitstream/123456789/14529/1/act41.pdf
 - West Bengal department Act/amendment listing: https://prd.wb.gov.in/acts-and-rules
+
+
+## Update — 17 December 2026 (Odisha Zilla Parishad section index)
+
+- Added 55 section-heading/navigation entries for the Orissa Zilla Parishad Act, 1991 from the official Odisha Panchayati Raj & Drinking Water Department PDF table of contents.
+- The indexed headings include inserted provisions such as sections 6-A, 31-A and 33-A; section 17 is omitted in the source table of contents and was not fabricated.
+- The Act PDF reproduces the Gazette text and amendment notes, but it is not a guarantee of a fully consolidated current version. Check later State Gazette amendments, rules, notifications and commencement orders.
+- The earlier scan-verification queue item is closed for section-heading indexing only. This does not certify every provision's current amended wording.
+- No Vercel deployment or hosting configuration was changed.
+
+Official source: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
+India Code Act record: https://www.indiacode.nic.in/indiacode/handle/123456789/13730?view_type=browse
