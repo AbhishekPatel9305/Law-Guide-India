@@ -44,7 +44,7 @@ First priority — empty section indexes where official sources can be checked:
 
 Second priority — deepen verified local-governance coverage:
 - Chhattisgarh principal Act source and section-heading verification
-- Expand the selected Himachal Pradesh Panchayati Raj Act index and verify later amendments
+- Continue expanding the Himachal Pradesh Panchayati Raj Act selected index; its official consolidated English text lists amendments through H.P. Act No. 1 of 2026, but later Gazette updates and rules still need checking
 
 Third priority — broaden beyond Panchayati Raj:
 - Add missing State and UT Acts across criminal, civil, family, tenancy, land/revenue, labour, education, municipal, consumer, environment and welfare domains.
@@ -187,3 +187,17 @@ Sources:
 - Jammu and Kashmir Panchayati Raj Act, 1989 (Law Department copy): https://law.jk.gov.in/jklawData/StaActs/Panchayati%20Raj%20Act%2C%201989.pdf
 - Chandigarh State Election Commission (Act and Rules): https://chandigarh.gov.in/state-election-commission
 - Punjab Panchayati Raj Act, 1994, Chandigarh-hosted PDF including G.S.R. 368(E): https://chandigarh.gov.in/sites/default/files/documents/Punjab-Panchayati-Act-1994.pdf
+
+
+## Update — 17 December 2026 (Himachal Pradesh section index expansion)
+
+- Expanded the selected navigation index for the Himachal Pradesh Panchayati Raj Act, 1994 from 18 to 70 selected section headings. Added selected entries covering Panchayat Samitis, Zila Parishads, finance, taxation, budgets, elections, administration, planning and rule-making.
+- The source is the Himachal Pradesh Government-hosted consolidated English Act PDF. Its amendment history lists H.P. Act No. 14 of 2025 and H.P. Act No. 1 of 2026 (published 9 January 2026). The index remains selected, not exhaustive; check later Gazette amendments, commencement notifications and rules before relying on current law.
+- **Chhattisgarh remains unindexed.** The India Code bitstream previously associated with the Chhattisgarh Act opens the Madhya Pradesh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993, not the Chhattisgarh principal Act. The eCourtsIndia discovery page's OCR/contents material is also unreliable for principal-Act headings, exposing amendment material and corrupted/mixed references. The Ministry of Panchayati Raj listing is retained only as a discovery pointer; no headings have been guessed. A legible official Chhattisgarh principal-Act Gazette/consolidated text is still required.
+- No Vercel configuration or deployment was changed.
+
+Sources:
+- Himachal Pradesh Government consolidated Act PDF: https://dms.hp.gov.in/ViewPDF.aspx?fn=b1yWycx67rktY%2FfkeUsCAO9zB8NGJ%2B%2BWZ0m1onV5u9yHZslStvYYQyz7trYJDID7&ot=2LiD6ggCMIp9mzvYCQJmrg%3D%3D
+- Ministry of Panchayati Raj listing for Chhattisgarh: https://panchayat.gov.in/state-panchayati-raj-acts-rules-regulations/
+- Chhattisgarh eCourtsIndia OCR discovery page (not used for headings): https://indiacode.ecourtsindia.com/chhattisgarh-panchayat-raj-avam-gram-swaraj-adhiniyam-1993/
+- Mismatched India Code bitstream (not used): https://www.indiacode.nic.in/bitstream/123456789/12801/1/the_chhattisgarh_panchayat_raj_avam_gram_swaraj_adhiniyam%2C_1993_no._1_of_1994_date_24.01.1994.pdf
