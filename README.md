@@ -288,3 +288,16 @@ Official sources:
 - No Vercel deployment or hosting configuration was changed.
 
 Official source: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
+
+
+### Assam Panchayat Act section-index expansion — 17 December 2026
+
+- Added 76 selected section-heading/navigation records for the Assam Panchayat Act, 1994, covering the three Panchayat tiers, elections, finance, oversight and rule-making.
+- Headings are based on the Act contents page in the PRS-hosted copy and cross-checked with the Government of Assam Legislative Department's official Act listing.
+- The PRS copy notes appended amendments 3 of 2018, 51 of 2023 and 27 of 2025. This is not a consolidated current text; check the latest State Gazette and amendments before relying on any provision.
+- No Vercel deployment or hosting configuration was changed.
+
+Official sources:
+- Assam Legislative Department: https://legislative.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-assam-act-noxviii-of-1994
+- Assam Panchayat & Rural Development Department: https://pnrd.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-with-rules-2008
+- Act contents / amendment compilation: https://prsindia.org/files/bills_acts/acts_states/assam/1994/1994Assam17.pdf
