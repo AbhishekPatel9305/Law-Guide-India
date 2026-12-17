@@ -9,9 +9,21 @@ const clearSearch=document.getElementById("clear-search");
 const cards=[...document.querySelectorAll(".category-card")];
 const noResults=document.getElementById("no-results");
 function filterTopics(value){
- const query=value.trim().toLowerCase();let visible=0;
- cards.forEach(card=>{const match=!query||((card.textContent+" "+(card.dataset.keywords||"")).toLowerCase().includes(query));card.hidden=!match;if(match)visible++;});
+ const query=value.trim().toLocaleLowerCase();let visible=0;
+ cards.forEach(card=>{const match=!query||((card.textContent+" "+(card.dataset.keywords||"")).toLocaleLowerCase().includes(query));card.hidden=!match;if(match)visible++;});
  if(noResults)noResults.hidden=visible!==0;
+ const box=document.getElementById("home-law-results"),db=window.INDIAN_LAWS;
+ if(!box||!db)return;box.replaceChildren();box.hidden=!query;if(!query)return;
+ const matches=[];
+ db.acts.forEach(act=>{
+  const actText=[act.title,act.shortName,act.year,act.category,act.overview,(act.replaces||[]).join(" ")].join(" ").toLocaleLowerCase();
+  if(actText.includes(query))matches.push({act,section:null});
+  act.sections.forEach((section,index)=>{const sectionText=[section.sectionNumber,section.title,section.simpleExplanation,section.keywords].join(" ").toLocaleLowerCase();const compact=query.replace(/\s/g,"");const combined=compact===String(act.shortName).toLocaleLowerCase()+String(section.sectionNumber).toLocaleLowerCase();const sectionNumberQuery=query==="section "+String(section.sectionNumber).toLocaleLowerCase();if(sectionText.includes(query)||combined||sectionNumberQuery)matches.push({act,section,index});});
+ });
+ const heading=document.createElement("p");heading.className="eyebrow";heading.textContent=matches.length+" matching Acts / sections";box.appendChild(heading);
+ matches.slice(0,6).forEach(match=>{const card=document.createElement("article");card.className="directory-card";const title=document.createElement("h3");title.textContent=match.section?match.act.shortName+" · Section "+match.section.sectionNumber+": "+match.section.title:match.act.title;const desc=document.createElement("p");desc.textContent=match.section?match.section.simpleExplanation:match.act.overview;const link=document.createElement("a");link.href="act-reader.html?id="+encodeURIComponent(match.act.id)+(match.section?"#section-"+match.index:"");link.textContent=match.section?"Read section ↗":"Open Act Reader ↗";card.append(title,desc,link);box.appendChild(card);});
+ if(!matches.length){const note=document.createElement("p");note.textContent="No exact match in the curated library. Try a broader term or search the complete official India Code portal.";const link=document.createElement("a");link.href="search.html?q="+encodeURIComponent(query);link.textContent="Open detailed search ↗";box.append(note,link);}
+ const more=document.createElement("p"),moreLink=document.createElement("a");moreLink.href="search.html?q="+encodeURIComponent(query);moreLink.textContent="View all search results ↗";more.appendChild(moreLink);box.appendChild(more);
 }
 if(searchInput){searchInput.addEventListener("input",()=>filterTopics(searchInput.value));}
 if(clearSearch){clearSearch.addEventListener("click",()=>{searchInput.value="";filterTopics("");searchInput.focus();});}
