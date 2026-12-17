@@ -40,11 +40,7 @@ For each Act selected for expansion:
 ## Priority queue
 
 First priority — empty section indexes where official sources can be checked:
-- Assam Panchayat Act, 1994
 - Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993
-- Himachal Pradesh Panchayati Raj Act, 1994
-- Goa Panchayat Raj Act, 1994
-- Sikkim Panchayat Act, 1993
 - Tripura Panchayat Act, 1993
 - Lakshadweep Panchayat Regulation, 2022 (current Regulation; direct bare-text URL still to be verified)
 
@@ -127,7 +123,7 @@ A consolidated source-verification pass expanded section-heading navigation for 
 
 These additions are selected navigation metadata only. They are not complete Act transcriptions or consolidated current law. The source copies have different amendment cut-offs; check each State Gazette, amendment Acts, rules and notifications before relying on a provision. A heading's presence does not establish that its text remains unchanged or in force.
 
-The following state catalogue records still have no section index in this batch because an adequate primary-source contents/text verification was not completed: Chhattisgarh, Goa and Tripura. Other states retain their previous starter/selected indexes and should not be treated as comprehensively indexed. UT records are tracked separately. Do not mark the nationwide coverage task complete until every applicable state Act has been checked against a primary source.
+The following state catalogue records still have no section index because adequate primary-source section-heading verification is not yet complete: Chhattisgarh and Tripura. Goa now has a selected section index, but its Manual of Goa Laws copy records amendments only through 2007; later amendments and current operative wording require separate verification. Other states retain their previous starter/selected indexes and should not be treated as comprehensively indexed. UT records are tracked separately. Do not mark the nationwide coverage task complete until every applicable state Act has been checked against a primary source.
 
 Sources used:
 - Himachal Pradesh official Panchayati Raj Department: https://panchayat.hp.gov.in/sites/default/files/THE%20HIMACHAL%20PRADESH%20PANCHAYATI%20RAJ%20ACT%2C%201994hindi%28final%29_0.pdf
@@ -144,3 +140,13 @@ Sources used:
 - Sikkim official Gazette: https://www.sikkim.gov.in/uploads/Gazette/PART_1_1993_THE_SIKKIM_PANCHAYAT_ACT_20221105.pdf
 
 No Vercel deployment or hosting configuration was changed.
+
+
+## Update — 17 December 2026 (Goa Panchayat Raj Act section index)
+
+- Added 296 section-heading/navigation entries for the Goa Panchayat Raj Act, 1994, including lettered provisions shown in the Arrangement of Sections (for example 47-A, 112-A to 112-F, 115-A to 115-Z-F, 201-A, 239-A to 239-C, 241-A and 244-A to 244-B).
+- Headings were indexed from the Government of Goa Department of Printing & Stationery's Manual of Goa Laws, Vol. III, which reproduces the Act and its Arrangement of Sections.
+- The amendment list in that manual copy runs through the 2007 amendment. This is not proof of current consolidation or in-force wording; check all later Goa Gazette amendments, rules and commencement notifications.
+- Section 10-A appears in the contents with no title; it is not given an invented heading. The index is navigation metadata only, not statutory text.
+
+Official source: https://goaprintingpress.gov.in/gpp/acts/Panchayat_Raj_Act.pdf
