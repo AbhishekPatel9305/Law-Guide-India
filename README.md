@@ -312,4 +312,4 @@ Chhattisgarh, Goa and Tripura still need primary-source section verification; ot
 
 ### Goa Panchayat Raj Act section index
 
-Added 246 section-heading navigation entries for the Goa Panchayat Raj Act, 1994, from the Government of Goa's Manual of Goa Laws, Vol. III. Its listed amendment history runs through 2007, so later amendments and current operative wording must be checked against the latest Goa Gazette. This is a navigation index, not a consolidated bare Act. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and limitations.
+Added 296 section-heading navigation entries for the Goa Panchayat Raj Act, 1994, from the Government of Goa's Manual of Goa Laws, Vol. III. Its listed amendment history runs through 2007, so later amendments and current operative wording must be checked against the latest Goa Gazette. This is a navigation index, not a consolidated bare Act. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and limitations.
