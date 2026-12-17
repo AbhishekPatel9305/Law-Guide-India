@@ -323,3 +323,13 @@ Added 64 selected section-heading navigation entries for the Tripura Panchayats 
 ### Chhattisgarh source verification note
 
 The Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 remains catalogue-only. A source audit found that the previously linked India Code bitstream and related OCR landing page did not provide a verifiable contents page for the principal Act; the visible scan/OCR included amendment material and mismatched references. The record now points to the Ministry of Panchayati Raj's official State Acts listing instead. No section headings have been inferred. See `LEGAL-DATA-QUALITY-AUDIT.md`.
+
+
+### Ladakh and Chandigarh local-governance applicability verification — 17 December 2026
+
+- **Ladakh:** The Ministry of Panchayati Raj lists the Jammu and Kashmir Panchayati Raj Act, 1989 as the adopted framework for Ladakh after the 31 October 2019 reorganisation. The catalogue links the underlying Act and separately records the Ministry's applicability listing. This is not a separate Ladakh enactment; verify Ladakh-specific notifications and later changes.
+- **Chandigarh:** MHA notification G.S.R. 368(E), dated 23 April 1994, extends the Punjab Panchayati Raj Act, 1994 to Chandigarh with modifications. The Chandigarh Administration hosts the Act and Panchayat Rules on its State Election Commission page. This is an extension record, not a separate Chandigarh Act.
+- No section headings were inferred for either applicability record. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and currency limitations.
+- No Vercel configuration or deployment was changed.
+
+Sources: https://panchayat.gov.in/state-panchayati-raj-acts-rules-regulations/ ; https://chandigarh.gov.in/state-election-commission ; https://chandigarh.gov.in/sites/default/files/documents/Punjab-Panchayati-Act-1994.pdf
