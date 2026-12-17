@@ -100,6 +100,25 @@ The resource directory prioritises primary government and court portals:
 - Ministry of Labour & Employment SAMADHAN: https://samadhan.labour.gov.in/
 - Emergency Response Support System 112: https://112.gov.in/
 
+## Dynamic Indian Acts and Sections Library
+
+- `indian-laws-data.js` is the shared structured dataset used by the Acts Library, homepage live search, Smart Legal Search and Act Reader.
+- `acts.html` now supports instant search, the site's 16 exact homepage subject categories, Central/State jurisdiction, State/UT selection and Active/Replaced status.
+- `act-reader.html?id=<act-id>` provides a sticky section/article contents list, simple-language explanations, official-source mode and copy-citation actions.
+- `search.html` searches Act names, abbreviations, years, section numbers, section headings, explanatory terms and keywords. Combined references such as `BNS 318` and `Section 138` are supported.
+- Homepage topic cards link directly to the corresponding filtered Acts Library. Homepage Smart Legal Search shows live Act/section suggestions.
+- Document drafts add indicative statutory references: RTI Act sections 6–7, Consumer Protection Act sections 35/38/39, or BNSS section 173 for a general police-information request. These are prompts to verify, not conclusions that the provision applies.
+
+### Dataset coverage and source integrity
+
+The current dataset is a curated educational starter library, not an exhaustive statutory database. It includes the Constitution, BNS, BNSS, BSA, key civil/family/property/consumer/cyber/labour/business/tax/environment/RTI/education/traffic laws and selected Punjab State legislation. The State/UT filter lists all jurisdictions, but detailed State Act coverage is currently only seeded for Punjab; other states must be populated from their official consolidated Acts, rules and Gazettes before they can be represented as indexed coverage.
+
+Each Act record includes a source URL and curated section/article headings, explanations and search terms. The `officialText` field is intentionally null where an exact current statutory transcription has not been ingested and verified. The Act Reader's “Official Bare Act Text” mode therefore links users to the official source instead of fabricating or labelling summaries as enacted text. This is deliberate: a verified official-text ingestion pipeline, amendment/version tracking and section-level source citations are required before displaying a full bare-act transcription.
+
+The predecessor references for IPC/CrPC/Indian Evidence Act and Income-tax Act, 1961 are transition research aids. They are not guaranteed one-to-one section equivalences. The Income-tax Act, 2025 came into force on 1 April 2026; the 1961 Act may remain relevant for earlier tax years and preserved proceedings. The DPDP Act has phased commencement, so verify the commencement notification for the provision and date in question.
+
+Primary sources include [India Code](https://www.indiacode.nic.in/), [Legislative Department](https://legislative.gov.in/), [Ministry of Home Affairs — new criminal laws](https://www.mha.gov.in/), [Income Tax Department](https://www.incometaxindia.gov.in/), [MeitY](https://www.meity.gov.in/) and the relevant State Government/Gazette. See the official [BNS Act record](https://www.indiacode.nic.in/handle/123456789/20062), [BSA Act record](https://www.indiacode.nic.in/handle/123456789/20063), [Income-tax Act 2025 commencement release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248005) and [DPDP commencement notification information](https://indiacode.ecourtsindia.com/rules/enforcement-timeline-for-the-dpdp-act-e1be0965/).
+
 ## Accuracy, safety and legal limitations
 
 This is an independent educational signposting project, not a government website, law firm or legal advice service. The Legal Pathway Finder is a deterministic keyword matcher over a curated set of topics; it is not generative AI, legal reasoning, a lawyer-client service or a complete legal database. A keyword match is not a finding that an offence occurred or that a particular remedy is available.
