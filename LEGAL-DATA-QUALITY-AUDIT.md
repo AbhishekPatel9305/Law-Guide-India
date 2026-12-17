@@ -10,9 +10,9 @@ The official Government of India repository is [India Code](https://www.indiacod
 
 ## Current audit findings
 
-- The catalogue has 74 Act/instrument records according to the dataset record count used in the project progress log.
+- The catalogue has 75 Act/instrument records after the Lakshadweep 2022 Regulation was added and the repealed 1994 Regulation retained as historical.
 - State and Union Territory entries are intended as starter coverage. A jurisdiction having one local-governance entry does not mean all its legislation is covered.
-- At least 15 records currently have an empty local `sections` array. These include entries for Haryana, Odisha (three Acts), West Bengal, Assam, Chhattisgarh, Himachal Pradesh, Goa, Sikkim, Tripura, Andaman and Nicobar Islands, Lakshadweep, Ladakh applicability and Chandigarh applicability.
+- Several records still have an empty local `sections` array. The Haryana Panchayati Raj Act, 1994 and Andaman and Nicobar Islands (Panchayats) Regulation, 1994 have since received selected section-heading indexes. These include entries for Haryana, Odisha (three Acts), West Bengal, Assam, Chhattisgarh, Himachal Pradesh, Goa, Sikkim, Tripura, Andaman and Nicobar Islands, Lakshadweep, Ladakh applicability and Chandigarh applicability.
 - An empty local section array means the project has not indexed section headings locally. It does not mean the source Act has no sections.
 - Several records are applicability pointers to a law enacted elsewhere, rather than separate enactments (for example Ladakh and Chandigarh). Keep these distinctions explicit.
 
@@ -40,7 +40,6 @@ For each Act selected for expansion:
 ## Priority queue
 
 First priority — empty section indexes where official sources can be checked:
-- Haryana Panchayati Raj Act, 1994
 - Orissa Grama Panchayats Act, 1964
 - Orissa Panchayat Samiti Act, 1959
 - Orissa Zilla Parishad Act, 1991
@@ -51,8 +50,7 @@ First priority — empty section indexes where official sources can be checked:
 - Goa Panchayat Raj Act, 1994
 - Sikkim Panchayat Act, 1993
 - Tripura Panchayat Act, 1993
-- Andaman and Nicobar Islands (Panchayats) Regulation, 1994
-- Lakshadweep Panchayats Regulation, 1994
+- Lakshadweep Panchayat Regulation, 2022 (current Regulation; direct bare-text URL still to be verified)
 
 Second priority — verify applicability and current adaptations:
 - Jammu and Kashmir Panchayati Raj Act, 1989 as applied/adapted for Ladakh
@@ -68,3 +66,8 @@ Third priority — broaden beyond Panchayati Raj:
 - Do not claim that all Indian laws are present merely because all 28 States and 8 Union Territories have a starter local-governance entry.
 - Do not treat the independent eCourtsIndia corpus as the official India Code portal. It may be useful for discovering Acts and section headings, but any OCR-derived material must be checked against official scans and Gazette publications.
 - A legal information catalogue is not legal advice. Users should consult the latest Gazette and qualified counsel for legal reliance.
+
+
+## Update — 17 December 2026
+
+The Haryana Panchayati Raj Act, 1994 and Andaman and Nicobar Islands (Panchayats) Regulation, 1994 now have selected section headings indexed from official department/Gazette PDFs. The Lakshadweep Administration confirms the 1994 Regulation has been repealed and replaced by the Lakshadweep Panchayat Regulation, 2022. The catalogue now marks the 1994 instrument as Replaced and adds the 2022 instrument as Active; the direct 2022 bare-Regulation PDF remains to be located. No deployment configuration was changed.
