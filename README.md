@@ -262,3 +262,19 @@ Sources:
 - Lakshadweep Directorate of Panchayats (repeal/replacement confirmation): https://lakshadweep.gov.in/departments-new/directorate-of-panchayats/
 
 Section headings are navigation metadata, not full statutory text. The source PDFs and subsequent Gazette amendments remain controlling.
+
+
+### Odisha and West Bengal section-index expansion — 17 December 2026
+
+- Added 24 selected section-heading/navigation records for the Orissa Grama Panchayats Act, 1964, from the official India Code-hosted Act/manual PDF.
+- Added 30 selected section-heading/navigation records for the Orissa Panchayat Samiti Act, 1959. The Odisha department PDF states it is modified up to 28 February 2005; later amendments must be checked separately.
+- Added 49 selected section-heading/navigation records for the West Bengal Panchayat Act, 1973. The State department separately lists amendments since 2010, so the base Act PDF must not be treated as a fully consolidated current text.
+- The Orissa Zilla Parishad Act, 1991 remains catalogue-only pending manual verification of the official scanned PDF; no section headings were guessed from third-party OCR.
+- These entries are navigational summaries only. Verify current Gazette amendments, rules, notifications, commencement and applicability. No Vercel deployment or hosting configuration was changed.
+
+Official sources:
+- Odisha Grama Panchayats Act: https://www.indiacode.nic.in/bitstream/123456789/13736/1/orissa_grama_panchayats.pdf
+- Odisha Panchayat Samiti Act: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20PS%20ACT%201960.pdf
+- Odisha Zilla Parishad Act: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
+- West Bengal Panchayat Act: https://www.indiacode.nic.in/bitstream/123456789/14529/1/act41.pdf
+- West Bengal Act and amendment listing: https://prd.wb.gov.in/acts-and-rules
