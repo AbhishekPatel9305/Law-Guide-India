@@ -108,3 +108,39 @@ Sources:
 - Government of Assam Legislative Department: https://legislative.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-assam-act-noxviii-of-1994
 - Government of Assam Panchayat & Rural Development Department (Act with Rules, 2008): https://pnrd.assam.gov.in/documents-detail/the-assam-panchayat-act-1994-with-rules-2008
 - PRS-hosted Act contents and appended amendments: https://prsindia.org/files/bills_acts/acts_states/assam/1994/1994Assam17.pdf
+
+
+## Nationwide Panchayat section-index batch — 17 December 2026
+
+A consolidated source-verification pass expanded section-heading navigation for ten state Acts in one batch:
+
+- Himachal Pradesh Panchayati Raj Act, 1994 — 18 headings (official Himachal/IndiaCode-hosted Act contents).
+- Punjab Panchayati Raj Act, 1994 — 42 headings (India Code-hosted Act contents).
+- Bihar Panchayat Raj Act, 2006 — 10 initial headings (India Code Act text; this is a starter index, not full coverage).
+- Madhya Pradesh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 — 10 initial headings (India Code Act contents).
+- Telangana Panchayat Raj Act, 2018 — 20 headings (India Code Act contents).
+- Uttarakhand Panchayati Raj Act, 2016 — 32 headings (India Code Act index).
+- Kerala Panchayat Raj Act, 1994 — 23 initial headings (India Code-hosted Act contents; the contents scan has OCR irregularities, verify the exact numbering in the PDF).
+- Tamil Nadu Panchayats Act, 1994 — 32 headings (State Rural Development & Panchayat Raj Department contents / Act PDF).
+- Rajasthan Panchayati Raj Act, 1994 — 3 initial headings (India Code-hosted Act text).
+- Sikkim Panchayat Act, 1993 — 48 headings (official Sikkim Gazette contents pages).
+
+These additions are selected navigation metadata only. They are not complete Act transcriptions or consolidated current law. The source copies have different amendment cut-offs; check each State Gazette, amendment Acts, rules and notifications before relying on a provision. A heading's presence does not establish that its text remains unchanged or in force.
+
+The following state catalogue records still have no section index in this batch because an adequate primary-source contents/text verification was not completed: Chhattisgarh, Goa and Tripura. Other states retain their previous starter/selected indexes and should not be treated as comprehensively indexed. UT records are tracked separately. Do not mark the nationwide coverage task complete until every applicable state Act has been checked against a primary source.
+
+Sources used:
+- Himachal Pradesh official Panchayati Raj Department: https://panchayat.hp.gov.in/sites/default/files/THE%20HIMACHAL%20PRADESH%20PANCHAYATI%20RAJ%20ACT%2C%201994hindi%28final%29_0.pdf
+- Himachal Pradesh / Ministry document listing: https://panchayat.gov.in/document/the-himachal-pradesh-panchayati-raj-act-1994/
+- Punjab Act (India Code): https://upload.indiacode.nic.in/showfile?actid=AC_CH_60_925_00001_00001_1549013759517&filename=punjab-panchayati-raj-act-1994.pdf&type=actfile
+- Bihar Act (India Code): https://www.indiacode.nic.in/bitstream/123456789/11212/1/act_bihar_panchayat_raj_act_2006_-_english.pdf
+- Madhya Pradesh Act (India Code): https://www.indiacode.nic.in/bitstream/123456789/3586/1/Act_1993.pdf
+- Telangana Act (India Code): https://www.indiacode.nic.in/bitstream/123456789/8492/1/Act%205%20of%202018.pdf
+- Uttarakhand Act (India Code): https://www.indiacode.nic.in/bitstream/123456789/4679/1/panchayat_raj_.pdf
+- Kerala Act (India Code): https://www.indiacode.nic.in/bitstream/123456789/17251/1/the-kerala-panchayat-raj-act-1994.pdf
+- Tamil Nadu State department: https://www.tnrd.tn.gov.in/pract/tnpa_index_new.html
+- Tamil Nadu Act / amendments (State department): https://tnrd.tn.gov.in/rdweb_newsite/project/reports/Public/TNPanchayatsAct.php
+- Rajasthan Act (India Code): https://www.indiacode.nic.in/bitstream/123456789/18832/1/the_rajasthan_panchayati.pdf
+- Sikkim official Gazette: https://www.sikkim.gov.in/uploads/Gazette/PART_1_1993_THE_SIKKIM_PANCHAYAT_ACT_20221105.pdf
+
+No Vercel deployment or hosting configuration was changed.
