@@ -73,32 +73,15 @@ The site lists the 22 languages in the Eighth Schedule and provides a browser tr
 - `case-law.html`: directory of official Supreme Court, High Court, eCourts and legislation research sources.
 \n\n## Law Guide India 2.0 — new tools\n\n- `ai-assistant.html`: AI-powered legal-information interface connected to the secure Vercel serverless endpoint in `api/ask.js` when the required API environment variable is configured. It provides general educational information and links to official sources, not legal advice.\n- `search.html`: client-side search over a curated starter index of Acts and official services. It does not claim exhaustive coverage of Indian legislation.\n- `documents.html`: local draft generator for RTI requests, consumer grievances and general police complaints. Drafts are editable starter text, not prescribed forms, legal opinions or automatic filings.\n- `languages.html`: selector listing all 22 Eighth Schedule languages, with browser translation where the provider supports it. Machine translation is not authoritative legal translation.\n- `platform.css`: shared responsive styles for the new tools.\n\n### Important implementation boundaries\n\nThis repository is a static front-end project. No user data is sent to a backend by these new tools. The AI assistant uses a server-side API integration (never expose API keys in browser JavaScript). Full source-grounded retrieval from official legislation, persistent rate limits, privacy safeguards, human-reviewed content and robust testing remain future work. Full-text smart search across all current Central and State laws will require a maintained statutory data pipeline or authorised API/source ingestion. The document generator creates local text files only; it does not file applications or complaints.\n
 
-## Secure AI assistant backend (Vercel)
+## Free offline legal pathway finder
 
-The `api/ask.js` Vercel serverless function connects the Legal Assistant page to the OpenAI Responses API. The API key remains server-side and is never included in browser JavaScript.
+- `legal-pathway.html`: a browser-only guided tool that matches common issue descriptions to curated Indian-law topic guides, practical checklists and official public links.
+- It uses transparent keyword rules, not generative AI. It does not call an API, require an API key, or send the visitor's description to a server.
+- Matching is limited to the topics included in its local guide set. If no confident match is found, it asks the visitor to choose a topic or use Smart Legal Search.
+- The tool is educational signposting only. It does not assess facts, determine legal rights, predict outcomes or replace an advocate.
+- `documents.html` continues to generate editable starter drafts locally in the browser.
 
-### Deployment configuration
+## API and billing
 
-1. Deploy this repository with Vercel. A static GitHub Pages deployment cannot run the `/api/ask` serverless function.
-2. In Vercel → Project Settings → Environment Variables, add `OPENAI_API_KEY` using an API key from your OpenAI Platform project.
-3. The default model is `gpt-6.3-astra`. You may set `OPENAI_MODEL` to another model available to your API project.
-4. For shared, persistent rate limiting across serverless instances, create an Upstash Redis database and add `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` as Vercel environment variables.
-5. Redeploy after changing environment variables, then test `/ai-assistant.html`.
-
-The API applies a limit of 12 questions per IP hash per minute. When Upstash is configured, the limit is shared across instances. Without Upstash, an in-memory fallback is only best-effort and is not suitable as production abuse protection. Configure API spending limits and monitor usage; ChatGPT subscriptions do not include OpenAI API usage.
-
-### Live official-source lookup
-
-The assistant can use the Responses API `web_search` tool and restrict searches to an allowlist of government, court and official legal-services domains. It returns links actually surfaced by the search response, rather than presenting a fixed list as if those pages were checked.
-
-This is an official-source-assisted starting point, **not a complete legal research database or guaranteed legal RAG system**. Search coverage can be incomplete; a source may be outdated, unavailable or silent on a specific question. The assistant does not ingest and version every Central Act, State Act, rule, Gazette notification or judgment. Users must open and verify the current primary text, amendments, commencement and jurisdiction. Never market generated answers as definitive legal advice.
-
-### Security and privacy boundaries
-
-- The API rejects non-POST requests, validates question length, checks a supplied request origin, sets defensive response headers and does not intentionally persist question text.
-- IP addresses are hashed before being used as rate-limit keys. If Upstash is enabled, a short-lived hash key and request counter are stored there.
-- Vercel, Upstash (if configured) and the AI API provider may process request metadata under their own policies. Publish a clear privacy notice before inviting public use.
-- Do not submit Aadhaar, PAN, bank details, passwords, OTPs, medical records or other sensitive personal information.
-- Production launch still requires a privacy/legal review, abuse monitoring, automated tests, accessibility checks, source-quality evaluation and review by qualified Indian legal professionals.
-- The document generator creates editable local drafts only. It does not submit forms, contact authorities or file cases.
+The OpenAI-powered assistant and its Vercel serverless endpoint have been removed. This static website no longer needs `OPENAI_API_KEY`, `OPENAI_MODEL` or an AI API billing setup. You may remove the old `OPENAI_API_KEY` environment variable from Vercel after the new deployment is live. Do not publish or commit API keys.
 
