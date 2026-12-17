@@ -191,3 +191,15 @@ Five additional State Acts have been added to the searchable local catalogue:
 - Rajasthan — The Rajasthan Panchayati Raj Act, 1994
 
 Each entry links to an official India Code-hosted Act document. Selected section headings and navigation summaries are included where visible in the linked official text; these are not a complete transcription or a guarantee that all later amendments are consolidated. Check State Gazette publications, current rules, commencement notifications and amendments. This is another curated batch, not a complete catalogue for these States.
+
+
+### State Act catalogue expansion — batch 3
+
+Seven additional State Act records have been added for five States:
+- Madhya Pradesh — The Madhya Pradesh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993
+- Andhra Pradesh — The Andhra Pradesh Panchayat Raj Act, 1994
+- Telangana — The Telangana Panchayat Raj Act, 2018
+- Odisha — The Orissa Grama Panchayats Act, 1964; The Orissa Panchayat Samiti Act, 1959; The Orissa Zilla Parishad Act, 1991
+- West Bengal — The West Bengal Panchayat Act, 1973
+
+The records link to Ministry of Panchayati Raj-hosted documents/pages or an official State department PDF/India Code record. Only selected Andhra Pradesh and Telangana/Madhya Pradesh section entries are locally indexed where headings could be checked. Odisha and West Bengal remain catalogue-only pending direct section-text verification. Some linked consolidated texts have stated amendment cut-off dates; check subsequent State Gazette amendments, rules and notifications. These entries do not constitute complete or current consolidated bare Acts.
