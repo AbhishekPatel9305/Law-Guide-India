@@ -12,7 +12,7 @@ The official Government of India repository is [India Code](https://www.indiacod
 
 - The catalogue has 75 Act/instrument records after the Lakshadweep 2022 Regulation was added and the repealed 1994 Regulation retained as historical.
 - State and Union Territory entries are intended as starter coverage. A jurisdiction having one local-governance entry does not mean all its legislation is covered.
-- Several records still have an empty local `sections` array. Priority candidates include Chhattisgarh Panchayat Raj Adhiniyam, Himachal Pradesh Panchayati Raj Act, and the Ladakh and Chandigarh applicability pointers. Tripura and Lakshadweep now have selected section-heading indexes; Assam, Goa, Sikkim, Haryana and Andaman and Nicobar Islands also have selected indexes, all partial.
+- Several records still have an empty local `sections` array. Priority candidates include Chhattisgarh Panchayat Raj Adhiniyam and additional expansion of the Himachal Pradesh Panchayati Raj Act index. Ladakh and Chandigarh applicability pointers have now been checked against official Ministry/UT sources; they remain applicability records rather than separate enactments. Tripura and Lakshadweep now have selected section-heading indexes; Assam, Goa, Sikkim, Haryana and Andaman and Nicobar Islands also have selected indexes, all partial.
 - An empty local section array means the project has not indexed section headings locally. It does not mean the source Act has no sections.
 - Several records are applicability pointers to a law enacted elsewhere, rather than separate enactments (for example Ladakh and Chandigarh). Keep these distinctions explicit.
 
@@ -42,9 +42,9 @@ For each Act selected for expansion:
 First priority — empty section indexes where official sources can be checked:
 - Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993 — primary Act scan/contents verification remains pending; do not use the mismatched India Code bitstream/OCR copy as a heading source.
 
-Second priority — verify applicability and current adaptations:
-- Jammu and Kashmir Panchayati Raj Act, 1989 as applied/adapted for Ladakh
-- Punjab Panchayati Raj Act, 1994 as extended to Chandigarh
+Second priority — deepen verified local-governance coverage:
+- Chhattisgarh principal Act source and section-heading verification
+- Expand the selected Himachal Pradesh Panchayati Raj Act index and verify later amendments
 
 Third priority — broaden beyond Panchayati Raj:
 - Add missing State and UT Acts across criminal, civil, family, tenancy, land/revenue, labour, education, municipal, consumer, environment and welfare domains.
@@ -173,3 +173,17 @@ Sources:
 - Ministry of Panchayati Raj State Acts listing: https://panchayat.gov.in/state-panchayati-raj-acts-rules-regulations/
 - eCourtsIndia OCR landing page (discovery/cross-check only; not used for headings): https://indiacode.ecourtsindia.com/chhattisgarh-panchayat-raj-avam-gram-swaraj-adhiniyam-1993/
 - Mismatched India Code bitstream (not used): https://www.indiacode.nic.in/server/api/core/bitstreams/a706d837-29dc-4b34-962f-37f72093ae70/content
+
+
+## Update — 17 December 2026 (Ladakh and Chandigarh applicability verification)
+
+- **Ladakh:** The Ministry of Panchayati Raj's State Panchayati Raj Acts/Rules/Regulations listing expressly identifies the Jammu and Kashmir Panchayati Raj Act, 1989 for Ladakh and states that the newly created Union Territories of Jammu and Kashmir and Ladakh adopted its provisions after 31 October 2019. The Law Department-hosted Act copy is adapted to refer to the Union Territory of Jammu and Kashmir in its extent clause; it is therefore linked as the underlying Act, while the Ministry listing is recorded separately as the Ladakh applicability source. No separate Ladakh Panchayati Raj Act or Ladakh-specific section headings have been invented.
+- **Chandigarh:** The Chandigarh Administration's State Election Commission page hosts the Punjab Panchayati Raj Act, 1994 and its Rules. The Act PDF reproduces MHA notification G.S.R. 368(E), dated 23 April 1994, issued under section 87 of the Punjab Reorganisation Act, 1966, extending the Act to Chandigarh with modifications and commencement from that date. The catalogue retains this as an extension/applicability record, not a separate Chandigarh enactment, and now links the Chandigarh-hosted Act PDF as a companion source.
+- These checks verify the underlying framework/extension, not the completeness of later amendments, rules, local notifications or current section wording. No separate section indexes were added for either applicability record.
+- No Vercel configuration or deployment was changed.
+
+Sources:
+- Ministry of Panchayati Raj State Acts listing (Ladakh and J&K): https://panchayat.gov.in/state-panchayati-raj-acts-rules-regulations/
+- Jammu and Kashmir Panchayati Raj Act, 1989 (Law Department copy): https://law.jk.gov.in/jklawData/StaActs/Panchayati%20Raj%20Act%2C%201989.pdf
+- Chandigarh State Election Commission (Act and Rules): https://chandigarh.gov.in/state-election-commission
+- Punjab Panchayati Raj Act, 1994, Chandigarh-hosted PDF including G.S.R. 368(E): https://chandigarh.gov.in/sites/default/files/documents/Punjab-Panchayati-Act-1994.pdf
