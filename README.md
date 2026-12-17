@@ -71,7 +71,19 @@ The site lists the 22 languages in the Eighth Schedule and provides a browser tr
 
 - `legal-navigator.html`: interactive topic selector that routes visitors to official information and support channels without offering legal advice.
 - `case-law.html`: directory of official Supreme Court, High Court, eCourts and legislation research sources.
-\n\n## Law Guide India 2.0 — new tools\n\n- `ai-assistant.html`: AI-powered legal-information interface connected to the secure Vercel serverless endpoint in `api/ask.js` when the required API environment variable is configured. It provides general educational information and links to official sources, not legal advice.\n- `search.html`: client-side search over a curated starter index of Acts and official services. It does not claim exhaustive coverage of Indian legislation.\n- `documents.html`: local draft generator for RTI requests, consumer grievances and general police complaints. Drafts are editable starter text, not prescribed forms, legal opinions or automatic filings.\n- `languages.html`: selector listing all 22 Eighth Schedule languages, with browser translation where the provider supports it. Machine translation is not authoritative legal translation.\n- `platform.css`: shared responsive styles for the new tools.\n\n### Important implementation boundaries\n\nThis repository is a static front-end project. No user data is sent to a backend by these new tools. The AI assistant uses a server-side API integration (never expose API keys in browser JavaScript). Full source-grounded retrieval from official legislation, persistent rate limits, privacy safeguards, human-reviewed content and robust testing remain future work. Full-text smart search across all current Central and State laws will require a maintained statutory data pipeline or authorised API/source ingestion. The document generator creates local text files only; it does not file applications or complaints.\n
+
+
+## Law Guide India 2.0 — browser tools
+
+- `legal-pathway.html`: browser-only topic matching with curated checklists and official public links. No generative AI, API key, account or backend request is used.
+- `search.html`: client-side search over a curated starter index of Acts and official services. It is not exhaustive.
+- `documents.html`: local draft generator for RTI requests, consumer grievances and general police complaints. Drafts are editable starter text, not prescribed forms or automatic filings.
+- `languages.html`: selector listing all 22 Eighth Schedule languages, with browser translation where supported. Machine translation is not authoritative.
+- `platform.css`: shared responsive styles for the browser tools.
+
+### Important implementation boundaries
+
+The website is a static educational project. The Legal Pathway Finder uses transparent keyword matching against a limited local topic set; it is not an AI chatbot and does not assess legal facts or provide legal advice. No API key is required for the pathway finder. Full-text search across all current Central and State laws would require a maintained statutory data pipeline or authorised source ingestion. The document generator creates local editable drafts only; it does not file applications or complaints.
 
 ## Free offline legal pathway finder
 
