@@ -150,3 +150,11 @@ The OpenAI-powered assistant and its Vercel serverless endpoint have been remove
 The Legal Pathway Finder does not transmit the typed description to the application backend. Users should still avoid entering sensitive identifiers or private documents into any public website.
 
 Last reviewed for this implementation: 17 December 2026. Official portals and legal rules can change; verify at the source before relying on them.
+
+
+### Uttar Pradesh Revenue Code section expansion (Phase 3 continuation)
+
+- Expanded the existing Uttar Pradesh Revenue Code, 2006 entry with selected provisions on land records, succession mutation, transfer mutation, tenure classes, bhumidhar rights, land-use declarations, transfer restrictions, partition, ejectment, declaratory suits, revenue-court jurisdiction, appeals and record copies.
+- The linked India Code bare-act PDF identifies amendments through U.P. Act No. 10 of 2026. The website entries remain selected educational summaries, not the complete 240-section Code or legal advice.
+- Official source: https://www.indiacode.nic.in/bitstream/123456789/17001/1/revcodeenglish.pdf
+- Always verify the current Gazette, Rules, notifications, schedules, district-specific applicability and the full amended provision before acting.
