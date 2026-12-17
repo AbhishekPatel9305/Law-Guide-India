@@ -150,3 +150,11 @@ The OpenAI-powered assistant and its Vercel serverless endpoint have been remove
 The Legal Pathway Finder does not transmit the typed description to the application backend. Users should still avoid entering sensitive identifiers or private documents into any public website.
 
 Last reviewed for this implementation: 17 December 2026. Official portals and legal rules can change; verify at the source before relying on them.
+
+
+### Punjab State-law expansion (Phase 3)
+
+- Added a section-level learning guide for the **Punjab Rent Act, 1995** (Punjab Act No. 13 of 2012), including selected provisions on tenancy agreements, rent, receipts, repairs, eviction protection, Rent Authorities and appeals.
+- The linked Government of Punjab bare-act PDF is marked amended up to **15 September 2025**. The section headings and plain-language notes in the site are navigational summaries, not a substitute for the complete enacted text.
+- Official source: https://indiacode.gov.in/server/api/core/bitstreams/3f0b031d-c9db-40a6-bb5a-3413252cc498/content
+- This adds one Punjab Act to the curated starter index; it does not mean Punjab legislation is exhaustively indexed. Verify later amendments, rules, notifications, commencement and territorial applicability against the official Gazette and government sources.
