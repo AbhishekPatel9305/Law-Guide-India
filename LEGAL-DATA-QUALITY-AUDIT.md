@@ -150,3 +150,15 @@ No Vercel deployment or hosting configuration was changed.
 - Section 10-A appears in the contents with no title; it is not given an invented heading. The index is navigation metadata only, not statutory text.
 
 Official source: https://goaprintingpress.gov.in/gpp/acts/Panchayat_Raj_Act.pdf
+
+
+## Update — 17 December 2026 (Tripura and Lakshadweep section indexes)
+
+- Added 62 selected section-heading/navigation entries for the Tripura Panchayats Act, 1993, based on the contents pages in the official Tripura State Election Commission-hosted PDF. The contents scan has OCR/typographical irregularities and amendment markers; section numbers/headings are a selected index, not a verified consolidated current text. Check the latest Tripura Gazette and amendments before legal reliance.
+- Added 32 section-heading/navigation entries for the Lakshadweep Panchayat Regulation, 2022, using the Gazette of India Extraordinary, No. 24, dated 19 September 2022 (Regulation No. 5 of 2022). The official Gazette source is now linked directly from the catalogue. The Regulation's commencement is by notification of the Administrator; users must verify the relevant commencement notification and later Lakshadweep Gazette amendments.
+- Chhattisgarh remains unindexed. The previously discovered IndiaCode-style page exposed a scan/OCR of a 2003 amending Act rather than a verifiable contents page for the principal 1993 Act. No section headings were inferred from that mismatched source.
+- All entries are navigation metadata only, not full statutory text or proof of current in-force wording. No Vercel configuration or deployment was changed.
+
+Official sources:
+- Tripura Panchayats Act, 1993 (Tripura State Election Commission): https://sec.tripura.gov.in/sites/default/files/2022-05/The%20Tripura%20Panchayats%20Act%2C%201993.pdf
+- Lakshadweep Panchayat Regulation, 2022 (Gazette of India Extraordinary, 19 September 2022): https://cdnbbsr.s3waas.gov.in/s32b8eba3cb0d0f1d761cb74d94a5ace36/uploads/2024/08/202408271408443684.pdf
