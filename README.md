@@ -203,3 +203,15 @@ Seven additional State Act records have been added for five States:
 - West Bengal — The West Bengal Panchayat Act, 1973
 
 The records link to Ministry of Panchayati Raj-hosted documents/pages or an official State department PDF/India Code record. Only selected Andhra Pradesh and Telangana/Madhya Pradesh section entries are locally indexed where headings could be checked. Odisha and West Bengal remain catalogue-only pending direct section-text verification. Some linked consolidated texts have stated amendment cut-off dates; check subsequent State Gazette amendments, rules and notifications. These entries do not constitute complete or current consolidated bare Acts.
+
+
+### State Act catalogue expansion — batch 4
+
+Five additional State Act records have been added:
+- Assam — The Assam Panchayat Act, 1994 (Ministry-hosted Act with Rules, 2008)
+- Jharkhand — The Jharkhand Panchayati Raj Act, 2001
+- Chhattisgarh — The Chhattisgarh Panchayat Raj Avam Gram Swaraj Adhiniyam, 1993
+- Himachal Pradesh — The Himachal Pradesh Panchayati Raj Act, 1994
+- Uttarakhand — The Uttarakhand Panchayati Raj Act, 2016
+
+Official Ministry of Panchayati Raj listings and the official Jharkhand State Election Commission/India Code-hosted texts are linked. Selected Jharkhand and Uttarakhand section headings are included where checked against available text. Assam, Chhattisgarh and Himachal Pradesh remain catalogue-only pending direct verification of section text against the official scans. The linked Uttarakhand text identifies amendments through 2021; check later State Gazette amendments, rules, notifications and commencement. These are curated catalogue records, not complete consolidated bare Acts.
