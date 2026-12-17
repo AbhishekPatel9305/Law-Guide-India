@@ -167,3 +167,15 @@ Last reviewed for this implementation: 17 December 2026. Official portals and le
 - Haryana official government-hosted bare-act PDF: https://www.indiacode.nic.in/bitstream/123456789/18272/1/the_haryana_urban_%28control_of_rent_and_eviction%29_act%2C_1973_%2811_of_1973%29_-_revenue%5B1%5D.pdf
 - Uttar Pradesh official India Code PDF: https://www.indiacode.nic.in/bitstream/123456789/17001/1/revcodeenglish.pdf
 - **Source limitations:** The Haryana PDF reflects the Act and amendments listed in that publication; the UP PDF identifies amendments through U.P. Act No. 10 of 2026. The website's entries are selected educational summaries, not complete reproductions. Verify the latest Gazette, amendments, rules, notifications and applicability before relying on any provision.
+
+
+### State Act catalogue expansion — batch 1
+
+Five additional State Act records have been added to the searchable local catalogue:
+- Punjab — The Punjab Panchayati Raj Act, 1994
+- Haryana — The Haryana Panchayati Raj Act, 1994
+- Bihar — The Bihar Panchayat Raj Act, 2006
+- Maharashtra — The Maharashtra Village Panchayats Act, 1959
+- Uttar Pradesh — The Uttar Pradesh Regulation of Urban Premises Tenancy Act, 2021
+
+Each record links to an official India Code source or jurisdiction catalogue. Section headings and plain-language notes are included only where they were checked against the official Act record/text. The Haryana entry is catalogue-only and intentionally has no locally indexed sections yet. These additions are a first curated batch, not a complete State law inventory; amendments, rules, commencement and Gazette notifications must still be checked.
