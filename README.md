@@ -109,6 +109,10 @@ The resource directory prioritises primary government and court portals:
 - Homepage topic cards link directly to the corresponding filtered Acts Library. Homepage Smart Legal Search shows live Act/section suggestions.
 - Document drafts add indicative statutory references: RTI Act sections 6–7, Consumer Protection Act sections 35/38/39, or BNSS section 173 for a general police-information request. These are prompts to verify, not conclusions that the provision applies.
 
+### State and Union Territory source navigation
+
+The State/UT directory now routes six verified India Code collections directly: Punjab (handle 2504), Haryana (2193), Uttar Pradesh (2510), Bihar (2488), Maharashtra (2517) and Chandigarh (2489). The official India Code pages are State/UT-provided records; collection counts and contents can change. Other State/UT cards fall back to the official India Code portal rather than inventing a browse identifier. In the local Acts filter, an empty State result now offers the matching official State source where a verified collection URL is available. This is official-source navigation, not a claim that every State's sections have been ingested into Law Guide India's own dataset.
+
 ### Live government structured-source integration
 
 The Acts Library now includes a separate live catalogue loader for NeGD's Nyaykosh (Law as Code) read-only API, and Smart Legal Search can query that catalogue independently of the local curated index. The Act Reader can check whether a matching Act is available and fetch a provision on demand. API base: `https://lawascode.negd.in/laac-api/v1`; developer documentation: https://lawascode.negd.in/api-docs. The documented read endpoints include `GET /laws`, `GET /laws/{slug}`, `GET /laws/{slug}/provisions`, and `GET /laws/{slug}/provisions/{provision}`, plus PDF and XML endpoints.
