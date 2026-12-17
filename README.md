@@ -278,3 +278,13 @@ Official sources:
 - Odisha Zilla Parishad Act: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
 - West Bengal Panchayat Act: https://www.indiacode.nic.in/bitstream/123456789/14529/1/act41.pdf
 - West Bengal Act and amendment listing: https://prd.wb.gov.in/acts-and-rules
+
+
+### Odisha Zilla Parishad section-index expansion — 17 December 2026
+
+- Added 55 section-heading/navigation entries for the Orissa Zilla Parishad Act, 1991, based on the table of contents in the official Odisha Panchayati Raj & Drinking Water Department PDF.
+- Inserted headings 6-A, 31-A and 33-A are included; section 17 is not listed as an operative heading in the source contents and has not been invented.
+- The PDF contains the Act and amendment notes but should not be treated as proof of a fully consolidated current version. Verify later Gazette amendments, rules, notifications and commencement orders.
+- No Vercel deployment or hosting configuration was changed.
+
+Official source: https://panchayat.odisha.gov.in/sites/default/files/2021-05/ORISSA%20ZP%20ACT%201991.pdf
