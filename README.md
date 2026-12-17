@@ -308,3 +308,8 @@ Official sources:
 Expanded ten state Acts in one consolidated source-verification batch: Himachal Pradesh (18 headings), Punjab (42), Bihar (10), Madhya Pradesh (10), Telangana (20), Uttarakhand (32), Kerala (23), Tamil Nadu (32), Rajasthan (3) and Sikkim (48). These are selected section-heading navigation entries, not full or consolidated legal texts. Check the relevant State Gazette, amendments, rules and notifications for current law.
 
 Chhattisgarh, Goa and Tripura still need primary-source section verification; other states' existing indexes also remain partial. See `LEGAL-DATA-QUALITY-AUDIT.md` for the sources and scope limitations. No Vercel deployment or hosting configuration was changed.
+
+
+### Goa Panchayat Raj Act section index
+
+Added 246 section-heading navigation entries for the Goa Panchayat Raj Act, 1994, from the Government of Goa's Manual of Goa Laws, Vol. III. Its listed amendment history runs through 2007, so later amendments and current operative wording must be checked against the latest Goa Gazette. This is a navigation index, not a consolidated bare Act. See `LEGAL-DATA-QUALITY-AUDIT.md` for source and limitations.
