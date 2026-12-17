@@ -144,7 +144,7 @@ No Vercel deployment or hosting configuration was changed.
 
 ## Update — 17 December 2026 (Goa Panchayat Raj Act section index)
 
-- Added 246 section-heading/navigation entries for the Goa Panchayat Raj Act, 1994, including lettered provisions shown in the Arrangement of Sections (for example 47-A, 112-A to 112-F, 115-A to 115-Z-F, 201-A, 239-A to 239-C, 241-A and 244-A to 244-B).
+- Added 296 section-heading/navigation entries for the Goa Panchayat Raj Act, 1994, including lettered provisions shown in the Arrangement of Sections (for example 47-A, 112-A to 112-F, 115-A to 115-Z-F, 201-A, 239-A to 239-C, 241-A and 244-A to 244-B).
 - Headings were indexed from the Government of Goa Department of Printing & Stationery's Manual of Goa Laws, Vol. III, which reproduces the Act and its Arrangement of Sections.
 - The amendment list in that manual copy runs through the 2007 amendment. This is not proof of current consolidation or in-force wording; check all later Goa Gazette amendments, rules and commencement notifications.
 - Section 10-A appears in the contents with no title; it is not given an invented heading. The index is navigation metadata only, not statutory text.
