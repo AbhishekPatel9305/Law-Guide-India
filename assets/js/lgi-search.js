@@ -29,6 +29,9 @@
     const raw = String(query || "").trim().toLowerCase();
     const compact = raw.replace(/\s+/g, "");
     const tokens = tokenize(raw);
+    const paymentFraudQuery =
+      /\b(?:upi|online|cyber|digital|payment|bank(?:ing)?)\b/.test(raw) &&
+      /\b(?:fraud|scam|phish(?:ing)?|cheat(?:ing)?|stolen|unauthori[sz]ed)\b/.test(raw);
     const results = [];
 
     // 1. Legal Guides (high relevance for citizen questions)
@@ -87,7 +90,8 @@
 
     (window.INDIAN_LAWS?.acts || []).forEach(act => {
       const actHay = [act.title, act.shortName, act.year, act.category, act.jurisdiction, act.state || "", act.overview, (act.replaces || []).join(" ")].join(" ");
-      const actSc = scoreText(actHay, raw, tokens);
+      const fraudActMatch = paymentFraudQuery && ["bns-2023", "it-2000"].includes(act.id);
+      const actSc = fraudActMatch ? 17 : scoreText(actHay, raw, tokens);
       if (actSc > 0) {
         results.push({
           type: "Act",
@@ -103,8 +107,10 @@
         const sNum = String(s.sectionNumber || "").toLowerCase();
         const codeHit = codeMatch && String(act.shortName || "").toLowerCase().startsWith(codeMatch[1].toLowerCase()) && sNum === codeMatch[2].toLowerCase();
         const secHit = secMatch && sNum === secMatch[2].toLowerCase();
+        const fraudSectionMatch = paymentFraudQuery &&
+          ((act.id === "bns-2023" && sNum === "318") || (act.id === "it-2000" && sNum === "66d"));
         const sHay = [act.shortName, s.sectionNumber, s.title, s.simpleExplanation, s.keywords, s.mapping || ""].join(" ");
-        const sc = (codeHit ? 25 : (secHit ? 16 : scoreText(sHay, raw, tokens)));
+        const sc = fraudSectionMatch ? 24 : (codeHit ? 25 : (secHit ? 16 : scoreText(sHay, raw, tokens)));
         if (sc >= (tokens.length > 1 ? 2 : 1)) {
           results.push({
             type: "Section",

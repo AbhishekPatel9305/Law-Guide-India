@@ -14,9 +14,6 @@
   <meta property="og:url" content="https://law-guide-india.vercel.app/state-laws.html">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/lgi.css">
 </head>
 <body>
@@ -83,7 +80,7 @@
           <div class="ruled-cell">
             <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
               <span class="tag ${x.kind === "UT" ? "tag-navy" : "tag-bronze"}">${x.kind === "UT" ? "Union Territory" : "State"}</span>
-              <span class="tag ${x.acts.length ? "tag-ok" : ""}">${x.acts.length} local ${x.acts.length === 1 ? "Act" : "Acts"}</span>
+              <span class="tag ${x.acts.length ? "tag-ok" : "tag-warn"}">${x.acts.length ? `${x.acts.length} local ${x.acts.length === 1 ? "Act" : "Acts"}` : "Pending verification"}</span>
             </div>
             <h3>${esc(x.name)}</h3>
             ${x.acts.length

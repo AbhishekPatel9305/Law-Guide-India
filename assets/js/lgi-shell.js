@@ -11,11 +11,16 @@
     en: {
       utilityNote: "Independent public legal education platform · Not a government website",
       emergency: "Emergency: 112",
+      languageScope: "Navigation and disclaimer only",
       searchBtn: "Search",
-      navExplore: "Explore Laws",
-      navLearn: "Learn",
-      navResources: "Resources",
-      navAbout: "About",
+      navProblems: "Problems",
+      navActs: "Acts",
+      navStates: "State laws",
+      navDocuments: "Documents",
+      navGlossary: "Glossary",
+      navHelp: "Legal help",
+      menu: "Menu",
+      close: "Close",
       tagline: "LAW, MADE UNDERSTANDABLE",
       disclaimerTitle: "Educational Information Only.",
       disclaimerBody:
@@ -24,11 +29,16 @@
     hi: {
       utilityNote: "स्वतंत्र सार्वजनिक विधिक शिक्षा मंच · यह सरकारी वेबसाइट नहीं है",
       emergency: "आपातकालीन: 112",
+      languageScope: "केवल नेविगेशन और अस्वीकरण",
       searchBtn: "खोजें",
-      navExplore: "कानून देखें",
-      navLearn: "सीखें",
-      navResources: "संसाधन",
-      navAbout: "परिचय",
+      navProblems: "समस्याएँ",
+      navActs: "अधिनियम",
+      navStates: "राज्य कानून",
+      navDocuments: "दस्तावेज़",
+      navGlossary: "शब्दावली",
+      navHelp: "कानूनी सहायता",
+      menu: "मेनू",
+      close: "बंद करें",
       tagline: "कानून, सरल भाषा में",
       disclaimerTitle: "केवल शैक्षिक जानकारी।",
       disclaimerBody:
@@ -66,42 +76,17 @@
     document.querySelectorAll(".lang-switch button").forEach(btn => {
       btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
     });
+    const menuToggle = document.querySelector(".nav-toggle");
+    if (menuToggle) menuToggle.textContent = t[menuToggle.getAttribute("aria-expanded") === "true" ? "close" : "menu"];
   }
 
-  const NAV_GROUPS = [
-    {
-      labelKey: "navExplore",
-      label: "Explore Laws",
-      pages: ["acts.html", "act-reader.html", "constitution.html", "state-laws.html"],
-      items: [
-        ["acts.html", "Acts & Sections Library", "75 Central, State & UT Acts indexed"],
-        ["constitution.html", "Constitution & Rights", "Preamble, Articles, Duties & DPSP"],
-        ["state-laws.html", "State & UT Laws", "All 28 States and 8 Union Territories"],
-        ["index.html#topics", "Browse by Legal Subject", "16 core areas of Indian law"]
-      ]
-    },
-    {
-      labelKey: "navLearn",
-      label: "Learn",
-      pages: ["guides.html", "legal-pathway.html", "case-law.html", "glossary.html"],
-      items: [
-        ["guides.html", "Legal Guides & Procedures", "Step-by-step plain-language articles"],
-        ["legal-pathway.html", "Legal Pathway Finder", "Offline problem-to-pathway navigator"],
-        ["case-law.html", "Landmark Case Law", "Verified Supreme Court judgments"],
-        ["glossary.html", "Legal Glossary", "42 terms explained with examples"]
-      ]
-    },
-    {
-      labelKey: "navResources",
-      label: "Resources",
-      pages: ["documents.html", "legal-help.html", "legal-navigator.html", "languages.html"],
-      items: [
-        ["documents.html", "Documents & Templates", "8 editable starter drafts & checklists"],
-        ["legal-help.html", "Legal Aid & Institutions", "NALSA, courts, helplines & commissions"],
-        ["legal-navigator.html", "Issue Navigator", "Quick routing by problem type"],
-        ["languages.html", "Languages", "English, Hindi & 22 Scheduled Languages"]
-      ]
-    }
+  const NAV_LINKS = [
+    { href: "guides.html", labelKey: "navProblems", pages: ["guides.html", "legal-pathway.html", "legal-navigator.html"] },
+    { href: "acts.html", labelKey: "navActs", pages: ["acts.html", "act-reader.html", "constitution.html"] },
+    { href: "state-laws.html", labelKey: "navStates", pages: ["state-laws.html"] },
+    { href: "documents.html", labelKey: "navDocuments", pages: ["documents.html"] },
+    { href: "glossary.html", labelKey: "navGlossary", pages: ["glossary.html"] },
+    { href: "legal-help.html", labelKey: "navHelp", pages: ["legal-help.html"] }
   ];
 
   function renderHeader() {
@@ -111,18 +96,9 @@
     const lang = getLang();
     const t = I18N[lang];
 
-    const groupsHtml = NAV_GROUPS.map((g, i) => {
-      const active = g.pages.includes(page) ? ' data-active="true"' : "";
-      const links = g.items
-        .map(([href, title, desc]) =>
-          `<a href="${href}"${page === href ? ' aria-current="page"' : ""}>${title}<span>${desc}</span></a>`
-        )
-        .join("");
-      return `<div class="nav-group" data-group="${i}">
-        <button type="button" class="nav-drop-btn" aria-expanded="false"${active} data-i18n="${g.labelKey}">${g.label}</button>
-        <div class="nav-menu" role="menu">${links}</div>
-      </div>`;
-    }).join("");
+    const linksHtml = NAV_LINKS.map(link =>
+      `<a class="nav-link" href="${link.href}"${link.pages.includes(page) ? ' aria-current="page"' : ""} data-i18n="${link.labelKey}">${t[link.labelKey]}</a>`
+    ).join("");
 
     host.innerHTML = `
       <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -131,7 +107,8 @@
           <span class="utility-note" data-i18n="utilityNote">${t.utilityNote}</span>
           <div class="utility-actions">
             <a href="tel:112" data-i18n="emergency">${t.emergency}</a>
-            <div class="lang-switch" role="group" aria-label="Interface language">
+            <div class="lang-switch" role="group" aria-label="Interface language: navigation and disclaimer only">
+              <span class="lang-scope" data-i18n="languageScope">${t.languageScope}</span>
               <button type="button" data-lang="en" aria-pressed="${lang === "en"}">EN</button>
               <button type="button" data-lang="hi" aria-pressed="${lang === "hi"}">हिं</button>
             </div>
@@ -140,18 +117,20 @@
       </div>
       <header class="site-header">
         <div class="container header-inner">
-          <a class="brand" href="index.html" aria-label="Law Guide India home">
+          <a class="brand" href="index.html" aria-label="Law Guide India">
             <img src="logo.png" class="brand-mark" alt="" width="34" height="34">
             <span class="brand-text">
               <strong>Law Guide <em>India</em></strong>
               <small data-i18n="tagline">${t.tagline}</small>
             </span>
           </a>
-          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="lgi-nav">Menu</button>
+          <div class="header-utilities">
+            <a class="header-search-mobile" href="search.html"${page === "search.html" ? ' aria-current="page"' : ""} data-i18n="searchBtn">${t.searchBtn}</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="lgi-nav" data-i18n="menu">${t.menu}</button>
+          </div>
           <nav class="nav-primary" id="lgi-nav" aria-label="Main navigation">
-            ${groupsHtml}
-            <a class="nav-link" href="about.html"${page === "about.html" ? ' aria-current="page"' : ""} data-i18n="navAbout">${t.navAbout}</a>
-            <a class="nav-search-btn" href="search.html"${page === "search.html" ? ' aria-current="page"' : ""}>⌕ <span data-i18n="searchBtn">${t.searchBtn}</span></a>
+            ${linksHtml}
+            <a class="nav-search-btn" href="search.html"${page === "search.html" ? ' aria-current="page"' : ""} data-i18n="searchBtn">${t.searchBtn}</a>
           </nav>
         </div>
       </header>`;
@@ -161,37 +140,31 @@
       btn.addEventListener("click", () => setLang(btn.dataset.lang));
     });
 
-    // Wire mobile nav toggle
     const toggle = host.querySelector(".nav-toggle");
     const nav = host.querySelector("#lgi-nav");
     if (toggle && nav) {
+      const closeMenu = returnFocus => {
+        nav.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.textContent = I18N[getLang()].menu;
+        if (returnFocus) toggle.focus();
+      };
       toggle.addEventListener("click", () => {
-        const open = nav.classList.toggle("open");
+        const open = !nav.classList.contains("open");
+        nav.classList.toggle("open", open);
         toggle.setAttribute("aria-expanded", String(open));
-        toggle.textContent = open ? "Close" : "Menu";
+        toggle.textContent = open ? I18N[getLang()].close : I18N[getLang()].menu;
+      });
+      nav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => closeMenu(false));
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && nav.classList.contains("open")) closeMenu(true);
+      });
+      document.addEventListener("click", event => {
+        if (!host.contains(event.target) && nav.classList.contains("open")) closeMenu(false);
       });
     }
-
-    // Wire accessible dropdown toggles
-    host.querySelectorAll(".nav-group").forEach(group => {
-      const btn = group.querySelector(".nav-drop-btn");
-      btn.addEventListener("click", e => {
-        e.stopPropagation();
-        const isOpen = group.dataset.open === "true";
-        host.querySelectorAll(".nav-group").forEach(g => {
-          g.dataset.open = "false";
-          g.querySelector(".nav-drop-btn").setAttribute("aria-expanded", "false");
-        });
-        group.dataset.open = String(!isOpen);
-        btn.setAttribute("aria-expanded", String(!isOpen));
-      });
-    });
-    document.addEventListener("click", () => {
-      host.querySelectorAll(".nav-group").forEach(g => {
-        g.dataset.open = "false";
-        g.querySelector(".nav-drop-btn").setAttribute("aria-expanded", "false");
-      });
-    });
   }
 
   function renderFooter() {
