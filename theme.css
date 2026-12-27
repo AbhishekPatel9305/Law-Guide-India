@@ -1,0 +1,53 @@
+
+:root{--ink:#14213d;--accent:#7a1f2b;--muted:#4f5968;--line:#d9dde3;--tint:#f3f5f7}
+html body{background:#fff;color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;font-size:17px;line-height:1.6}
+body h1,body h2,body h3,body .platform-title{font-family:"Source Serif 4",Georgia,serif;letter-spacing:0;line-height:1.2}
+body h1 i,body h2 i,body em{font-style:normal;color:inherit}
+.eyebrow,.platform-kicker,.brand-copy small{display:none}
+body .announcement{background:var(--tint);color:var(--muted);font-size:13px;letter-spacing:0;text-transform:none}
+body .site-header,body .platform-nav{background:#fff;color:var(--ink);border-bottom:1px solid var(--line);backdrop-filter:none}
+body .platform-nav a,body .platform-brand em,body .site-nav a,body .brand-copy strong,body .brand-copy em{color:var(--ink)}
+body .nav-toggle span{background:var(--ink)}
+body .hero,body .inner-hero{background:var(--tint);color:var(--ink);min-height:0;padding:56px 0;border-bottom:1px solid var(--line)}
+body .hero::before,body .hero::after,body .inner-hero::before,body .inner-hero::after{display:none}
+body .hero-inner{display:block;min-height:0;padding-top:0;padding-bottom:0}
+body .hero-copy{max-width:760px;padding:0}
+body .hero h1,body .inner-hero h1{color:var(--ink);font-size:clamp(32px,4.5vw,50px);margin:0 0 14px}
+body .hero-lead,body .inner-hero p{color:var(--muted);margin:0 0 24px}
+body .hero .container{width:100%}
+body .search-box{width:100%;background:#fff;border:2px solid var(--ink);border-radius:4px;box-shadow:none;margin:0}
+body .search-hints{padding:12px 0 0;flex-wrap:wrap}
+body .section,body .help-section,body .rights-band{padding:52px 0;background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+body .rights-band *,body .help-section *{color:inherit}
+body .section-heading{display:block;margin-bottom:24px}
+body .section-heading p{max-width:68ch;color:var(--muted)}
+body h2{font-size:clamp(25px,3vw,32px)}
+body .category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+body .category-card,body .category-card.cat-featured{min-height:0;padding:18px 0;background:none;color:var(--ink);border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;transform:none}
+body .category-card[hidden]{display:none}
+body .category-card h3{font-size:20px;margin:0 0 4px;color:var(--accent)}
+body .category-card h3 br,body h2 br{display:none}
+body .category-card p{margin:0;color:var(--muted)}
+body .category-card:hover h3{text-decoration:underline}
+body article,body .directory-card,body .guide-card{border-radius:4px;box-shadow:none}
+body article:hover{transform:none;box-shadow:none}
+body .button,body .platform-main button{border-radius:4px}
+body a:focus-visible,body button:focus-visible,body input:focus-visible,body select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:700px){body .category-grid{grid-template-columns:1fr}body .hero,body .inner-hero{padding:32px 0}}
+body .hero-inner.container{display:block;width:min(1140px,calc(100% - 40px));max-width:1140px;margin-inline:auto}
+body .hero .search-box{display:flex;max-width:680px}
+body .search-box input{flex:1;width:100%;min-width:0;font-size:17px}
+body .hero h1,body .inner-hero h1,body h2{letter-spacing:0}
+body .inner-hero h1 *,body .platform-main h1 *{color:inherit}
+body .category-card p,body .search-chip{font-size:15px}
+body .inner-hero .button{background:var(--accent);color:#fff}
+body .inner-hero a:not(.button){color:var(--accent)}
+body.platform-page .platform-main section:first-child,body .platform-hero{background:var(--tint);color:var(--ink);border-radius:4px;box-shadow:none}
+body .platform-hero *{color:var(--ink)}
+body .platform-hero::before,body .platform-hero::after{display:none}
+body .hero .search-box{width:680px;max-width:100%}
+body .platform-main p[class],body .platform-main section:first-child p{color:var(--muted);opacity:1}
+body .section-heading h2{margin-bottom:8px}
+body .section-heading p{font-size:16px}
+body{--paper:#fff}
+body.platform-page{background:#fff}
