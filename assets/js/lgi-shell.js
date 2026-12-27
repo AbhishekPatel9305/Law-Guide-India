@@ -117,7 +117,7 @@
       </div>
       <header class="site-header">
         <div class="container header-inner">
-          <a class="brand" href="index.html" aria-label="Law Guide India">
+          <a class="brand" href="index.html">
             <img src="logo.png" class="brand-mark" alt="" width="34" height="34">
             <span class="brand-text">
               <strong>Law Guide <em>India</em></strong>
