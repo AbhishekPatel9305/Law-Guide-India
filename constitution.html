@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1f38">
+  <meta name="description" content="Read the Preamble, Fundamental Rights (Articles 12–35), Directive Principles, Fundamental Duties, Parts and Schedules of the Constitution of India in clear language.">
+  <title>Constitution &amp; Fundamental Rights | Law Guide India</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/constitution.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Law Guide India">
+  <meta property="og:title" content="Constitution &amp; Fundamental Rights | Law Guide India">
+  <meta property="og:description" content="Explore the Preamble, key Articles, Fundamental Rights, Duties, DPSP, Parts and Schedules of the Constitution of India.">
+  <meta property="og:url" content="https://law-guide-india.vercel.app/constitution.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lgi.css">
+</head>
+<body>
+  <div id="lgi-header"></div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Constitution &amp; Fundamental Rights</li></ol></div>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="kicker">Supreme Law of India</span>
+        <h1>Constitution &amp; Fundamental Rights</h1>
+        <p class="lead">Plain-language explanations of the Preamble, core Fundamental Rights, Directive Principles of State Policy (DPSP), Fundamental Duties, Parts, and Schedules — with landmark Supreme Court context and amendment notes.</p>
+        <div class="page-meta-row">
+          <span>Adopted: 26 November 1949</span>
+          <span>Commenced: 26 January 1950</span>
+          <span id="const-verified">Verified: 2026-12-27</span>
+          <span><a href="act-reader.html?id=constitution">Open Constitutional Act Entry →</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="preamble">
+      <div class="container narrow">
+        <span class="kicker">Foundation</span>
+        <h2>Preamble to the Constitution of India</h2>
+        <blockquote id="preamble-text" style="margin:14px 0;padding:22px 26px;background:var(--paper);border-left:3px solid var(--bronze);font-family:var(--serif);font-size:1.08rem;line-height:1.75;color:var(--navy);"></blockquote>
+        <p class="muted small" id="preamble-note"></p>
+      </div>
+    </section>
+
+    <section class="section section-ivory" id="fundamental-rights">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Article Explorer</span>
+            <h2>Fundamental Rights, Duties &amp; Key Articles</h2>
+            <p>Filter by group or search by article number, keyword, or right (e.g., <code>21</code>, <code>privacy</code>, <code>education</code>, <code>writs</code>).</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm no-print" onclick="window.print()">Print reference</button>
+        </div>
+
+        <div class="filter-bar">
+          <input id="art-search" type="search" placeholder="Search articles… e.g. Article 19, equality, arrest, 51A" aria-label="Search Constitutional articles">
+          <select id="art-group" aria-label="Filter by group">
+            <option value="">All groups</option>
+            <option>Fundamental Rights</option>
+            <option>Directive Principles (DPSP)</option>
+            <option>Fundamental Duties</option>
+            <option>Key Operational Articles</option>
+          </select>
+        </div>
+
+        <div class="layout-sidebar">
+          <aside class="sidebar">
+            <h3>Jump to Article</h3>
+            <ul class="sidebar-list" id="art-toc"></ul>
+          </aside>
+          <div id="art-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="structure">
+      <div class="container two-col">
+        <div>
+          <span class="kicker">Overview</span>
+          <h2>Key Parts of the Constitution</h2>
+          <div class="data-table-wrap" style="margin-top:14px;">
+            <table class="data-table">
+              <thead><tr><th>Part</th><th>Subject</th><th>Articles</th></tr></thead>
+              <tbody id="parts-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <span class="kicker">Schedules</span>
+          <h2>Twelve Schedules</h2>
+          <div class="data-table-wrap" style="margin-top:14px;">
+            <table class="data-table">
+              <thead><tr><th>Schedule</th><th>Subject</th></tr></thead>
+              <tbody id="sched-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="container narrow">
+        <div class="callout">
+          <strong>Primary-source reference:</strong> The explanations above are educational summaries, not verbatim authoritative statutory text. For the latest updated Constitution of India text and amendment Acts, consult the <a href="https://legislative.gov.in/constitution-of-india/" target="_blank" rel="noopener">Legislative Department (legislative.gov.in) ↗</a> or <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener">India Code ↗</a>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lgi-footer"></div>
+
+  <script src="assets/js/data/constitution-data.js"></script>
+  <script src="assets/js/lgi-shell.js"></script>
+  <script>
+    (function () {
+      const C = window.LGI_CONSTITUTION;
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      const slug = n => "article-" + String(n).replace(/[^a-zA-Z0-9]+/g, "-");
+
+      document.getElementById("preamble-text").textContent = C.preamble.text;
+      document.getElementById("preamble-note").textContent = C.preamble.note;
+      document.getElementById("const-verified").textContent = "Last verified: " + C.lastVerified;
+
+      document.getElementById("parts-body").innerHTML = C.parts.map(p => `<tr><td><strong>Part ${esc(p[0])}</strong></td><td>${esc(p[1])}</td><td><code>${esc(p[2])}</code></td></tr>`).join("");
+      document.getElementById("sched-body").innerHTML = C.schedules.map(s => `<tr><td><strong>${esc(s[0])}</strong></td><td>${esc(s[1])}</td></tr>`).join("");
+
+      const searchEl = document.getElementById("art-search");
+      const groupEl = document.getElementById("art-group");
+      const tocEl = document.getElementById("art-toc");
+      const listEl = document.getElementById("art-list");
+
+      function render() {
+        const q = searchEl.value.trim().toLowerCase();
+        const grp = groupEl.value;
+        const shown = C.articles.filter(a =>
+          (!grp || a.group === grp) &&
+          (!q || [a.number, a.group, a.subGroup, a.title, a.summary, a.explanation, a.keyCase, a.amendmentNote].join(" ").toLowerCase().includes(q))
+        );
+
+        tocEl.innerHTML = shown.map(a => `<li><a href="#${slug(a.number)}">Art. ${esc(a.number)} — ${esc(a.title)}</a></li>`).join("");
+
+        if (!shown.length) {
+          listEl.innerHTML = `<div class="panel"><p class="muted">No matching constitutional provisions. Try clearing the search or filter.</p></div>`;
+          return;
+        }
+
+        listEl.innerHTML = shown.map(a => `
+          <article class="reader-item" id="${slug(a.number)}">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <span class="tag tag-navy">Article ${esc(a.number)}</span>
+              <span class="tag tag-bronze">${esc(a.subGroup)}</span>
+            </div>
+            <h3>${esc(a.title)}</h3>
+            <p><strong>Core guarantee:</strong> ${esc(a.summary)}</p>
+            <p>${esc(a.explanation)}</p>
+            <p class="small"><strong>Applies to:</strong> ${esc(a.appliesTo)}</p>
+            <p class="small"><strong>Landmark context:</strong> ${esc(a.keyCase)}</p>
+            <p class="small muted"><strong>Amendment / status note:</strong> ${esc(a.amendmentNote)}</p>
+            <div class="card-actions no-print">
+              <button type="button" class="mini-btn" data-save="${esc("Article " + a.number + ": " + a.title)}" data-href="constitution.html#${slug(a.number)}">Save to reading list</button>
+              <button type="button" class="mini-btn" data-speak="${esc("Article " + a.number + ". " + a.title + ". " + a.summary + " " + a.explanation)}">Listen</button>
+              ${(a.relatedActs || []).map(id => `<a class="mini-btn" href="act-reader.html?id=${encodeURIComponent(id)}">Open ${esc(id)} →</a>`).join("")}
+            </div>
+          </article>`).join("");
+
+        listEl.querySelectorAll("[data-save]").forEach(btn => btn.addEventListener("click", () => {
+          window.LGI?.saveReadingItem(btn.dataset.save, btn.dataset.href);
+          btn.textContent = "Saved";
+        }));
+        listEl.querySelectorAll("[data-speak]").forEach(btn => btn.addEventListener("click", () => {
+          window.LGI?.speak(btn.dataset.speak);
+        }));
+      }
+
+      searchEl.addEventListener("input", render);
+      groupEl.addEventListener("change", render);
+      render();
+    })();
+  </script>
+</body>
+</html>

@@ -1,159 +1,340 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="#102a2a" name="theme-color"/>
-<meta content="Understand Indian law in simple language. Explore constitutional rights, central and state laws, legal procedures, citizen services and trusted official resources." name="description"/>
-<title>Law Guide India — Understand Your Rights. Know Your Laws.</title><link rel="canonical" href="https://law-guide-india.vercel.app/"><meta property="og:type" content="website"><meta property="og:site_name" content="Law Guide India"><meta property="og:title" content="Law Guide India — Understand Your Rights. Know Your Laws."><meta property="og:description" content="Understand Indian law in simple language. Explore constitutional rights, central and state laws, legal procedures, citizen services and trusted official resources."><meta property="og:url" content="https://law-guide-india.vercel.app/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Law Guide India — Understand Your Rights. Know Your Laws."><meta name="twitter:description" content="Understand Indian law in simple language. Explore constitutional rights, central and state laws, legal procedures, citizen services and trusted official resources.">
-<link href="favicon.ico" rel="icon" type="image/x-icon"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-
-<link href="style.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"></head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1f38">
+  <meta name="description" content="Explore Indian laws, Constitutional rights, Acts and sections, plain-language legal guides, landmark judgments, glossary terms and practical citizen templates on Law Guide India.">
+  <title>Law Guide India — Understand Your Rights. Know Your Laws.</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Law Guide India">
+  <meta property="og:title" content="Law Guide India — Understand Your Rights. Know Your Laws.">
+  <meta property="og:description" content="Explore Indian laws, Constitutional rights, Acts and sections, plain-language legal guides, landmark judgments, and templates.">
+  <meta property="og:url" content="https://law-guide-india.vercel.app/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Law Guide India — Understand Your Rights. Know Your Laws.">
+  <meta name="twitter:description" content="Independent public legal education platform for Indian citizens.">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lgi.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Law Guide India",
+    "url": "https://law-guide-india.vercel.app/",
+    "description": "Independent public legal education and reference platform for Indian laws.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://law-guide-india.vercel.app/search.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
 <body>
-<div class="announcement"> Independent legal-awareness project · Educational information, not legal advice</div>
-<header class="site-header">
-<div class="container nav-wrap">
-<a aria-label="Law Guide India home" class="brand" href="#home">
-<img alt="" class="brand-mark" src="logo.png"/>
-<span class="brand-copy"><strong>Law Guide <em>India</em></strong><small>LAW, MADE UNDERSTANDABLE</small></span>
-</a>
-<button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" type="button"><span></span><span></span><span></span></button>
-<nav aria-label="Main navigation" class="site-nav" id="site-nav"><a href="#explore">Topics</a><a href="acts.html">Acts</a><a href="state-laws.html">State laws</a><a href="legal-pathway.html">Legal pathway</a><a href="documents.html">Documents</a><a href="languages.html">Languages</a><a href="legal-help.html">Get legal help</a></nav>
-</div>
-</header>
-<main id="home">
-<section class="hero">
+  <div id="lgi-header"></div>
 
-<div class="container hero-inner">
-<div class="hero-copy">
+  <main id="main-content">
+    <!-- B. EDITORIAL HERO -->
+    <section class="hero-editorial">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Indian Public Legal Knowledge Platform</span>
+          <h1>Understand Your Rights. Know Your Laws.</h1>
+          <p class="hero-lead">Explore Indian laws, understand your legal rights and discover practical legal information through clear explanations supported by authoritative sources — readable directly on Law Guide India.</p>
 
-<h1>Find the law that applies to your problem</h1>
-<p class="hero-lead">Plain-language guides to your rights, with links to the official Acts and help services.</p>
+          <form class="search-form" id="home-search-form" action="search.html" method="get" role="search">
+            <label class="sr-only" for="home-search-input">Search Indian laws, sections, guides and judgments</label>
+            <input id="home-search-input" name="q" type="search" autocomplete="off" placeholder="Search e.g. BNS 318, Article 21, FIR, consumer complaint, tenant rights…">
+            <button type="button" class="search-clear" id="home-search-clear" aria-label="Clear search" hidden>×</button>
+            <button type="submit">Search Library</button>
+          </form>
 
+          <div class="popular-queries">
+            <strong>Popular questions:</strong>
+            <a href="guides.html?slug=how-to-file-fir">What is an FIR?</a>
+            <a href="constitution.html#fundamental-rights">Fundamental Rights</a>
+            <a href="guides.html?slug=online-cyber-fraud-steps">Cyber fraud steps</a>
+            <a href="guides.html?slug=how-to-file-consumer-complaint">Consumer complaint</a>
+            <a href="guides.html?slug=tenant-and-landlord-rights">Tenant rights</a>
+            <a href="guides.html?slug=how-to-file-rti">File an RTI</a>
+            <a href="guides.html?slug=bns-ipc-transition">BNS vs IPC</a>
+          </div>
 
-<div class="container search-layout">
+          <div id="home-live-results" class="live-results" aria-live="polite" hidden></div>
+        </div>
 
-<div class="search-box"><input aria-label="Search laws and topics" autocomplete="off" id="law-search" placeholder="Try “FIR” or “tenant rights”" type="search"/><button aria-label="Clear search" id="clear-search" type="button">×</button></div>
-</div><div class="container search-hints"><span>Popular:</span><button class="search-chip" data-search="consumer">Consumer rights</button><button class="search-chip" data-search="cyber">Cyber fraud</button><button class="search-chip" data-search="fir">FIR &amp; police</button><button class="search-chip" data-search="property">Property</button><button class="search-chip" data-search="women">Women’s rights</button></div><div aria-live="polite" class="container" hidden="" id="home-law-results" style="padding-top:16px"></div></div>
+        <aside class="hero-aside" aria-label="Quick Library Index">
+          <h2>Direct Reading Index</h2>
+          <ul class="quick-index">
+            <li><a href="acts.html">Acts &amp; Sections Library <span id="stat-acts-mini">75 Acts</span></a></li>
+            <li><a href="constitution.html">Constitution &amp; Rights <span>Preamble + Core Articles</span></a></li>
+            <li><a href="guides.html">Practical Legal Guides <span>10 Step-by-Step Guides</span></a></li>
+            <li><a href="case-law.html">Landmark Supreme Court Cases <span>9 Verified Rulings</span></a></li>
+            <li><a href="documents.html">Templates &amp; Checklists <span>8 Local Drafts</span></a></li>
+            <li><a href="glossary.html">Legal Glossary <span>42 Terms A–Z</span></a></li>
+            <li><a href="legal-pathway.html">Legal Pathway Finder <span>Offline Navigator</span></a></li>
+            <li><a href="state-laws.html">State &amp; UT Legislation <span>28 States · 8 UTs</span></a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
 
-</div>
+    <!-- D. EXPLORE LEGAL TOPICS -->
+    <section class="section section-ivory" id="topics">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Subject Directory</span>
+            <h2>Explore Legal Topics</h2>
+            <p>Browse 16 core areas of Indian law. Each category opens the structured Acts &amp; Sections library filtered to that subject.</p>
+          </div>
+          <a class="section-head-link" href="acts.html">View all Acts →</a>
+        </div>
+        <div class="ruled-grid" id="topic-grid"></div>
+      </div>
+    </section>
 
-</section>
+    <!-- E. TRANSITION & CONSTITUTIONAL SPOTLIGHT -->
+    <section class="section section-white" id="rights">
+      <div class="container two-col">
+        <div>
+          <span class="kicker">Constitutional Foundation</span>
+          <h2>Your Fundamental Rights</h2>
+          <p class="muted">Guaranteed by Part III (Articles 12–35) of the Constitution of India and enforceable through High Courts (Article 226) and the Supreme Court (Article 32).</p>
+          <ul style="list-style:none;padding:0;margin:18px 0;border-top:1px solid var(--rule);">
+            <li style="padding:10px 0;border-bottom:1px solid var(--rule);"><a href="constitution.html#article-14"><strong>Right to Equality (Articles 14–18)</strong></a> — Equal protection, non-discrimination, public employment &amp; abolition of untouchability.</li>
+            <li style="padding:10px 0;border-bottom:1px solid var(--rule);"><a href="constitution.html#article-19"><strong>Right to Freedom (Articles 19–22)</strong></a> — Six freedoms, fair trial safeguards, life &amp; personal liberty, education &amp; arrest protections.</li>
+            <li style="padding:10px 0;border-bottom:1px solid var(--rule);"><a href="constitution.html#article-23-24"><strong>Right against Exploitation (Articles 23–24)</strong></a> — Prohibits trafficking, forced labour, and hazardous child labour.</li>
+            <li style="padding:10px 0;border-bottom:1px solid var(--rule);"><a href="constitution.html#article-25-28"><strong>Freedom of Religion (Articles 25–28)</strong></a> — Freedom of conscience and secular governance.</li>
+            <li style="padding:10px 0;border-bottom:1px solid var(--rule);"><a href="constitution.html#article-29-30"><strong>Cultural &amp; Educational Rights (Articles 29–30)</strong></a> — Minority language, culture, and educational institutions.</li>
+            <li style="padding:10px 0;border-bottom:1px solid var(--rule);"><a href="constitution.html#article-32"><strong>Constitutional Remedies (Article 32)</strong></a> — Direct right to seek Supreme Court writs when rights are infringed.</li>
+          </ul>
+          <a class="btn btn-primary" href="constitution.html">Read the Constitution Hub →</a>
+        </div>
 
+        <div class="panel">
+          <span class="kicker">Key Statutory Transition</span>
+          <h2>India’s New Criminal Laws</h2>
+          <p class="small muted">Effective nationwide from <strong>1 July 2024</strong>. Offences before that date and pending trials remain governed by savings provisions under the predecessor Acts.</p>
+          <div class="data-table-wrap" style="margin:16px 0;">
+            <table class="data-table">
+              <thead>
+                <tr><th>Current Law (2024+)</th><th>Predecessor</th><th>Scope</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><a href="act-reader.html?id=bns-2023"><strong>BNS, 2023</strong></a></td><td><a href="act-reader.html?id=ipc-1860">IPC, 1860</a></td><td>Offences &amp; penalties</td></tr>
+                <tr><td><a href="act-reader.html?id=bnss-2023"><strong>BNSS, 2023</strong></a></td><td><a href="act-reader.html?id=crpc-1973">CrPC, 1973</a></td><td>FIR, arrest, bail &amp; trial</td></tr>
+                <tr><td><a href="act-reader.html?id=bsa-2023"><strong>BSA, 2023</strong></a></td><td><a href="act-reader.html?id=evidence-1872">Evidence Act, 1872</a></td><td>Admissibility &amp; e-evidence</td></tr>
+                <tr><td><a href="act-reader.html?id=income-tax-2025"><strong>Income-tax Act, 2025</strong></a></td><td><a href="act-reader.html?id=income-tax-1961">IT Act, 1961</a></td><td>Effective 1 April 2026</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-secondary btn-sm" href="guides.html?slug=bns-ipc-transition">Read Transition Guide →</a>
+            <a class="btn btn-secondary btn-sm" href="search.html?q=BNS+318">Try search: BNS 318</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section class="section" id="explore">
-<div class="container">
-<div class="section-heading"><div><h2>Browse by topic</h2></div><p>Start with an area that matters to you. Each guide is designed to introduce the topic in plain language and point you towards reliable sources for further reading.</p></div>
-<div class="category-grid" id="category-grid">
-<a class="category-card cat-featured" data-keywords="constitution fundamental rights duties directive principles parliament government" href="acts.html?category=Constitution+%26+Fundamental+Rights">
-<h3>Constitution &amp;<br/>Fundamental Rights</h3><p>The Constitution, your freedoms, duties and how India is governed.</p>
-</a>
-<a class="category-card" data-keywords="criminal law bns bnss bsa police fir arrest bail trial" href="acts.html?category=Criminal+Law">
-<h3>Criminal Law</h3><p>Offences, complaints, investigation, arrest, bail and trial basics.</p>
-</a>
-<a class="category-card" data-keywords="civil law contract dispute court compensation injunction" href="acts.html?category=Civil+Law">
-<h3>Civil Law</h3><p>Contracts, civil disputes, remedies, damages and court processes.</p>
-</a>
-<a class="category-card" data-keywords="family marriage divorce maintenance custody adoption succession" href="acts.html?category=Family+%26+Personal+Law">
-<h3>Family &amp; Personal Law</h3><p>Marriage, divorce, maintenance, guardianship and succession.</p>
-</a>
-<a class="category-card" data-keywords="property land rent tenancy real estate registration inheritance" href="acts.html?category=Property+%26+Land">
-<h3>Property &amp; Land</h3><p>Ownership, rent, land records, agreements and registration.</p>
-</a>
-<a class="category-card" data-keywords="consumer rights protection refund product service complaint" href="acts.html?category=Consumer+Protection">
-<h3>Consumer Protection</h3><p>Defective products, unfair practices, refunds and complaints.</p>
-</a>
-<a class="category-card" data-keywords="cyber crime online fraud privacy data technology information technology" href="acts.html?category=Cyber+%26+Technology+Law">
-<h3>Cyber &amp; Technology Law</h3><p>Online fraud, identity misuse, digital evidence and data privacy.</p>
-</a>
-<a class="category-card" data-keywords="labour employment wages workplace safety social security" href="acts.html?category=Labour+%26+Employment">
-<h3>Labour &amp; Employment</h3><p>Wages, workplace rights, contracts, safety and social security.</p>
-</a>
-<a class="category-card" data-keywords="women rights safety domestic violence workplace harassment" href="acts.html?category=Women%E2%80%99s+Rights+%26+Safety">
-<h3>Women’s Rights &amp; Safety</h3><p>Equality, protection, workplace safety and support pathways.</p>
-</a>
-<a class="category-card" data-keywords="children child rights pocso juvenile education protection" href="acts.html?category=Children%E2%80%99s+Rights">
-<h3>Children’s Rights</h3><p>Child protection, education, safety and welfare frameworks.</p>
-</a>
-<a class="category-card" data-keywords="business company startup corporate contracts intellectual property" href="acts.html?category=Business+%26+Corporate+Law">
-<h3>Business &amp; Corporate Law</h3><p>Companies, compliance, contracts, startups and intellectual property.</p>
-</a>
-<a class="category-card" data-keywords="tax income tax gst taxation" href="acts.html?category=Taxation+%26+GST">
-<h3>Taxation &amp; GST</h3><p>Understand tax basics, GST concepts, filings and official portals.</p>
-</a>
-<a class="category-card" data-keywords="agriculture farmers land tenancy crop insurance schemes" href="acts.html?category=Agriculture+%26+Farmers">
-<h3>Agriculture &amp; Farmers</h3><p>Land, tenancy, agricultural support and farmer-related frameworks.</p>
-</a>
-<a class="category-card" data-keywords="environment pollution forest wildlife climate" href="acts.html?category=Environment+%26+Wildlife">
-<h3>Environment &amp; Wildlife</h3><p>Pollution, conservation, forests and environmental protections.</p>
-</a>
-<a class="category-card" data-keywords="education rti information public services government" href="acts.html?category=Education%2C+RTI+%26+Governance">
-<h3>Education, RTI &amp; Governance</h3><p>Education rights, public information and accountability tools.</p>
-</a>
-<a class="category-card" data-keywords="traffic motor vehicle road safety driving challan insurance" href="acts.html?category=Traffic+%26+Motor+Vehicles">
-<h3>Traffic &amp; Motor Vehicles</h3><p>Driving rules, road safety, challans and vehicle documentation.</p>
-</a>
-</div>
-<p class="no-results" hidden="" id="no-results">No matching topic found. Try another keyword or browse all categories.</p>
-</div>
-</section>
-<section class="rights-band" id="rights">
-<div class="container rights-layout">
-<div class="rights-intro"><h2>Your fundamental rights</h2><p>Learn the constitutional principles that shape equality, liberty, justice and participation in public life.</p><a class="button button-outline" href="https://legislative.gov.in/constitution-of-india/" rel="noopener" target="_blank">Read the Constitution</a></div>
-<div class="rights-list">
-<article><span>01</span><div><h3>Right to Equality</h3><p>Understand equality before law and the constitutional framework against discrimination.</p></div><b></b></article>
-<article><span>02</span><div><h3>Right to Freedom</h3><p>Explore important freedoms and the constitutional limits that apply to them.</p></div><b></b></article>
-<article><span>03</span><div><h3>Right against Exploitation</h3><p>Learn about constitutional safeguards against trafficking, forced labour and child labour.</p></div><b></b></article>
-<article><span>04</span><div><h3>Freedom of Religion</h3><p>Understand freedom of conscience and the constitutional framework for religious practice.</p></div><b></b></article>
-<article><span>05</span><div><h3>Cultural &amp; Educational Rights</h3><p>Explore protections for language, culture and educational institutions.</p></div><b></b></article>
-<article><span>06</span><div><h3>Constitutional Remedies</h3><p>Learn at a high level how constitutional remedies help protect fundamental rights.</p></div><b></b></article>
-</div>
-</div>
-</section>
-<section class="section section-soft" id="topic-guides">
-<div class="container">
-<div class="section-heading"><div><h2>Common questions</h2></div><p>These introductory guides help you understand the issue and identify the right official source. Laws and procedures can vary by facts, state and subsequent amendments.</p></div>
-<div class="guide-grid">
-<article class="guide-card"><div class="guide-meta"><span>POLICE &amp; CRIMINAL PROCESS</span><span>01</span></div><h3>What is an FIR?</h3><p>A first information report records information about certain cognizable offences. Learn the difference between reporting an incident, an FIR and other police complaints.</p><a href="https://www.indiacode.nic.in/" rel="noopener" target="_blank">Explore official laws</a></article>
-<article class="guide-card"><div class="guide-meta"><span>CONSUMER RIGHTS</span><span>02</span></div><h3>What can you do about a defective product?</h3><p>Keep invoices, order details, warranty records and communication. Understand consumer grievance channels before choosing a next step.</p><a href="https://consumerhelpline.gov.in/" rel="noopener" target="_blank">National Consumer Helpline</a></article>
-<article class="guide-card"><div class="guide-meta"><span>CYBER SAFETY</span><span>03</span></div><h3>What if you face online financial fraud?</h3><p>Act quickly, preserve transaction IDs and screenshots, contact your bank and use the official cybercrime reporting channels.</p><a href="https://cybercrime.gov.in/" rel="noopener" target="_blank">Report cybercrime</a></article>
-<article class="guide-card"><div class="guide-meta"><span>EMPLOYMENT</span><span>04</span></div><h3>Know the basics of workplace rights</h3><p>Employment rights can depend on the type of work, applicable law, state rules and contract. Keep appointment letters, payslips and written records.</p><a href="https://labour.gov.in/" rel="noopener" target="_blank">Ministry of Labour</a></article>
-<article class="guide-card"><div class="guide-meta"><span>PROPERTY &amp; RENT</span><span>05</span></div><h3>Before signing a rental agreement</h3><p>Read the full agreement, verify parties and property details, understand rent, deposit, notice and maintenance terms, and check applicable state requirements.</p><a href="https://www.indiacode.nic.in/" rel="noopener" target="_blank">Find relevant legislation</a></article>
-<article class="guide-card"><div class="guide-meta"><span>RIGHT TO INFORMATION</span><span>06</span></div><h3>What is the RTI Act?</h3><p>The Right to Information framework enables citizens to seek information from public authorities, subject to statutory provisions and exemptions.</p><a href="https://rtionline.gov.in/" rel="noopener" target="_blank">Central RTI portal</a></article>
-</div>
-</div>
-</section>
+    <!-- G. POPULAR LEGAL GUIDES -->
+    <section class="section section-ivory" id="guides">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Practical Reading</span>
+            <h2>Popular Legal Guides &amp; Procedures</h2>
+            <p>Read complete, step-by-step plain-language guides directly on Law Guide India — covering rights, procedures, required documents, authorities, and FAQs.</p>
+          </div>
+          <a class="section-head-link" href="guides.html">All 10 guides →</a>
+        </div>
+        <div class="ruled-grid ruled-grid-3" id="home-guides-grid"></div>
+      </div>
+    </section>
 
+    <!-- I. KNOWLEDGE LIBRARY (LIVE REAL COUNTS) -->
+    <section class="section section-navy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Structured Legal Database</span>
+            <h2>Inside the Law Guide India Library</h2>
+            <p>Every figure below is calculated live from the verified local dataset shipped with this platform — no inflated or placeholder numbers.</p>
+          </div>
+          <a class="section-head-link" href="acts.html">Explore Acts Library →</a>
+        </div>
+        <div class="metrics-strip">
+          <div class="metric-cell"><strong id="m-acts">75</strong><span>Central, State &amp; UT Acts indexed</span></div>
+          <div class="metric-cell"><strong id="m-sections">1,482</strong><span>Searchable section &amp; article entries</span></div>
+          <div class="metric-cell"><strong id="m-states">34 / 36</strong><span>States &amp; UTs with local starter entries</span></div>
+          <div class="metric-cell"><strong id="m-resources">69</strong><span>Guides, cases, terms &amp; templates</span></div>
+        </div>
+      </div>
+    </section>
 
+    <!-- H. VERIFIED LEGAL UPDATES -->
+    <section class="section section-white" id="updates">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Verified Record</span>
+            <h2>Recent Legal Milestones &amp; Platform Updates</h2>
+            <p>Factual commencement dates and documented verification updates with primary-source references.</p>
+          </div>
+        </div>
+        <div class="entry-list" id="home-updates-list"></div>
+      </div>
+    </section>
 
-<section class="help-section" id="resources">
-<div class="container">
-<div class="section-heading"><div><h2>Official help and sources</h2></div><p>These links connect you to official portals and public institutions. Check the relevant authority's website for current procedures and eligibility.</p></div>
-<div class="resource-grid">
-<a href="https://www.indiacode.nic.in/" rel="noopener" target="_blank"><span>01</span><div><strong>India Code</strong><small>Central and State legislation</small></div><b></b></a>
-<a href="https://nalsa.gov.in/" rel="noopener" target="_blank"><span>02</span><div><strong>NALSA</strong><small>Legal aid and access to justice</small></div><b></b></a>
-<a href="https://ecourts.gov.in/" rel="noopener" target="_blank"><span>03</span><div><strong>eCourts Services</strong><small>Court services and case information</small></div><b></b></a>
-<a href="https://www.sci.gov.in/" rel="noopener" target="_blank"><span>04</span><div><strong>Supreme Court of India</strong><small>Judgments and court information</small></div><b></b></a>
-<a href="https://cybercrime.gov.in/" rel="noopener" target="_blank"><span>05</span><div><strong>National Cyber Crime Portal</strong><small>Report cybercrime online</small></div><b></b></a>
-<a href="https://consumerhelpline.gov.in/" rel="noopener" target="_blank"><span>06</span><div><strong>National Consumer Helpline</strong><small>Consumer grievance support</small></div><b></b></a>
-<a href="https://rtionline.gov.in/" rel="noopener" target="_blank"><span>07</span><div><strong>RTI Online</strong><small>Central public authorities</small></div><b></b></a>
-<a href="https://legislative.gov.in/" rel="noopener" target="_blank"><span>08</span><div><strong>Legislative Department</strong><small>Constitution and legislative material</small></div><b></b></a>
-<a href="https://www.mha.gov.in/" rel="noopener" target="_blank"><span>09</span><div><strong>Ministry of Home Affairs</strong><small>Internal security and related information</small></div><b></b></a>
-<a href="https://labour.gov.in/" rel="noopener" target="_blank"><span>10</span><div><strong>Ministry of Labour &amp; Employment</strong><small>Labour laws and worker resources</small></div><b></b></a>
-</div>
-<div class="emergency-strip"><div><span class="emergency-pulse"></span><strong>Need urgent help?</strong><small>For immediate danger, contact local emergency services.</small></div><a href="tel:112"><span>EMERGENCY RESPONSE</span><b>112</b></a></div>
-</div>
-</section>
-<section class="section" id="about">
-<div class="container about-layout"><div><h2>About this project</h2></div><div><p>Law Guide India is an independent educational initiative that aims to make legal awareness more approachable. It organises introductory explanations and directs readers to official legal repositories and public services.</p><p>It is not a government website, law firm, legal aid authority or substitute for a qualified advocate. We aim to improve clarity while respecting the importance of accurate legal sources.</p><a class="button button-dark" href="https://github.com/AbhishekPatel9305/Law-Guide-India" rel="noopener" target="_blank">View the open project on GitHub</a></div></div>
-</section>
-<section class="disclaimer"><div class="container disclaimer-inner"><span>IMPORTANT</span><p><strong>Educational information only.</strong> This website does not provide legal advice or create an advocate-client relationship. Laws change, may have state-specific rules and depend on individual facts. Verify the current law, amendments, notifications and official procedures before acting. For advice on your situation, consult a qualified legal professional or appropriate legal services authority.</p></div></section>
-</main>
-<footer class="site-footer"><div class="container footer-main"><div><a class="brand footer-brand" href="#home"><img alt="" class="brand-mark" src="logo.png"/><span class="brand-copy"><strong>Law Guide <em>India</em></strong><small>LAW, MADE UNDERSTANDABLE</small></span></a><p>Knowledge of the law belongs to everyone.</p></div><div class="footer-links"><a href="#explore">Explore law</a><a href="#rights">Your rights</a><a href="acts.html">Acts library</a><a href="search.html">Smart search</a><a href="legal-pathway.html">Legal pathway finder</a><a href="documents.html">Document tools</a><a href="languages.html">Languages</a><a href="glossary.html">Legal glossary</a><a href="legal-navigator.html">Issue navigator</a><a href="case-law.html">Case law</a><a href="state-laws.html">State laws</a><a href="legal-help.html">Get legal help</a><a href="#resources">Official resources</a><a href="#about">About us</a><a href="https://github.com/AbhishekPatel9305/Law-Guide-India" rel="noopener" target="_blank">GitHub</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Law Guide India · Independent educational project</span><a href="#home">Back to top ↑</a></div></footer>
-<script src="indian-laws-data.js"></script><script src="site.js"></script>
+    <!-- J. INSTITUTIONAL RESOURCES -->
+    <section class="section section-ivory" id="resources">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Public Institutions &amp; Legal Aid</span>
+            <h2>Key Authorities &amp; Help Services</h2>
+            <p>Learn how India’s courts, legal-aid authorities, and grievance systems work on our <a href="legal-help.html">Legal Aid &amp; Institutions guide</a>, or open the official service when ready to file.</p>
+          </div>
+          <a class="section-head-link" href="legal-help.html">Full institutional guide →</a>
+        </div>
+        <div class="ruled-grid ruled-grid-3">
+          <div class="ruled-cell"><span class="cell-meta">Free Legal Aid</span><h3>NALSA / SLSA / DLSA</h3><p>Statutory free legal services and Lok Adalats for eligible citizens. National helpline: <strong>15100</strong>.</p><a class="cell-link" href="legal-help.html#nalsa">How it works →</a></div>
+          <div class="ruled-cell"><span class="cell-meta">Courts</span><h3>Supreme Court, High Courts &amp; eCourts</h3><p>Check verified judgments, case status, cause lists, and High Court writ procedures.</p><a class="cell-link" href="case-law.html">Explore Case Law →</a></div>
+          <div class="ruled-cell"><span class="cell-meta">Cyber Fraud</span><h3>Cyber Crime Helpline (1930)</h3><p>Immediate financial-fraud reporting to freeze stolen funds during the golden hour.</p><a class="cell-link" href="guides.html?slug=online-cyber-fraud-steps">Read step-by-step guide →</a></div>
+          <div class="ruled-cell"><span class="cell-meta">Consumer</span><h3>National Consumer Helpline (1915)</h3><p>Pre-litigation grievance redressal and e-Jagriti filing for consumer commission cases.</p><a class="cell-link" href="guides.html?slug=how-to-file-consumer-complaint">Read complaint guide →</a></div>
+          <div class="ruled-cell"><span class="cell-meta">Transparency</span><h3>RTI Authorities (Central &amp; State)</h3><p>Public Information Officers and Information Commissions under the RTI Act, 2005.</p><a class="cell-link" href="guides.html?slug=how-to-file-rti">Read RTI guide →</a></div>
+          <div class="ruled-cell"><span class="cell-meta">Drafting</span><h3>Editable Document Centre</h3><p>Prepare RTI requests, consumer notices, police complaints, and banking grievances locally.</p><a class="cell-link" href="documents.html">Open Templates →</a></div>
+        </div>
+        <div class="emergency-bar" style="margin-top:24px;">
+          <div><strong>Immediate physical danger or emergency?</strong> Do not wait for any website or online form — call India’s national emergency response number immediately.</div>
+          <a class="emergency-num" href="tel:112">112</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lgi-footer"></div>
+
+  <script src="indian-laws-data.js"></script>
+  <script src="assets/js/data/constitution-data.js"></script>
+  <script src="assets/js/data/guides-data.js"></script>
+  <script src="assets/js/data/case-law-data.js"></script>
+  <script src="assets/js/data/glossary-data.js"></script>
+  <script src="assets/js/data/documents-data.js"></script>
+  <script src="assets/js/data/updates-data.js"></script>
+  <script src="assets/js/lgi-search.js"></script>
+  <script src="assets/js/lgi-shell.js"></script>
+  <script>
+    (function () {
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+      // Populate live real metrics
+      const db = window.INDIAN_LAWS;
+      const actCount = db ? db.acts.length : 0;
+      const secCount = db ? db.acts.reduce((sum, a) => sum + (a.sections?.length || 0), 0) : 0;
+      const stateSet = new Set((db?.acts || []).filter(a => a.state).map(a => a.state));
+      const extraCount = (window.LGI_GUIDES?.length || 0) + (window.LGI_CASES?.length || 0) + (window.LGI_GLOSSARY?.length || 0) + (window.LGI_DOCUMENTS?.length || 0);
+      const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      set("m-acts", String(actCount));
+      set("m-sections", secCount.toLocaleString("en-IN"));
+      set("m-states", stateSet.size + " / 36");
+      set("m-resources", String(extraCount));
+      set("stat-acts-mini", actCount + " Acts");
+
+      // Topic directory (16 categories with real counts)
+      const topicDesc = {
+        "Constitution & Fundamental Rights": "Preamble, freedoms, duties, writs & governance.",
+        "Criminal Law": "BNS, BNSS, BSA, FIR, arrest, bail & trial basics.",
+        "Civil Law": "Contracts, specific relief, recovery & injunctions.",
+        "Family & Personal Law": "Marriage, maintenance, domestic violence & succession.",
+        "Property & Land": "Ownership, rent, tenancy, registration & RERA.",
+        "Consumer Protection": "Defective goods, refunds & consumer commissions.",
+        "Cyber & Technology Law": "Online fraud, IT Act, digital evidence & DPDP.",
+        "Labour & Employment": "Wages, workplace safety, POSH & employee rights.",
+        "Women’s Rights & Safety": "Equality, PWDVA, POSH & support pathways.",
+        "Children’s Rights": "Child protection, POCSO & right to education.",
+        "Business & Corporate Law": "Companies, negotiable instruments & compliance.",
+        "Taxation & GST": "Income-tax Act 2025, legacy 1961 Act & GST.",
+        "Agriculture & Farmers": "Land revenue, tenancy & agricultural frameworks.",
+        "Environment & Wildlife": "Pollution control & environmental protection.",
+        "Education, RTI & Governance": "RTI, education & State Panchayati Raj laws.",
+        "Traffic & Motor Vehicles": "Driving rules, challans, liability & insurance."
+      };
+      const topicGrid = document.getElementById("topic-grid");
+      if (topicGrid && db?.categories) {
+        topicGrid.innerHTML = db.categories.map(cat => {
+          const cnt = db.acts.filter(a => a.category === cat).length;
+          return `<div class="ruled-cell">
+            <span class="cell-meta">${cnt} ${cnt === 1 ? "Act" : "Acts"} indexed</span>
+            <h3><a href="acts.html?category=${encodeURIComponent(cat)}">${esc(cat)}</a></h3>
+            <p>${esc(topicDesc[cat] || "Introductory legislation and plain-language notes.")}</p>
+          </div>`;
+        }).join("");
+      }
+
+      // Popular legal guides (first 6)
+      const guidesGrid = document.getElementById("home-guides-grid");
+      if (guidesGrid && window.LGI_GUIDES) {
+        guidesGrid.innerHTML = window.LGI_GUIDES.slice(0, 6).map(g => `
+          <article class="ruled-cell">
+            <span class="cell-meta">${esc(g.category)} · ${esc(g.readTime)}</span>
+            <h3><a href="guides.html?slug=${encodeURIComponent(g.slug)}">${esc(g.title)}</a></h3>
+            <p>${esc(g.summary)}</p>
+            <a class="cell-link" href="guides.html?slug=${encodeURIComponent(g.slug)}">Read guide →</a>
+          </article>`).join("");
+      }
+
+      // Verified updates
+      const updatesList = document.getElementById("home-updates-list");
+      if (updatesList && window.LGI_UPDATES) {
+        updatesList.innerHTML = window.LGI_UPDATES.map(u => `
+          <article class="entry-row">
+            <div class="entry-date">${esc(u.date)}</div>
+            <div class="entry-body">
+              <span class="tag tag-bronze" style="margin-bottom:6px;">${esc(u.tag)}</span>
+              <h3><a href="${esc(u.internalHref)}">${esc(u.title)}</a></h3>
+              <p>${esc(u.summary)}</p>
+            </div>
+            <div><a class="btn btn-secondary btn-sm" href="${esc(u.internalHref)}">Details →</a></div>
+          </article>`).join("");
+      }
+
+      // Unified live search suggestions on Homepage
+      const input = document.getElementById("home-search-input");
+      const clearBtn = document.getElementById("home-search-clear");
+      const box = document.getElementById("home-live-results");
+
+      function updateLive() {
+        const q = input.value.trim();
+        clearBtn.hidden = !q;
+        if (!q || q.length < 2) {
+          box.hidden = true;
+          box.innerHTML = "";
+          return;
+        }
+        const hits = window.LGI_SEARCH.searchAll(q);
+        box.hidden = false;
+        const head = `<div class="live-results-head"><span>${hits.length} matching records across Law Guide India</span><a href="search.html?q=${encodeURIComponent(q)}">Open full search →</a></div>`;
+        if (!hits.length) {
+          box.innerHTML = head + `<p class="small muted">No exact match found. Try a broader term or check <a href="search.html?q=${encodeURIComponent(q)}">full search</a>.</p>`;
+          return;
+        }
+        box.innerHTML = head + hits.slice(0, 6).map(r => `
+          <a class="live-result-item" href="${esc(r.href)}">
+            <small>${esc(r.type)} · ${esc(r.meta)}</small>
+            <strong>${esc(r.title)}</strong>
+            <p>${esc(r.snippet).slice(0, 140)}${r.snippet.length > 140 ? "…" : ""}</p>
+          </a>`).join("");
+      }
+
+      input.addEventListener("input", updateLive);
+      clearBtn.addEventListener("click", () => { input.value = ""; updateLive(); input.focus(); });
+    })();
+  </script>
 </body>
 </html>

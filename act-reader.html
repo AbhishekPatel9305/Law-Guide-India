@@ -1,38 +1,216 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Read Indian Acts and key sections with simple explanations and official source links."><title>Act Reader | Law Guide India</title><link rel="canonical" href="https://law-guide-india.vercel.app/act-reader.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Law Guide India"><meta property="og:title" content="Act Reader | Law Guide India"><meta property="og:description" content="Read Indian Acts and key sections with simple explanations and official source links."><meta property="og:url" content="https://law-guide-india.vercel.app/act-reader.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Act Reader | Law Guide India"><meta name="twitter:description" content="Read Indian Acts and key sections with simple explanations and official source links."><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="inner.css"><style>
-.reader-layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:start}.reader-toc{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;background:#f7f6f1;border:1px solid var(--line);border-radius:14px;padding:18px}.reader-toc a{display:block;padding:7px 8px;color:var(--ink);font-size:13px;border-radius:7px}.reader-toc a:hover{background:#e9e5da}.reader-content{min-width:0}.reader-section{padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:22px}.reader-section h3{font:600 23px 'Playfair Display',serif;margin:8px 0}.reader-section p{line-height:1.75}.reader-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0}.reader-toggle{border:1px solid var(--line);background:#fff;border-radius:30px;padding:10px 15px;cursor:pointer}.reader-toggle.active{background:#102626;color:white}.reader-meta{display:flex;gap:8px;flex-wrap:wrap}.reader-meta span{font-size:12px;border:1px solid var(--line);border-radius:20px;padding:5px 10px}.reader-official{background:#f7f6f1;border:1px solid var(--line);padding:15px;border-radius:10px}.reader-cite{border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:7px;cursor:pointer}.reader-mapping{background:#f4efe3;border-left:3px solid #b28a4a;padding:12px 15px;margin:16px 0}.reader-empty{padding:30px;background:#f7f6f1;border-radius:12px}@media(max-width:800px){.reader-layout{grid-template-columns:1fr}.reader-toc{position:relative;top:0;max-height:280px}}
-</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"></head><body><div class="announcement">INDEPENDENT LEGAL AWARENESS PROJECT · EDUCATIONAL USE ONLY</div><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><img src="logo.png" class="brand-mark" alt=""><span class="brand-copy"><strong>Law Guide <em>India</em></strong><small>LAW, MADE UNDERSTANDABLE</small></span></a><button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button><nav aria-label="Main navigation" class="site-nav" id="site-nav"><a href="index.html#explore">Topics</a><a href="acts.html" aria-current="page">Acts</a><a href="state-laws.html">State laws</a><a href="legal-pathway.html">Legal pathway</a><a href="documents.html">Documents</a><a href="languages.html">Languages</a><a href="legal-help.html">Get legal help</a></nav></div></header><main><section class="inner-hero"><div class="container"><span class="eyebrow light-eyebrow">ACT & SECTION READER</span><h1 id="act-title">Loading Act…</h1><p id="act-overview"></p><div class="inner-actions"><a class="button button-gold" id="official-act" href="https://www.indiacode.nic.in/" target="_blank" rel="noopener">Open official bare Act ↗</a><a class="inner-back" href="acts.html">← All Acts</a></div><div class="reader-meta" id="act-meta"></div><div id="mapping"></div></div></section><section class="section"><div class="container"><div class="reader-toolbar"><strong>Section display</strong><button class="reader-toggle active" id="simple-toggle" type="button">Simple Language Explanation</button><button class="reader-toggle" id="official-toggle" type="button">Official Bare Act Text</button><span class="muted" id="reader-status" aria-live="polite"></span></div><div id="source-panel" style="margin:18px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:#f7f6f1"><strong>Government structured source</strong><p id="source-description">Check whether this Act is available through NeGD Nyaykosh. Availability varies by Act.</p><button class="reader-cite" id="source-check" type="button">Check source availability</button><span id="source-status" role="status" style="margin-left:10px"></span></div><div class="reader-layout"><aside class="reader-toc"><span class="eyebrow">CONTENTS</span><h3>Jump to section</h3><div id="toc"></div></aside><div class="reader-content" id="sections"></div></div><div class="official-callout" style="margin-top:28px"><strong>Source and accuracy note</strong><p>The simple explanations are educational summaries. The official-text view links to the source; this reader does not reproduce or claim to provide a verified consolidated bare-act transcription. Check amendments, commencement notifications, rules and savings provisions at the official source before relying on a section.</p></div></div></section></main><footer class="site-footer"><div class="container footer-bottom"><span>© <span id="year"></span> Law Guide India · Independent educational project</span><a href="acts.html">Acts library ↑</a></div></footer><script src="site.js"></script><script src="indian-laws-data.js"></script><script src="law-source-api.js"></script><script>
-const params=new URLSearchParams(location.search),id=params.get("id"),act=window.INDIAN_LAWS.acts.find(a=>a.id===id),toc=document.getElementById("toc"),out=document.getElementById("sections"),simpleBtn=document.getElementById("simple-toggle"),officialBtn=document.getElementById("official-toggle");let mode="simple";
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function render(){if(!act){document.getElementById("act-title").textContent="Act not found";document.getElementById("act-overview").textContent="Choose an Act from the library.";out.innerHTML='<div class="reader-empty"><a href="acts.html">Return to the Acts Library</a></div>';return;}
-document.title=act.title+" | Law Guide India";document.getElementById("act-title").textContent=act.title;document.getElementById("act-overview").textContent=act.overview;document.getElementById("official-act").href=act.officialIndiaCodeUrl;document.getElementById("act-meta").innerHTML=[act.shortName,act.year,act.category,act.jurisdiction,act.status].map(x=>'<span>'+esc(x)+'</span>').join("");if(act.replacedBy?.length)document.getElementById("mapping").innerHTML='<div class="reader-mapping"><strong>Replaced by:</strong> '+act.replacedBy.map(esc).join(", ")+(act.mappingNote?'<p>'+esc(act.mappingNote)+'</p>':'')+'</div>';else if(act.replaces?.length)document.getElementById("mapping").innerHTML='<div class="reader-mapping"><strong>Replaces / predecessor:</strong> '+act.replaces.map(esc).join(", ")+(act.mappingNote?'<p>'+esc(act.mappingNote)+'</p>':'')+'</div>';
-toc.innerHTML=act.sections.map((s,i)=>'<a href="#section-'+i+'">'+esc(s.sectionNumber)+'. '+esc(s.title)+'</a>').join("");
-out.innerHTML=act.sections.map((s,i)=>'<article class="reader-section" id="section-'+i+'"><span class="eyebrow">SECTION / ARTICLE '+esc(s.sectionNumber)+'</span><h3>'+esc(s.title)+'</h3><div class="section-body"></div>'+(s.mapping?'<p class="reader-mapping"><strong>Legacy reference:</strong> '+esc(s.mapping)+'</p>':'')+'<p><strong>Search terms:</strong> '+esc((s.keywords||"").toString())+'</p><button class="reader-cite" data-index="'+i+'" type="button">Copy citation</button></article>').join("");
-renderMode();out.querySelectorAll("[data-index]").forEach(b=>b.addEventListener("click",async()=>{const s=act.sections[Number(b.dataset.index)],citation=act.title+", "+(act.shortName||"")+" § "+s.sectionNumber+" ("+act.year+"). Official text: "+act.officialIndiaCodeUrl;try{await navigator.clipboard.writeText(citation);b.textContent="Citation copied";}catch(e){b.textContent="Copy unavailable";}}));}
-function renderMode(){simpleBtn.classList.toggle("active",mode==="simple");officialBtn.classList.toggle("active",mode==="official");document.querySelectorAll(".reader-section").forEach((el,i)=>{const s=act.sections[i],body=el.querySelector(".section-body");if(mode==="simple"){body.innerHTML='<p>'+esc(s.simpleExplanation)+'</p>'+(s.mapping?'<p class="reader-mapping"><strong>Old-law cross-reference:</strong> '+esc(s.mapping)+'</p>':'');}else{body.innerHTML='<div class="reader-official"><p>Official statutory wording is not reproduced in this curated reader. Open the authoritative Act at the source below and navigate to section/article '+esc(s.sectionNumber)+'.</p><a href="'+esc(act.officialIndiaCodeUrl)+'" target="_blank" rel="noopener">Open official source for this Act ↗</a></div>';}});}
-simpleBtn.addEventListener("click",()=>{mode="simple";renderMode()});officialBtn.addEventListener("click",()=>{mode="official";renderMode()});render();
-</script><script>
-(function(){
- const id=new URLSearchParams(location.search).get("id");
- const act=window.INDIAN_LAWS?.acts.find(a=>a.id===id);
- const check=document.getElementById("source-check");
- if(!act||!check||!window.LawGuideSourceAPI)return;
- let source=null;
- check.addEventListener("click",async()=>{
-  const status=document.getElementById("source-status"),desc=document.getElementById("source-description");
-  status.textContent="Checking…";
-  try{source=await window.LawGuideSourceAPI.resolveAct(act);if(!source){status.textContent="Not indexed";desc.textContent="This Act is not currently in the Nyaykosh open API catalogue. Use the official Act link above.";return;}
-   status.textContent="Available";desc.textContent=(source.summary.title||act.title)+" is available through the government-hosted Nyaykosh structured API. Text is fetched only when requested. Verify the official Gazette/Act PDF before legal reliance.";
-   document.querySelectorAll(".reader-section").forEach((section,i)=>{
-    const body=section.querySelector(".section-body");if(!body||body.querySelector(".live-law-source"))return;
-    const button=document.createElement("button");button.type="button";button.className="reader-cite live-law-source";button.textContent="Load government structured text";
-    const result=document.createElement("div");result.className="reader-official";result.hidden=true;
-    button.addEventListener("click",async()=>{button.disabled=true;button.textContent="Loading…";result.hidden=false;result.textContent="Fetching section "+act.sections[i].sectionNumber+"…";
-     try{const p=await window.LawGuideSourceAPI.getProvision(source.slug,act.sections[i].sectionNumber);result.textContent=p.text||"No provision text was returned for this section. Use the official Act link.";if(p.title){const heading=document.createElement("strong");heading.textContent=p.title;result.prepend(heading);}const note=document.createElement("small");note.textContent="Source: NeGD Nyaykosh · "+source.slug+" · Provision "+act.sections[i].sectionNumber;result.append(note);}
-     catch(e){result.textContent="This provision is unavailable from the structured source. Use the official Act link above.";}
-     finally{button.disabled=false;button.textContent="Reload government structured text";}
-    });body.append(button,result);
-   });
-  }catch(e){status.textContent="Unavailable";desc.textContent="Could not reach Nyaykosh right now. The curated explanation remains separate from official statutory text.";}
- });
-})();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1f38">
+  <meta name="description" content="Read Indian Acts and sections with plain-language explanations, transition mappings, citations, and optional official-source verification.">
+  <title>Act &amp; Section Reader | Law Guide India</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/act-reader.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Law Guide India">
+  <meta property="og:title" content="Act &amp; Section Reader | Law Guide India">
+  <meta property="og:description" content="Read Indian Acts and sections with plain-language notes and official source attribution.">
+  <meta property="og:url" content="https://law-guide-india.vercel.app/act-reader.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lgi.css">
+</head>
+<body>
+  <div id="lgi-header"></div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="acts.html">Acts Library</a></li>
+        <li id="bc-act" aria-current="page">Act Reader</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="kicker" id="act-kicker">Legislation Reader</span>
+        <h1 id="act-title">Loading Act…</h1>
+        <p class="lead" id="act-overview"></p>
+        <div class="page-meta-row" id="act-meta"></div>
+        <div id="act-transition"></div>
+        <div class="btn-group no-print">
+          <a class="btn btn-primary btn-sm" id="official-act" href="https://www.indiacode.nic.in/" target="_blank" rel="noopener">Verify on Official Source ↗</a>
+          <button type="button" class="btn btn-secondary btn-sm" id="save-act-btn">Save Act to reading list</button>
+          <button type="button" class="btn btn-secondary btn-sm" onclick="window.print()">Print</button>
+          <a class="btn btn-secondary btn-sm" href="acts.html">← All Acts</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="container">
+        <div class="filter-bar no-print">
+          <input id="sec-filter" type="search" placeholder="Filter sections within this Act… (e.g., number, heading, keyword)" aria-label="Filter sections in this Act">
+          <button class="tab-btn active" id="simple-toggle" type="button" aria-pressed="true">Simple Explanation</button>
+          <button class="tab-btn" id="official-toggle" type="button" aria-pressed="false">Official Source Reference</button>
+          <button class="btn btn-secondary btn-sm" id="source-check" type="button">Check Nyaykosh API</button>
+        </div>
+        <p id="source-status" class="small muted" aria-live="polite" style="margin-bottom:14px;"></p>
+
+        <div class="layout-sidebar">
+          <aside class="sidebar">
+            <h3>Contents</h3>
+            <ul class="sidebar-list" id="toc"></ul>
+          </aside>
+          <div id="sections"></div>
+        </div>
+
+        <div class="callout" style="margin-top:24px;">
+          <strong>Source integrity &amp; accuracy note:</strong> Simple explanations on Law Guide India are educational navigation notes, not verbatim bare-act transcriptions. Where exact enacted wording has not been ingested and verified, this reader intentionally directs you to the official statutory source rather than fabricating text. Always check amendments, commencement notifications, rules, and savings clauses.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lgi-footer"></div>
+
+  <script src="indian-laws-data.js"></script>
+  <script src="law-source-api.js"></script>
+  <script src="assets/js/lgi-shell.js"></script>
+  <script>
+    (function () {
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      const id = new URLSearchParams(location.search).get("id");
+      const act = window.INDIAN_LAWS?.acts.find(a => a.id === id);
+      const tocEl = document.getElementById("toc");
+      const outEl = document.getElementById("sections");
+      const secFilter = document.getElementById("sec-filter");
+      const simpleBtn = document.getElementById("simple-toggle");
+      const officialBtn = document.getElementById("official-toggle");
+      let mode = "simple";
+      let nyaykoshSource = null;
+
+      if (!act) {
+        document.getElementById("act-title").textContent = "Act not found";
+        document.getElementById("act-overview").textContent = "The requested Act ID was not found in the local dataset.";
+        outEl.innerHTML = `<div class="panel"><a class="btn btn-primary" href="acts.html">Return to Acts Library</a></div>`;
+        return;
+      }
+
+      document.title = act.title + " | Law Guide India";
+      document.getElementById("bc-act").textContent = act.shortName || act.title;
+      document.getElementById("act-kicker").textContent = act.category + " · " + act.jurisdiction + (act.state ? " (" + act.state + ")" : "");
+      document.getElementById("act-title").textContent = act.title;
+      document.getElementById("act-overview").textContent = act.overview;
+      document.getElementById("official-act").href = act.officialIndiaCodeUrl;
+      document.getElementById("act-meta").innerHTML = [
+        `<span class="tag ${act.status === "Replaced" ? "tag-warn" : "tag-ok"}">${esc(act.status)}</span>`,
+        `<span>Year: <strong>${esc(act.year)}</strong></span>`,
+        `<span>Short name: <strong>${esc(act.shortName)}</strong></span>`,
+        `<span>Indexed provisions: <strong>${act.sections.length}</strong></span>`
+      ].join("");
+
+      const trEl = document.getElementById("act-transition");
+      if (act.replacedBy?.length) {
+        trEl.innerHTML = `<div class="callout"><strong>Replaced / Superseded by:</strong> ${esc(act.replacedBy.join(", "))}${act.mappingNote ? ` — ${esc(act.mappingNote)}` : ""}</div>`;
+      } else if (act.replaces?.length) {
+        trEl.innerHTML = `<div class="callout callout-navy"><strong>Replaces / Predecessor:</strong> ${esc(act.replaces.join(", "))}${act.mappingNote ? ` — ${esc(act.mappingNote)}` : ""}</div>`;
+      }
+
+      document.getElementById("save-act-btn").addEventListener("click", function () {
+        window.LGI?.saveReadingItem(act.title, "act-reader.html?id=" + encodeURIComponent(act.id));
+        this.textContent = "Saved";
+      });
+
+      function renderSections() {
+        const q = secFilter.value.trim().toLowerCase();
+        simpleBtn.classList.toggle("active", mode === "simple");
+        simpleBtn.setAttribute("aria-pressed", String(mode === "simple"));
+        officialBtn.classList.toggle("active", mode === "official");
+        officialBtn.setAttribute("aria-pressed", String(mode === "official"));
+
+        if (!act.sections.length) {
+          tocEl.innerHTML = `<li><span class="muted small" style="display:block;padding:6px;">Catalogue-only entry</span></li>`;
+          outEl.innerHTML = `<div class="panel"><h3>Catalogue-only record</h3><p class="muted">Section-level headings for this instrument have not yet been verified and ingested locally. Consult the official source button above for the authoritative text.</p></div>`;
+          return;
+        }
+
+        const items = act.sections.map((s, origIdx) => ({ s, origIdx }))
+          .filter(({ s }) => !q || [s.sectionNumber, s.title, s.simpleExplanation, s.keywords, s.mapping || ""].join(" ").toLowerCase().includes(q));
+
+        tocEl.innerHTML = items.map(({ s, origIdx }) => `<li><a href="#section-${origIdx}">${esc(s.sectionNumber)}. ${esc(s.title)}</a></li>`).join("");
+
+        if (!items.length) {
+          outEl.innerHTML = `<div class="panel"><p class="muted">No sections match “${esc(q)}” inside this Act.</p></div>`;
+          return;
+        }
+
+        outEl.innerHTML = items.map(({ s, origIdx }) => `
+          <article class="reader-item" id="section-${origIdx}">
+            <span class="kicker">Section / Article ${esc(s.sectionNumber)}</span>
+            <h3>${esc(s.title)}</h3>
+            ${mode === "simple"
+              ? `<p>${esc(s.simpleExplanation)}</p>${s.mapping ? `<div class="callout" style="margin:12px 0;"><strong>Legacy cross-reference:</strong> ${esc(s.mapping)}</div>` : ""}`
+              : `<div class="callout callout-navy"><p style="margin-bottom:8px;">Official statutory wording is not reproduced inside this static educational record. Verify the exact enacted text for Section/Article ${esc(s.sectionNumber)} at the official source:</p><a href="${esc(act.officialIndiaCodeUrl)}" target="_blank" rel="noopener">Open Official Source for ${esc(act.shortName)} ↗</a></div>`
+            }
+            ${s.keywords ? `<p class="small muted"><strong>Keywords:</strong> ${esc(String(s.keywords))}</p>` : ""}
+            <div class="card-actions no-print">
+              <button type="button" class="mini-btn" data-copy="${origIdx}">Copy citation</button>
+              <button type="button" class="mini-btn" data-save="${esc(act.shortName + " § " + s.sectionNumber + ": " + s.title)}" data-href="act-reader.html?id=${encodeURIComponent(act.id)}#section-${origIdx}">Save</button>
+              <button type="button" class="mini-btn" data-speak="${esc(act.shortName + ", Section " + s.sectionNumber + ", " + s.title + ". " + s.simpleExplanation)}">Listen</button>
+              ${nyaykoshSource ? `<button type="button" class="mini-btn" data-fetch="${origIdx}">Fetch Nyaykosh text</button>` : ""}
+            </div>
+            <div id="nyaykosh-box-${origIdx}" style="margin-top:10px;"></div>
+          </article>`).join("");
+
+        outEl.querySelectorAll("[data-copy]").forEach(btn => btn.addEventListener("click", async () => {
+          const s = act.sections[Number(btn.dataset.copy)];
+          const citation = `${act.title}, ${act.shortName || ""} § ${s.sectionNumber} (${act.year}). Source: ${act.officialIndiaCodeUrl}`;
+          try { await navigator.clipboard.writeText(citation); btn.textContent = "Copied!"; } catch (e) { btn.textContent = "Copy failed"; }
+        }));
+        outEl.querySelectorAll("[data-save]").forEach(btn => btn.addEventListener("click", () => {
+          window.LGI?.saveReadingItem(btn.dataset.save, btn.dataset.href);
+          btn.textContent = "Saved";
+        }));
+        outEl.querySelectorAll("[data-speak]").forEach(btn => btn.addEventListener("click", () => {
+          window.LGI?.speak(btn.dataset.speak);
+        }));
+        outEl.querySelectorAll("[data-fetch]").forEach(btn => btn.addEventListener("click", async () => {
+          const idx = Number(btn.dataset.fetch);
+          const s = act.sections[idx];
+          const box = document.getElementById("nyaykosh-box-" + idx);
+          box.innerHTML = `<p class="small muted">Fetching provision ${esc(s.sectionNumber)}…</p>`;
+          try {
+            const p = await window.LawGuideSourceAPI.getProvision(nyaykoshSource.slug, s.sectionNumber);
+            box.innerHTML = `<div class="callout callout-navy"><strong class="small">Government API response (${esc(p.sourceType)} — verify Official Gazette):</strong><p style="margin-top:6px;white-space:pre-wrap;">${esc(p.text || "Provision text not returned.")}</p></div>`;
+          } catch (err) {
+            box.innerHTML = `<p class="small muted">Could not retrieve provision text from Nyaykosh for this section.</p>`;
+          }
+        }));
+      }
+
+      simpleBtn.addEventListener("click", () => { mode = "simple"; renderSections(); });
+      officialBtn.addEventListener("click", () => { mode = "official"; renderSections(); });
+      secFilter.addEventListener("input", renderSections);
+      document.getElementById("source-check").addEventListener("click", async () => {
+        const st = document.getElementById("source-status");
+        st.textContent = "Checking NeGD Nyaykosh API availability…";
+        try {
+          nyaykoshSource = await window.LawGuideSourceAPI.resolveAct(act);
+          if (!nyaykoshSource) {
+            st.textContent = "Not currently indexed in the Nyaykosh open API catalogue. Use the official source button above.";
+          } else {
+            st.textContent = "Available in Nyaykosh open API! Use “Fetch Nyaykosh text” on any section below.";
+            renderSections();
+          }
+        } catch (e) {
+          st.textContent = "Nyaykosh API unreachable from this browser right now. Local explanations remain available.";
+        }
+      });
+
+      renderSections();
+    })();
+  </script>
+</body>
+</html>

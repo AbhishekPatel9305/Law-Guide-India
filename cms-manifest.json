@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-27T12:40:47.571Z",
+  "platform": "Law Guide India",
+  "version": "3.0.0-static",
+  "counts": {
+    "htmlPages": 18,
+    "acts": 75,
+    "sections": 1482,
+    "centralActs": 30,
+    "stateActs": 37,
+    "utActs": 8,
+    "statesAndUTsCovered": 34,
+    "constitutionArticles": 16,
+    "legalGuides": 10,
+    "landmarkCases": 9,
+    "glossaryTerms": 42,
+    "documentTemplates": 8,
+    "verifiedUpdates": 5
+  },
+  "catalogueOnlyActs": [
+    "chhattisgarh-panchayat-raj-1993",
+    "lakshadweep-panchayats-regulation-1994",
+    "ladakh-panchayati-raj-act-1989-applicability",
+    "chandigarh-punjab-panchayati-raj-act-extension-1994"
+  ],
+  "missingJurisdictions": [
+    "Meghalaya",
+    "Delhi"
+  ],
+  "pages": [
+    "404.html",
+    "about.html",
+    "act-reader.html",
+    "acts.html",
+    "case-law.html",
+    "constitution.html",
+    "contact.html",
+    "documents.html",
+    "glossary.html",
+    "guides.html",
+    "index.html",
+    "languages.html",
+    "legal-help.html",
+    "legal-navigator.html",
+    "legal-pathway.html",
+    "privacy.html",
+    "search.html",
+    "state-laws.html"
+  ]
+}

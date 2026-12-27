@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1f38">
+  <meta name="description" content="About Law Guide India — independent public legal education mission, editorial policy, source verification hierarchy and accessibility commitment.">
+  <title>About Us &amp; Editorial Policies | Law Guide India</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Law Guide India">
+  <meta property="og:title" content="About Us &amp; Editorial Policies | Law Guide India">
+  <meta property="og:description" content="Mission, editorial standards, source verification hierarchy, and accessibility statement.">
+  <meta property="og:url" content="https://law-guide-india.vercel.app/about.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lgi.css">
+</head>
+<body>
+  <div id="lgi-header"></div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container"><ol><li><a href="index.html">Home</a></li><li aria-current="page">About Us</li></ol></div>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container narrow">
+        <span class="kicker">Independent Public Legal Education</span>
+        <h1>About Law Guide India</h1>
+        <p class="lead">Law Guide India is an independent, non-governmental educational platform designed to help Indian citizens, students, and families read, understand, and verify everyday Indian law in plain language.</p>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="container layout-sidebar">
+        <aside class="sidebar">
+          <h3>On This Page</h3>
+          <ul class="sidebar-list">
+            <li><a href="#mission">Our Mission</a></li>
+            <li><a href="#editorial-policy">Editorial Policy</a></li>
+            <li><a href="#verification-policy">Source Verification Policy</a></li>
+            <li><a href="#accessibility">Accessibility Statement</a></li>
+            <li><a href="#roadmap">Architecture &amp; Open Source</a></li>
+          </ul>
+        </aside>
+        <div>
+          <article class="reader-item" id="mission">
+            <h2>Our Mission</h2>
+            <p>Legal literacy should not require decoding scattered PDFs or bouncing across ten government websites just to understand a basic right. Law Guide India brings structured legislation indexes, Constitutional provisions, plain-language procedural guides, landmark judgments, glossary definitions, and editable drafting templates into one calm, readable platform.</p>
+            <p><strong>Independent status:</strong> Law Guide India is <em>not</em> a government website, Ministry portal, law firm, or Legal Services Authority. It does not accept paid sponsorships, run client intake, or provide individual legal representation.</p>
+          </article>
+
+          <article class="reader-item" id="editorial-policy">
+            <h2>Editorial Policy</h2>
+            <ul>
+              <li><strong>Plain language without oversimplifying away truth:</strong> Explanations highlight exceptions, State variations, commencement dates, and transition rules (such as BNS/BNSS/BSA vs IPC/CrPC/Evidence Act).</li>
+              <li><strong>No fabricated law:</strong> We never invent section numbers, case citations, punishments, schemes, or helpline numbers.</li>
+              <li><strong>Clear status labelling:</strong> Catalogue-only entries (`sections: []`) and repealed/replaced Acts are explicitly marked rather than hidden or disguised as current law.</li>
+              <li><strong>No unreviewed machine-translated statutes:</strong> Automated translation is never published as authoritative statutory text.</li>
+            </ul>
+          </article>
+
+          <article class="reader-item" id="verification-policy">
+            <h2>Source Verification Policy</h2>
+            <p>We follow a strict four-tier source hierarchy documented in <code>LEGAL-DATA-QUALITY-AUDIT.md</code>:</p>
+            <ol>
+              <li><strong>Official Gazette / e-Gazette</strong> publications (amending Acts &amp; commencement notifications).</li>
+              <li><strong>India Code</strong>, <strong>Legislative Department</strong>, and official <strong>Supreme Court / High Court / Ministry</strong> publications.</li>
+              <li>Official State/UT department-hosted scanned PDFs where machine-readable text is unavailable.</li>
+              <li>Secondary databases used only for cross-checking and discovery — never labelled as official statutory text.</li>
+            </ol>
+            <p>Every guide, case summary, and Constitutional overview carries a <strong>last verified date</strong>. Readers should still verify the latest Gazette text before legal reliance.</p>
+          </article>
+
+          <article class="reader-item" id="accessibility">
+            <h2>Accessibility Statement</h2>
+            <p>We aim to meet WCAG 2.1 AA readability and navigation standards: high-contrast navy/ivory/charcoal typography, minimum 16px body text, semantic landmarks, skip-to-content link, keyboard-accessible menus, visible focus outlines, screen-reader labels, and browser read-aloud controls on key educational cards.</p>
+          </article>
+
+          <article class="reader-item" id="roadmap">
+            <h2>Open Repository &amp; Architecture</h2>
+            <p>The platform currently runs as a zero-build static web application for maximum reliability, privacy, and zero-cost public access on Vercel and GitHub Pages. Full engineering documentation, including a normalized PostgreSQL schema (<code>docs/DATABASE_SCHEMA.sql</code>) and CMS specification (<code>docs/CMS_ARCHITECTURE.md</code>), is maintained in the repository for future editorial scaling.</p>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/AbhishekPatel9305/Law-Guide-India" target="_blank" rel="noopener">View Repository on GitHub ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lgi-footer"></div>
+  <script src="assets/js/lgi-shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1f38">
+  <meta name="description" content="Complete step-by-step Indian legal guides covering FIRs, cyber fraud, consumer complaints, RTI, tenant rights, employee wages, domestic violence, property disputes and BNS/IPC transition.">
+  <title>Legal Guides &amp; Procedures | Law Guide India</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/guides.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Law Guide India">
+  <meta property="og:title" content="Legal Guides &amp; Procedures | Law Guide India">
+  <meta property="og:description" content="Step-by-step plain-language legal guides written for Indian citizens.">
+  <meta property="og:url" content="https://law-guide-india.vercel.app/guides.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lgi.css">
+</head>
+<body>
+  <div id="lgi-header"></div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container">
+      <ol id="bc-list">
+        <li><a href="index.html">Home</a></li>
+        <li aria-current="page">Legal Guides &amp; Procedures</li>
+      </ol>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <div id="guides-root"></div>
+  </main>
+
+  <div id="lgi-footer"></div>
+
+  <script src="assets/js/data/guides-data.js"></script>
+  <script src="assets/js/lgi-shell.js"></script>
+  <script>
+    (function () {
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      const guides = window.LGI_GUIDES || [];
+      const slug = new URLSearchParams(location.search).get("slug");
+      const root = document.getElementById("guides-root");
+      const bc = document.getElementById("bc-list");
+
+      if (slug) {
+        const g = guides.find(x => x.slug === slug);
+        if (!g) {
+          root.innerHTML = `<section class="section"><div class="container"><div class="panel"><h1>Guide not found</h1><p class="muted">Choose a guide from the library.</p><a class="btn btn-primary" href="guides.html">All Legal Guides</a></div></div></section>`;
+          return;
+        }
+        document.title = g.title + " | Law Guide India";
+        bc.innerHTML = `<li><a href="index.html">Home</a></li><li><a href="guides.html">Legal Guides</a></li><li aria-current="page">${esc(g.title)}</li>`;
+
+        const others = guides.filter(x => x.slug !== g.slug);
+        root.innerHTML = `
+          <section class="page-header">
+            <div class="container">
+              <span class="kicker">${esc(g.category)}</span>
+              <h1>${esc(g.title)}</h1>
+              <p class="lead">${esc(g.summary)}</p>
+              <div class="page-meta-row">
+                <span>${esc(g.readTime)}</span>
+                <span>Last verified: ${esc(g.lastVerified)}</span>
+                <span>Educational guide (not legal advice)</span>
+              </div>
+              <div class="btn-group no-print">
+                <button type="button" class="btn btn-secondary btn-sm" id="save-guide">Save guide</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="listen-guide">Listen to summary</button>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="window.print()">Print guide</button>
+                <a class="btn btn-secondary btn-sm" href="guides.html">← All Guides</a>
+              </div>
+            </div>
+          </section>
+          <section class="section section-ivory">
+            <div class="container layout-sidebar">
+              <aside class="sidebar">
+                <h3>In this guide</h3>
+                <ul class="sidebar-list">
+                  <li><a href="#g-bg">1. Background</a></li>
+                  <li><a href="#g-laws">2. Applicable Laws</a></li>
+                  <li><a href="#g-rights">3. Your Rights</a></li>
+                  <li><a href="#g-steps">4. Step-by-Step Procedure</a></li>
+                  <li><a href="#g-docs">5. Documents Required</a></li>
+                  <li><a href="#g-precautions">6. Key Precautions</a></li>
+                  <li><a href="#g-auth">7. Relevant Authorities</a></li>
+                  <li><a href="#g-remedies">8. Available Remedies</a></li>
+                  <li><a href="#g-mistakes">9. Common Mistakes</a></li>
+                  <li><a href="#g-faqs">10. FAQs</a></li>
+                  <li><a href="#g-sources">11. Sources</a></li>
+                </ul>
+                <h3 style="margin-top:20px;">Other Guides</h3>
+                <ul class="sidebar-list">
+                  ${others.slice(0, 6).map(o => `<li><a href="guides.html?slug=${encodeURIComponent(o.slug)}">${esc(o.title)}</a></li>`).join("")}
+                </ul>
+              </aside>
+              <div>
+                <article class="reader-item" id="g-bg"><h3>1. Legal Background</h3><p>${esc(g.background)}</p></article>
+                <article class="reader-item" id="g-laws"><h3>2. Applicable Legislation</h3><ul>${g.laws.map(l => `<li><a href="act-reader.html?id=${encodeURIComponent(l.id)}"><strong>${esc(l.label)}</strong> →</a></li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-rights"><h3>3. Rights Involved</h3><ul>${g.rights.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-steps"><h3>4. Step-by-Step General Procedure</h3><ol>${g.steps.map(x => `<li>${esc(x)}</li>`).join("")}</ol></article>
+                <article class="reader-item" id="g-docs"><h3>5. Documents Checklist</h3><ul>${g.documents.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-precautions"><h3>6. Important Precautions</h3><ul>${g.precautions.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-auth"><h3>7. Relevant Authorities</h3><ul>${g.authorities.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-remedies"><h3>8. Possible Remedies</h3><ul>${g.remedies.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-mistakes"><h3>9. Common Mistakes to Avoid</h3><ul>${g.mistakes.map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>
+                <article class="reader-item" id="g-faqs"><h3>10. Frequently Asked Questions</h3>${g.faqs.map(f => `<details class="faq-item"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</article>
+                <article class="reader-item" id="g-sources"><h3>11. Source Attribution</h3><ul>${g.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a></li>`).join("")}</ul><p class="small muted">Law Guide India explains procedures directly on this platform. Official links are optional references for verification or filing.</p></article>
+              </div>
+            </div>
+          </section>`;
+
+        document.getElementById("save-guide").addEventListener("click", function () {
+          window.LGI?.saveReadingItem(g.title, "guides.html?slug=" + encodeURIComponent(g.slug));
+          this.textContent = "Saved";
+        });
+        document.getElementById("listen-guide").addEventListener("click", () => {
+          window.LGI?.speak(g.title + ". " + g.summary + " " + g.background);
+        });
+        return;
+      }
+
+      // Directory view
+      const cats = [...new Set(guides.map(g => g.category))];
+      root.innerHTML = `
+        <section class="page-header">
+          <div class="container">
+            <span class="kicker">Citizen Knowledge Base</span>
+            <h1>Legal Guides &amp; Practical Procedures</h1>
+            <p class="lead">Original, plain-language guides explaining real-life legal situations directly on Law Guide India — including applicable laws, your rights, step-by-step procedures, document checklists, authorities, and FAQs.</p>
+          </div>
+        </section>
+        <section class="section section-ivory">
+          <div class="container">
+            <div class="filter-bar">
+              <input id="g-search" type="search" placeholder="Search guides… e.g. FIR, fraud, rent, RTI, notice" aria-label="Search guides">
+              <select id="g-cat" aria-label="Filter by category">
+                <option value="">All categories</option>
+                ${cats.map(c => `<option>${esc(c)}</option>`).join("")}
+              </select>
+            </div>
+            <div class="ruled-grid ruled-grid-2" id="g-grid"></div>
+          </div>
+        </section>`;
+
+      const qEl = document.getElementById("g-search");
+      const cEl = document.getElementById("g-cat");
+      const grid = document.getElementById("g-grid");
+      function renderList() {
+        const q = qEl.value.trim().toLowerCase();
+        const cat = cEl.value;
+        const shown = guides.filter(g => (!cat || g.category === cat) && (!q || [g.title, g.category, g.summary, g.background].join(" ").toLowerCase().includes(q)));
+        grid.innerHTML = shown.map(g => `
+          <article class="ruled-cell">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="tag tag-bronze">${esc(g.category)}</span>
+              <span class="small muted">${esc(g.readTime)}</span>
+            </div>
+            <h3><a href="guides.html?slug=${encodeURIComponent(g.slug)}">${esc(g.title)}</a></h3>
+            <p>${esc(g.summary)}</p>
+            <p class="small muted">Verified: ${esc(g.lastVerified)} · ${g.laws.length} linked Acts · ${g.steps.length} procedural steps</p>
+            <a class="cell-link" href="guides.html?slug=${encodeURIComponent(g.slug)}">Read full guide →</a>
+          </article>`).join("") || `<div class="ruled-cell"><p class="muted">No matching guides found.</p></div>`;
+      }
+      qEl.addEventListener("input", renderList);
+      cEl.addEventListener("change", renderList);
+      renderList();
+    })();
+  </script>
+</body>
+</html>

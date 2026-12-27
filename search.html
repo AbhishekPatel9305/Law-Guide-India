@@ -1,7 +1,196 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Search Indian legal topics and official legislation resources."><title>Smart Legal Search | Law Guide India</title><link rel="canonical" href="https://law-guide-india.vercel.app/search.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Law Guide India"><meta property="og:title" content="Smart Legal Search | Law Guide India"><meta property="og:description" content="Search Indian legal topics and official legislation resources."><meta property="og:url" content="https://law-guide-india.vercel.app/search.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Smart Legal Search | Law Guide India"><meta name="twitter:description" content="Search Indian legal topics and official legislation resources."><link rel="stylesheet" href="platform.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="theme.css"></head><body class="platform-page"><header class="platform-nav"><div class="nav-inner"><a class="platform-brand" href="index.html">LAW GUIDE <em>INDIA</em></a><nav aria-label="Main navigation" class="platform-links"><a href="index.html#explore">Topics</a><a href="acts.html">Acts</a><a href="state-laws.html">State laws</a><a href="legal-pathway.html">Legal pathway</a><a href="documents.html">Documents</a><a href="languages.html">Languages</a><a href="legal-help.html">Get legal help</a></nav></div></header><main class="platform-main"><div class="platform-kicker">Search the legal landscape</div><h1 class="platform-title">Find laws, topics<br>and official sources.</h1><p class="platform-lead">Search this curated starter index by Act name, abbreviation, section topic or everyday phrase. Results link out to official repositories; this is not a complete searchable copy of Indian legislation.</p><section class="platform-panel" style="margin:25px 0"><input class="platform-search" id="q" type="search" placeholder="Try BNS, RTI, consumer, cybercrime, Constitution…" aria-label="Search legal topics"><div class="platform-chips"><button class="platform-chip" data-q="BNS">BNS</button><button class="platform-chip" data-q="consumer">Consumer rights</button><button class="platform-chip" data-q="cyber">Cyber law</button><button class="platform-chip" data-q="RTI">RTI</button><button class="platform-chip" data-q="women">Women’s safety</button><button class="platform-chip" data-q="BNS 318">BNS 318</button><button class="platform-chip" data-q="Section 138">Section 138</button><button class="platform-chip" data-q="FIR">FIR</button><button class="platform-chip" data-q="defective product">Defective product</button><button class="platform-chip" data-q="challan">Challan</button></div><p class="platform-muted" id="count" aria-live="polite"></p><section class="platform-panel" style="margin:20px 0"><strong>Government structured law catalogue</strong><p class="platform-muted">Search the separate open NeGD Nyaykosh catalogue. Its coverage is limited and does not replace the complete India Code repository.</p><button id="government-search" class="platform-chip" type="button">Search government catalogue</button><div id="government-search-results" style="margin-top:14px"></div></section><p class="platform-muted">Need a law outside this starter index? <a href="https://www.indiacode.gov.in/" target="_blank" rel="noopener">Search the official India Code portal ↗</a></p></section><div class="platform-list" id="results"></div><div class="platform-note">Search coverage is intentionally limited to this curated starter index. Always verify the current consolidated Act, amendments, rules, commencement notifications and relevant State Gazette on official portals.</div></main><footer class="platform-footer">Primary statutory source: <a href="https://www.indiacode.gov.in/">India Code</a> · <a href="https://legislative.gov.in/">Legislative Department</a></footer><script src="indian-laws-data.js"></script><script src="law-source-api.js"></script><script src="government-law-search.js"></script><script>
-const q=document.getElementById("q"),out=document.getElementById("results"),count=document.getElementById("count"),data=window.INDIAN_LAWS;
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function render(){const term=q.value.trim().toLocaleLowerCase();const matches=[];for(const a of data.acts){const hay=[a.title,a.shortName,a.year,a.category,a.overview,(a.replaces||[]).join(" ")].join(" ").toLocaleLowerCase();if(!term||hay.includes(term))matches.push({kind:"Act",act:a});for(const s of a.sections){const sh=[s.sectionNumber,s.title,s.simpleExplanation,s.keywords].join(" ").toLocaleLowerCase();const compact=term.replace(/\s+/g,"");const code=compact.match(/^(bns|bnss|bsa)(\d+[a-z]?)$/i);const codeHit=code&&a.shortName.toLocaleLowerCase()===code[1].toLocaleLowerCase()&&s.sectionNumber.toLocaleLowerCase()===code[2].toLocaleLowerCase();const sectionHit=/^section\s+\d+[a-z]?$/i.test(term)&&s.sectionNumber.toLocaleLowerCase()===term.replace(/^section\s+/i,"").toLocaleLowerCase();if(term&&(sh.includes(term)||codeHit||sectionHit))matches.push({kind:"Section",act:a,section:s});}}
-count.textContent=matches.length+" matching Acts / sections in the curated library";out.innerHTML=matches.slice(0,100).map(x=>x.kind==="Act"?'<article><span class="platform-label">'+esc(x.act.category)+' · '+esc(x.act.jurisdiction)+'</span><h3>'+esc(x.act.title)+'</h3><p>'+esc(x.act.overview)+'</p><p><a href="act-reader.html?id='+encodeURIComponent(x.act.id)+'">Open Act Reader ↗</a></p></article>':'<article><span class="platform-label">SECTION MATCH · '+esc(x.act.shortName)+'</span><h3>'+esc(x.act.title)+' — Section / Article '+esc(x.section.sectionNumber)+': '+esc(x.section.title)+'</h3><p>'+esc(x.section.simpleExplanation)+'</p><p><a href="act-reader.html?id='+encodeURIComponent(x.act.id)+'#section-'+x.act.sections.indexOf(x.section)+'">Read this section ↗</a></p></article>').join("")||'<article><h3>No exact match in the curated index</h3><p>Try an Act abbreviation, section number or broader topic, or open <a href="https://www.indiacode.nic.in/" target="_blank" rel="noopener">India Code ↗</a>.</p></article>';}
-q.addEventListener("input",render);document.querySelectorAll("[data-q]").forEach(b=>b.addEventListener("click",()=>{q.value=b.dataset.q;render()}));const p=new URLSearchParams(location.search);if(p.has("q"))q.value=p.get("q");render();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f1f38">
+  <meta name="description" content="Search Indian Acts, sections, Constitutional articles, plain-language legal guides, landmark Supreme Court judgments, glossary terms and document templates.">
+  <title>Unified Legal Search | Law Guide India</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/search.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Law Guide India">
+  <meta property="og:title" content="Unified Legal Search | Law Guide India">
+  <meta property="og:description" content="Search across Acts, sections, guides, Constitution, case law, glossary and templates.">
+  <meta property="og:url" content="https://law-guide-india.vercel.app/search.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/lgi.css">
+</head>
+<body>
+  <div id="lgi-header"></div>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <div class="container"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Unified Legal Search</li></ol></div>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="kicker">Cross-Platform Search Engine</span>
+        <h1>Search Indian Law &amp; Guides</h1>
+        <p class="lead">Search Acts, section numbers (e.g. <code>BNS 318</code>, <code>Section 138</code>, <code>Article 21</code>), everyday legal situations, practical guides, landmark judgments, glossary terms, and document templates — all inside your browser.</p>
+        <form class="search-form" id="search-form" role="search" style="margin-top:20px;">
+          <label class="sr-only" for="q">Search query</label>
+          <input id="q" type="search" autocomplete="off" placeholder="Try: landlord evict, UPI fraud, BNS 318, Article 21, FIR, consumer refund…">
+          <button type="submit">Search</button>
+        </form>
+        <div class="popular-queries">
+          <strong>Examples:</strong>
+          <a href="?q=BNS+318">BNS 318</a>
+          <a href="?q=Article+21">Article 21</a>
+          <a href="?q=FIR">FIR</a>
+          <a href="?q=UPI+fraud">UPI fraud</a>
+          <a href="?q=landlord+evict">Landlord eviction</a>
+          <a href="?q=Section+138">Section 138</a>
+          <a href="?q=Puttaswamy">Puttaswamy</a>
+          <a href="?q=RTI">RTI</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-ivory">
+      <div class="container">
+        <div class="tabs" id="type-tabs" role="tablist" aria-label="Filter results by type"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+          <p class="muted small" id="count" aria-live="polite" style="margin:0;"></p>
+          <div id="recent-wrap" class="small muted"></div>
+        </div>
+        <div id="results" class="entry-list"></div>
+
+        <div class="callout callout-navy" style="margin-top:32px;">
+          <strong>Optional external government catalogue lookup (NeGD Nyaykosh)</strong>
+          <p class="small" style="margin:6px 0 10px;">Search the Government of India’s read-only Nyaykosh open API separately. Availability depends on upstream service uptime.</p>
+          <button id="government-search" class="btn btn-secondary btn-sm" type="button">Search government catalogue</button>
+          <div id="government-search-results" style="margin-top:12px;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lgi-footer"></div>
+
+  <script src="indian-laws-data.js"></script>
+  <script src="assets/js/data/constitution-data.js"></script>
+  <script src="assets/js/data/guides-data.js"></script>
+  <script src="assets/js/data/case-law-data.js"></script>
+  <script src="assets/js/data/glossary-data.js"></script>
+  <script src="assets/js/data/documents-data.js"></script>
+  <script src="assets/js/lgi-search.js"></script>
+  <script src="law-source-api.js"></script>
+  <script src="government-law-search.js"></script>
+  <script src="assets/js/lgi-shell.js"></script>
+  <script>
+    (function () {
+      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      const RECENT_KEY = "lgi-recent-searches";
+      const qInput = document.getElementById("q");
+      const tabsEl = document.getElementById("type-tabs");
+      const countEl = document.getElementById("count");
+      const resultsEl = document.getElementById("results");
+      const recentWrap = document.getElementById("recent-wrap");
+
+      const TYPES = ["All", "Guide", "Constitution", "Act", "Section", "Case Law", "Glossary", "Template"];
+      let activeType = "All";
+
+      function saveRecent(term) {
+        if (!term || term.length < 2) return;
+        try {
+          const prev = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]").filter(x => x.toLowerCase() !== term.toLowerCase());
+          prev.unshift(term);
+          localStorage.setItem(RECENT_KEY, JSON.stringify(prev.slice(0, 5)));
+        } catch (e) {}
+      }
+
+      function renderRecent() {
+        try {
+          const items = JSON.parse(localStorage.getItem(RECENT_KEY) || "[]");
+          if (!items.length) { recentWrap.innerHTML = ""; return; }
+          recentWrap.innerHTML = "Recent (this browser): " + items.map(t => `<a href="?q=${encodeURIComponent(t)}" style="margin-left:8px;">${esc(t)}</a>`).join("");
+        } catch (e) {}
+      }
+
+      function renderTabs(allHits) {
+        tabsEl.innerHTML = TYPES.map(type => {
+          const cnt = type === "All" ? allHits.length : allHits.filter(h => h.type === type).length;
+          return `<button type="button" class="tab-btn${activeType === type ? " active" : ""}" aria-pressed="${activeType === type}" data-type="${type}">${type} (${cnt})</button>`;
+        }).join("");
+        tabsEl.querySelectorAll("button").forEach(btn => {
+          btn.addEventListener("click", () => {
+            activeType = btn.dataset.type;
+            render();
+          });
+        });
+      }
+
+      function render() {
+        const term = qInput.value.trim();
+        if (!term) {
+          const defaults = [
+            ...(window.LGI_GUIDES || []).slice(0, 5).map(g => ({ type: "Guide", title: g.title, meta: g.category, snippet: g.summary, href: "guides.html?slug=" + encodeURIComponent(g.slug) })),
+            ...(window.INDIAN_LAWS?.acts || []).slice(0, 6).map(a => ({ type: "Act", title: a.title, meta: a.jurisdiction + " · " + a.year, snippet: a.overview, href: "act-reader.html?id=" + encodeURIComponent(a.id) }))
+          ];
+          renderTabs(defaults);
+          countEl.textContent = "Enter a keyword, section number, or legal question to search the entire library. Showing starter highlights below.";
+          resultsEl.innerHTML = defaults.map(r => `
+            <article class="entry-row entry-row-2">
+              <div class="entry-body">
+                <span class="tag tag-bronze" style="margin-bottom:5px;">${esc(r.type)}</span>
+                <h3><a href="${esc(r.href)}">${esc(r.title)}</a></h3>
+                <p>${esc(r.snippet)}</p>
+                <div class="entry-meta">${esc(r.meta)}</div>
+              </div>
+              <div><a class="btn btn-secondary btn-sm" href="${esc(r.href)}">Open →</a></div>
+            </article>`).join("");
+          renderRecent();
+          return;
+        }
+
+        const allHits = window.LGI_SEARCH.searchAll(term);
+        renderTabs(allHits);
+        const shown = activeType === "All" ? allHits : allHits.filter(h => h.type === activeType);
+        countEl.textContent = `${shown.length} result${shown.length === 1 ? "" : "s"} for “${term}”` + (activeType !== "All" ? ` in ${activeType}` : "");
+
+        if (!shown.length) {
+          resultsEl.innerHTML = `<div class="panel" style="margin-top:14px;">
+            <h3>No exact match in the local verified library</h3>
+            <p class="muted">Try shorter keywords (e.g., <code>FIR</code>, <code>bail</code>, <code>rent</code>, <code>RTI</code>, <code>BNS 318</code>), switch the filter tab to <strong>All</strong>, or browse <a href="acts.html">Acts &amp; Sections</a> / <a href="legal-pathway.html">Legal Pathway Finder</a>.</p>
+          </div>`;
+        } else {
+          resultsEl.innerHTML = shown.slice(0, 80).map(r => `
+            <article class="entry-row entry-row-2">
+              <div class="entry-body">
+                <span class="tag tag-bronze" style="margin-bottom:5px;">${esc(r.type)}</span>
+                <h3><a href="${esc(r.href)}">${esc(r.title)}</a></h3>
+                <p>${esc(r.snippet)}</p>
+                <div class="entry-meta">${esc(r.meta)}</div>
+              </div>
+              <div><a class="btn btn-secondary btn-sm" href="${esc(r.href)}">Read →</a></div>
+            </article>`).join("");
+        }
+        renderRecent();
+      }
+
+      document.getElementById("search-form").addEventListener("submit", e => {
+        e.preventDefault();
+        const t = qInput.value.trim();
+        if (t) {
+          saveRecent(t);
+          history.replaceState(null, "", "?q=" + encodeURIComponent(t));
+        }
+        activeType = "All";
+        render();
+      });
+      qInput.addEventListener("input", () => {
+        activeType = "All";
+        render();
+      });
+
+      const qp = new URLSearchParams(location.search).get("q");
+      if (qp) { qInput.value = qp; saveRecent(qp); }
+      render();
+    })();
+  </script>
+</body>
+</html>
