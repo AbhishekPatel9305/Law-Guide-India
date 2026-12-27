@@ -69,7 +69,7 @@ The Acts and glossary pages are curated starter material, not an exhaustive data
 
 The site lists the 22 languages in the Eighth Schedule and provides a browser translation convenience layer where supported. On 13 August 2026, the Government of India announced the revamped India Code portal with AI-assisted multilingual access across the 22 scheduled languages. Users should use the official portal for legislative search and verify the authoritative text; machine-translated summaries are not legal authority.
 
-- `legal-navigator.html`: interactive topic selector that routes visitors to official information and support channels without offering legal advice.
+- `legal-navigator.html`: legacy URL that redirects to the consolidated Problem Finder and legal pathway.
 - `case-law.html`: directory of official Supreme Court, High Court, eCourts and legislation research sources.
 
 
@@ -83,7 +83,7 @@ The site lists the 22 languages in the Eighth Schedule and provides a browser tr
 - `search.html`: client-side search over a curated starter index of Acts and official services; it is not exhaustive.
 - `documents.html`: local draft generator for RTI requests, consumer grievances and general police complaints. Drafts are editable starting points, not prescribed forms or automatic filings.
 - `languages.html`: selector listing all 22 Eighth Schedule languages, with browser translation where supported. Machine translation is not authoritative.
-- `acts.html`, `state-laws.html`, `case-law.html`, `legal-help.html`, `legal-navigator.html` and `glossary.html` provide additional introductory guides and official-resource directories.
+- `acts.html`, `state-laws.html`, `case-law.html`, `legal-help.html` and `glossary.html` provide additional introductory guides and official-resource directories.
 
 ## Official research sources used by the Legal Pathway Finder
 

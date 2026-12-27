@@ -81,7 +81,7 @@
   }
 
   const NAV_LINKS = [
-    { href: "guides.html", labelKey: "navProblems", pages: ["guides.html", "legal-pathway.html", "legal-navigator.html"] },
+    { href: "legal-pathway.html", labelKey: "navProblems", pages: ["guides.html", "legal-pathway.html"] },
     { href: "acts.html", labelKey: "navActs", pages: ["acts.html", "act-reader.html", "constitution.html"] },
     { href: "state-laws.html", labelKey: "navStates", pages: ["state-laws.html"] },
     { href: "documents.html", labelKey: "navDocuments", pages: ["documents.html"] },
@@ -204,10 +204,9 @@
               <h4>Citizen Tools</h4>
               <ul>
                 <li><a href="search.html">Unified Legal Search</a></li>
-                <li><a href="legal-pathway.html">Legal Pathway Finder</a></li>
+                <li><a href="legal-pathway.html">Problem Finder &amp; Legal Guides</a></li>
                 <li><a href="documents.html">Documents &amp; Templates</a></li>
                 <li><a href="legal-help.html">Legal Aid &amp; Institutions</a></li>
-                <li><a href="legal-navigator.html">Issue Navigator</a></li>
                 <li><a href="languages.html">Languages (EN / HI / 22)</a></li>
               </ul>
             </div>
