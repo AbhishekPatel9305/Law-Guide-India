@@ -51,3 +51,4 @@ body .section-heading h2{margin-bottom:8px}
 body .section-heading p{font-size:16px}
 body{--paper:#fff}
 body.platform-page{background:#fff}
+body .site-nav a[aria-current="page"],body .platform-links a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
