@@ -3,106 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#0f1f38">
-  <meta name="description" content="Select a broad legal issue to jump straight to the matching Law Guide India guide, relevant Act, starter template, and optional official service.">
-  <title>Legal Issue Navigator | Law Guide India</title>
-  <link rel="canonical" href="https://law-guide-india.vercel.app/legal-navigator.html">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Law Guide India">
-  <meta property="og:title" content="Legal Issue Navigator | Law Guide India">
-  <meta property="og:description" content="Route your legal question directly to internal guides, Acts, templates, and official starting points.">
-  <meta property="og:url" content="https://law-guide-india.vercel.app/legal-navigator.html">
-  <meta name="twitter:card" content="summary">
+  <meta http-equiv="refresh" content="0;url=legal-pathway.html">
+  <meta name="description" content="The issue navigator has moved to the consolidated Problem Finder and legal pathway.">
+  <title>Problem Finder | Law Guide India</title>
+  <link rel="canonical" href="https://law-guide-india.vercel.app/legal-pathway.html">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/lgi.css">
 </head>
 <body>
   <div id="lgi-header"></div>
   <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <div class="container"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Issue Navigator</li></ol></div>
+    <div class="container"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Problem Finder</li></ol></div>
   </nav>
-
-  <main id="main-content">
-    <section class="page-header">
-      <div class="container">
-        <span class="kicker">Quick Routing</span>
-        <h1>Not Sure Where to Start?</h1>
-        <p class="lead">Choose the broad topic closest to your situation to read the right internal guide, applicable Act, editable starter draft, and official authority link. For free-text keyword matching in English, Hindi, or Hinglish, open the <a href="legal-pathway.html">Legal Pathway Finder</a>.</p>
-      </div>
-    </section>
-
-    <section class="section section-ivory">
-      <div class="container two-col">
-        <div class="panel">
-          <div class="form-field">
-            <label for="issue-type">Choose a legal topic</label>
-            <select id="issue-type">
-              <option value="">Select a topic…</option>
-              <option value="cyber">Online or UPI financial fraud</option>
-              <option value="consumer">Defective product, service or refund issue</option>
-              <option value="police">Police complaint, FIR or criminal procedure</option>
-              <option value="family">Domestic violence or personal safety</option>
-              <option value="work">Unpaid wages, exit dues or workplace issue</option>
-              <option value="property">Land, housing, rent or property dispute</option>
-              <option value="notice">Received a legal notice</option>
-              <option value="public">RTI / information from a government office</option>
-              <option value="legal-aid">Free legal aid or court guidance</option>
-            </select>
-          </div>
-          <div id="nav-result" style="margin-top:20px;" aria-live="polite">
-            <p class="muted">Select a topic above to view your structured Law Guide India starting points.</p>
-          </div>
-        </div>
-
-        <aside class="panel">
-          <h3>Before You Act</h3>
-          <ul>
-            <li>Write a short dated timeline of facts.</li>
-            <li>Preserve bills, contracts, notices, screenshots, and reference IDs.</li>
-            <li>Keep original documents safely; share copies only when required.</li>
-            <li>Check whether State-specific laws or limitation deadlines apply.</li>
-          </ul>
-          <div class="emergency-bar" style="margin-top:18px;">
-            <div><strong>Urgent danger?</strong> Call emergency response immediately.</div>
-            <a class="emergency-num" href="tel:112">112</a>
-          </div>
-        </aside>
-      </div>
-    </section>
+  <main id="main-content" class="section">
+    <div class="container narrow">
+      <h1>Issue Navigator moved</h1>
+      <p>The topic selector is now part of the consolidated Problem Finder, which also matches descriptions and offers practical steps and official resources.</p>
+      <p><a class="btn btn-primary" href="legal-pathway.html">Open the Problem Finder</a></p>
+    </div>
   </main>
-
   <div id="lgi-footer"></div>
   <script src="assets/js/lgi-shell.js"></script>
-  <script>
-    (function () {
-      const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-      const MAP = {
-        cyber: { title: "Online & UPI Fraud", desc: "Act immediately during the golden hour: call 1930, alert your bank, and preserve UTRs and screenshots.", internal: [["Read Cyber Fraud Guide", "guides.html?slug=online-cyber-fraud-steps"], ["IT Act, 2000", "act-reader.html?id=it-2000"], ["Draft Incident Summary", "documents.html?id=cyber"]], external: [["National Cyber Crime Portal", "https://cybercrime.gov.in/"], ["RBI Ombudsman (CMS)", "https://cms.rbi.org.in/"]] },
-        consumer: { title: "Consumer Disputes & Refunds", desc: "Start with a written grievance to the seller, then NCH (1915) or the appropriate Consumer Commission.", internal: [["Read Consumer Guide", "guides.html?slug=how-to-file-consumer-complaint"], ["Consumer Protection Act, 2019", "act-reader.html?id=consumer-2019"], ["Draft Consumer Notice", "documents.html?id=consumer"]], external: [["National Consumer Helpline", "https://consumerhelpline.gov.in/"], ["e-Jagriti Portal", "https://e-jagriti.gov.in/"]] },
-        police: { title: "FIR & Police Complaints", desc: "Understand cognizable vs non-cognizable reports, Zero FIR, free FIR copy rights, and escalation steps.", internal: [["Read How to File an FIR", "guides.html?slug=how-to-file-fir"], ["BNSS, 2023", "act-reader.html?id=bnss-2023"], ["BNS vs IPC Transition Guide", "guides.html?slug=bns-ipc-transition"], ["Draft Police Complaint", "documents.html?id=police"]], external: [["India Code", "https://www.indiacode.nic.in/"]] },
-        family: { title: "Domestic Violence & Personal Safety", desc: "Prioritise immediate safety (call 112). Free legal aid is generally available to women through DLSA/NALSA.", internal: [["Read Protection Guide", "guides.html?slug=domestic-violence-protection"], ["Domestic Violence Act, 2005", "act-reader.html?id=dv-2005"], ["Legal Aid Directory", "legal-help.html#nalsa"]], external: [["NALSA Legal Aid", "https://nalsa.gov.in/legal-aid/"], ["WCD Ministry", "https://wcd.gov.in/"]] },
-        work: { title: "Employment & Unpaid Dues", desc: "Keep offer letters, payslips, and written exit mails. Check State Shops & Establishments rules alongside Central law.", internal: [["Read Employee Rights Guide", "guides.html?slug=employee-wage-rights"], ["Code on Wages, 2019", "act-reader.html?id=wages-2019"], ["Draft Salary Request", "documents.html?id=employment"]], external: [["SAMADHAN Portal", "https://samadhan.labour.gov.in/"], ["Ministry of Labour", "https://labour.gov.in/"]] },
-        property: { title: "Property, Rent & Land", desc: "Check State-specific tenancy or revenue laws and distinguish title deeds from mutation entries.", internal: [["Read Tenant & Landlord Guide", "guides.html?slug=tenant-and-landlord-rights"], ["Read Property Dispute Basics", "guides.html?slug=property-dispute-basics"], ["Browse State & UT Laws", "state-laws.html"], ["Rental Checklist", "documents.html?id=rental-checklist"]], external: [["India Code", "https://www.indiacode.nic.in/"]] },
-        notice: { title: "Responding to a Legal Notice", desc: "Stay calm, preserve the delivery date proof, and check statutory deadlines before replying.", internal: [["Read Legal Notice Guide", "guides.html?slug=understanding-legal-notice"], ["Open Interactive Checklist", "documents.html?id=legal-notice-checklist"], ["NI Act, 1881", "act-reader.html?id=ni-1881"]], external: [["NALSA Legal Aid", "https://nalsa.gov.in/legal-aid/"]] },
-        public: { title: "RTI & Government Records", desc: "Ask for specific recorded documents from the correct Central or State Public Information Officer.", internal: [["Read RTI Guide", "guides.html?slug=how-to-file-rti"], ["RTI Act, 2005", "act-reader.html?id=rti-2005"], ["Draft RTI Application", "documents.html?id=rti"]], external: [["Central RTI Online", "https://rtionline.gov.in/"]] },
-        "legal-aid": { title: "Free Legal Aid & Courts", desc: "Learn how NALSA/SLSA/DLSA, Lok Adalats, District Courts, High Courts, and eCourts operate.", internal: [["Read Institutional Directory", "legal-help.html"], ["Landmark Case Law", "case-law.html"], ["Legal Glossary", "glossary.html"]], external: [["NALSA (15100)", "https://nalsa.gov.in/legal-aid/"], ["eCourts", "https://ecourts.gov.in/"]] }
-      };
-
-      document.getElementById("issue-type").addEventListener("change", function () {
-        const d = MAP[this.value];
-        const box = document.getElementById("nav-result");
-        if (!d) { box.innerHTML = `<p class="muted">Select a topic above to view your structured Law Guide India starting points.</p>`; return; }
-        box.innerHTML = `
-          <span class="kicker">Recommended Internal Path</span>
-          <h3>${esc(d.title)}</h3>
-          <p class="small">${esc(d.desc)}</p>
-          <div class="btn-group">${d.internal.map(([lbl, href]) => `<a class="btn btn-primary btn-sm" href="${esc(href)}">${esc(lbl)} →</a>`).join("")}</div>
-          <p class="small muted" style="margin-top:16px;"><strong>Optional official services:</strong> ${d.external.map(([lbl, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(lbl)} ↗</a>`).join(" · ")}</p>`;
-      });
-    })();
-  </script>
 </body>
 </html>

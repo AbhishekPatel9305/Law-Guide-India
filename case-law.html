@@ -14,9 +14,6 @@
   <meta property="og:url" content="https://law-guide-india.vercel.app/case-law.html">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/lgi.css">
 </head>
 <body>
@@ -55,6 +52,7 @@
 
   <div id="lgi-footer"></div>
 
+  <script src="indian-laws-data.js"></script>
   <script src="assets/js/data/case-law-data.js"></script>
   <script src="assets/js/lgi-shell.js"></script>
   <script>
@@ -89,7 +87,11 @@
             <h4 style="margin-top:12px;">Key principles held</h4>
             <ul>${c.principles.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
             <div class="card-actions no-print">
-              ${c.relatedLaws.map(id => `<a class="mini-btn" href="act-reader.html?id=${encodeURIComponent(id)}">Related: ${esc(id)} →</a>`).join("")}
+              ${c.relatedLaws.map(id => {
+                const act = (window.INDIAN_LAWS?.acts || []).find(item => item.id === id);
+                const title = act ? act.title : id === "constitution" ? "Constitution of India" : id.replace(/-\d{4}$/, "").replace(/-/g, " ").replace(/\b\w/g, char => char.toUpperCase());
+                return `<a class="mini-btn" href="${id === "constitution" ? "constitution.html" : "act-reader.html?id=" + encodeURIComponent(id)}">Related: ${esc(title)}</a>`;
+              }).join("")}
               <button type="button" class="mini-btn" data-save="${esc(c.title + " " + c.citation)}" data-href="case-law.html#${esc(c.id)}">Save</button>
               <a class="mini-btn" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">Official Court Source ↗</a>
             </div>
